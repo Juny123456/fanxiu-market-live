@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T02:45:13+08:00",
- "generated_ts": 1798051513,
- "scan_seconds": 9.0,
+ "generated_at": "2026-12-24T02:51:52+08:00",
+ "generated_ts": 1798051912,
+ "scan_seconds": 8.7,
  "requests": 8,
  "appid": 3301840,
  "currency": "CNY",
@@ -2441,6 +2441,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Xuanshui%20Shen%20Pack"
   },
   {
+   "name": "紫霄秘钥",
+   "hash_name": "Zixiao Secret Key",
+   "market_hash_name": "Zixiao Secret Key",
+   "type": "秘境道具",
+   "category": "其他",
+   "price": 0.27,
+   "price_cents": 27,
+   "price_usd": 0.04,
+   "listings": 70,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Zixiao%20Secret%20Key"
+  },
+  {
    "name": "翠心叶微包",
    "hash_name": "Micro Cuixin Ye Pack",
    "market_hash_name": "Micro Cuixin Ye Pack",
@@ -2484,21 +2499,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Tide%20Art%20Layer%201%20Page"
-  },
-  {
-   "name": "紫霄秘钥",
-   "hash_name": "Zixiao Secret Key",
-   "market_hash_name": "Zixiao Secret Key",
-   "type": "秘境道具",
-   "category": "其他",
-   "price": 0.27,
-   "price_cents": 27,
-   "price_usd": 0.04,
-   "listings": 69,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Zixiao%20Secret%20Key"
   },
   {
    "name": "灵铜砂微包",
@@ -5981,6 +5981,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%205%20Page"
   },
   {
+   "name": "90级先天箱",
+   "hash_name": "Level 90 Innate Equipment Chest",
+   "market_hash_name": "Level 90 Innate Equipment Chest",
+   "type": "装备箱",
+   "category": "箱子/道具",
+   "price": 0.74,
+   "price_cents": 74,
+   "price_usd": 0.11,
+   "listings": 10,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Level%2090%20Innate%20Equipment%20Chest"
+  },
+  {
    "name": "焚金诀四",
    "hash_name": "Molten Star Art Layer 4 Page",
    "market_hash_name": "Molten Star Art Layer 4 Page",
@@ -6009,21 +6024,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Qingya%20Teng%20Pack"
-  },
-  {
-   "name": "90级先天箱",
-   "hash_name": "Level 90 Innate Equipment Chest",
-   "market_hash_name": "Level 90 Innate Equipment Chest",
-   "type": "装备箱",
-   "category": "箱子/道具",
-   "price": 0.74,
-   "price_cents": 74,
-   "price_usd": 0.11,
-   "listings": 9,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Level%2090%20Innate%20Equipment%20Chest"
   },
   {
    "name": "聚气草中包",
@@ -7669,7 +7669,7 @@
    "price": 1.41,
    "price_cents": 141,
    "price_usd": 0.21,
-   "listings": 10,
+   "listings": 11,
    "unit": "—",
    "unit_num": null,
    "note": "",
@@ -7864,7 +7864,7 @@
    "price": 1.68,
    "price_cents": 168,
    "price_usd": 0.25,
-   "listings": 1,
+   "listings": 2,
    "unit": "—",
    "unit_num": null,
    "note": "",
@@ -8396,6 +8396,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Layer%206%20Page"
   },
   {
+   "name": "万象诀七",
+   "hash_name": "Myriad Forms Art Layer 7 Page",
+   "market_hash_name": "Myriad Forms Art Layer 7 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 2.15,
+   "price_cents": 215,
+   "price_usd": 0.32,
+   "listings": 4,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%207%20Page"
+  },
+  {
    "name": "月华砂小包",
    "hash_name": "Small Moonlight Tempering Sand Pack",
    "market_hash_name": "Small Moonlight Tempering Sand Pack",
@@ -8439,21 +8454,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Ember%20Puppet%20Art%20Layer%2011%20Page"
-  },
-  {
-   "name": "万象诀七",
-   "hash_name": "Myriad Forms Art Layer 7 Page",
-   "market_hash_name": "Myriad Forms Art Layer 7 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 2.28,
-   "price_cents": 228,
-   "price_usd": 0.34,
-   "listings": 3,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%207%20Page"
   },
   {
    "name": "岩魄妖丹·低阶",
@@ -10189,7 +10189,7 @@
    "price": 9.33,
    "price_cents": 933,
    "price_usd": 1.39,
-   "listings": 35,
+   "listings": 36,
    "unit": "—",
    "unit_num": null,
    "note": "",
