@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>凡修市场行情 · 自动扫描</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --panel: #161c25;
+    --panel2: #1d2531;
+    --line: #2c3645;
+    --text: #e8edf4;
+    --muted: #8e9aad;
+    --gold: #e8b96a;
+    --gold-dim: #9c7a41;
+    --green: #6fd39b;
+    --red: #ff8a8a;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(1200px 600px at 20% -10%, #1c2836 0%, var(--bg) 55%);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 20px 14px 48px; }
+  header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 16px; margin-bottom: 14px; }
+  h1 { margin: 0; font-size: 22px; letter-spacing: 0.5px; }
+  h1 span { color: var(--gold); }
+  .stamp { color: var(--muted); font-size: 12px; }
+  .stamp b { color: var(--text); font-weight: 600; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 14px 0 16px; }
+  .card {
+    background: linear-gradient(160deg, #1b2430 0%, var(--panel) 70%);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px 14px;
+    min-width: 0;
+  }
+  .card .k { color: var(--muted); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .card .p { color: var(--gold); font-size: 24px; font-weight: 700; margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .card .s { color: var(--muted); font-size: 12px; margin-top: 2px; }
+  .card .s b { color: var(--green); font-weight: 600; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .controls { padding: 12px; display: flex; flex-wrap: wrap; gap: 8px; border-bottom: 1px solid var(--line); align-items: center; }
+  input, select, button {
+    background: var(--panel2);
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 8px 10px;
+    font-size: 14px;
+    outline: none;
+  }
+  input:focus, select:focus { border-color: var(--gold-dim); }
+  #q { flex: 1 1 220px; min-width: 150px; }
+  #maxprice { width: 110px; }
+  button { cursor: pointer; }
+  button:hover { border-color: var(--gold-dim); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 12px 10px; border-bottom: 1px solid var(--line); }
+  .chip {
+    background: transparent; color: var(--muted); border: 1px solid var(--line);
+    border-radius: 999px; padding: 4px 11px; font-size: 12px;
+  }
+  .chip.on { background: rgba(232,185,106,.14); color: var(--gold); border-color: var(--gold-dim); }
+  .meta-line { display: flex; justify-content: space-between; gap: 10px; padding: 8px 12px; color: var(--muted); font-size: 12px; border-bottom: 1px solid var(--line); }
+  .table-scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { padding: 9px 12px; text-align: left; border-bottom: 1px solid rgba(44,54,69,.7); vertical-align: middle; }
+  th { color: var(--muted); font-weight: 500; white-space: nowrap; background: #141a22; position: sticky; top: 0; }
+  tr:last-child td { border-bottom: 0; }
+  tr:hover td { background: rgba(255,255,255,.025); }
+  td.name a { color: var(--text); text-decoration: none; font-weight: 500; }
+  td.name a:hover { color: var(--gold); text-decoration: underline; }
+  .tag { display: inline-block; color: var(--muted); font-size: 11px; border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; margin-left: 6px; white-space: nowrap; }
+  td.price { color: var(--gold); font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td.num { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td.unit { color: var(--green); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td.note { color: var(--muted); font-size: 12px; }
+  .empty { padding: 30px; text-align: center; color: var(--muted); }
+  footer { color: var(--muted); font-size: 12px; margin-top: 14px; line-height: 1.7; }
+  footer a { color: var(--gold); text-decoration: none; }
+  @media (max-width: 640px) {
+    .wrap { padding: 14px 10px 36px; }
+    h1 { font-size: 19px; }
+    .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+    .card { padding: 9px 8px; }
+    .card .k { font-size: 10px; }
+    .card .p { font-size: 18px; }
+    .card .s { font-size: 10px; }
+    th, td { padding: 8px 8px; }
+    td.cat, th.cat { display: none; }
+    td.note { font-size: 11px; max-width: 130px; white-space: normal; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>凡修市场<span>·自动行情</span></h1>
+    <div class="stamp" id="stamp">读取数据中…</div>
+  </header>
+
+  <div class="cards" id="cards"></div>
+
+  <div class="panel">
+    <div class="controls">
+      <input id="q" type="search" placeholder="搜索：锋魄 / 虚天灵晶 / 至宝 / 功法…">
+      <select id="cat">
+        <option value="">全部分类</option>
+        <option value="妖丹">妖丹</option>
+        <option value="本命法宝">本命法宝</option>
+        <option value="装备">装备</option>
+        <option value="功法">功法</option>
+        <option value="箱子/道具">箱子/道具</option>
+        <option value="其他">其他</option>
+      </select>
+      <select id="sort">
+        <option value="price_asc">价格：低 → 高</option>
+        <option value="price_desc">价格：高 → 低</option>
+        <option value="listings_desc">在售数量：多 → 少</option>
+        <option value="unit_asc">妖丹性价比优先</option>
+      </select>
+      <input id="maxprice" type="number" min="0" step="0.01" placeholder="最高价 ¥">
+      <button id="reset" type="button">重置</button>
+      <button id="csv" type="button">导出 CSV</button>
+    </div>
+    <div class="chips" id="chips">
+      <button class="chip on" data-cat="" type="button">全部</button>
+      <button class="chip" data-cat="妖丹" type="button">妖丹</button>
+      <button class="chip" data-cat="本命法宝" type="button">本命法宝</button>
+      <button class="chip" data-cat="装备" type="button">装备</button>
+      <button class="chip" data-cat="功法" type="button">功法</button>
+      <button class="chip" data-cat="箱子/道具" type="button">箱子/道具</button>
+    </div>
+    <div class="meta-line"><span id="count">—</span><span>单价 = Steam 当前最低挂单</span></div>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>物品</th>
+            <th class="cat">分类</th>
+            <th>最低价</th>
+            <th>在售</th>
+            <th>性价比 / 备注</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <div class="empty" id="empty" hidden>没有符合条件的物品</div>
+  </div>
+
+  <footer>
+    数据来自 Steam 社区市场公开挂单（appid 3301840 · 人民币），每 15 分钟自动扫描更新一次；同一物品可能有多个卖家，按最低挂单价计。<br>
+    妖丹折算：锋魄低阶 +1 攻击、高阶 +5 攻击；岩魄低阶 +3 防御、高阶 +15 防御；血魄低阶 +12 生命、高阶 +60 生命。<br>
+    <a id="steamlink" href="https://steamcommunity.com/market/search?appid=3301840&l=schinese&sort_column=price&sort_dir=asc" target="_blank" rel="noopener">在 Steam 市场打开凡修</a>
+  </footer>
+</div>
+
+<script id="market-data" type="application/json">__MARKET_DATA_JSON__</script>
+<script>
+(function () {
+  var DATA;
+  try { DATA = JSON.parse(document.getElementById('market-data').textContent); }
+  catch (e) { DATA = { items: [] }; }
+  var items = Array.isArray(DATA.items) ? DATA.items : [];
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function yuan(it) { return '¥' + Number(it.price).toFixed(2); }
+  function itemByName(parts, exact) {
+    if (exact) {
+      for (var i = 0; i < items.length; i++) if (items[i].name === exact) return items[i];
+    }
+    for (var j = 0; j < items.length; j++) {
+      var n = items[j].name || '';
+      var ok = true;
+      for (var k = 0; k < parts.length; k++) if (n.indexOf(parts[k]) < 0) { ok = false; break; }
+      if (ok) return items[j];
+    }
+    return null;
+  }
+  function card(title, it, fallbackNote) {
+    var price = it ? yuan(it) : '—';
+    var stock = it ? ('在售 <b>' + it.listings + '</b>') : '当前未上架';
+    var sub = it ? (it.unit && it.unit !== '—' ? it.unit : fallbackNote) : fallbackNote;
+    return '<div class="card"><div class="k">' + esc(title) + '</div>' +
+      '<div class="p">' + price + '</div>' +
+      '<div class="s">' + stock + (sub ? ' · ' + esc(sub) : '') + '</div></div>';
+  }
+  function renderCards() {
+    var low = itemByName(['锋魄妖丹', '低阶']);
+    var high = itemByName(['锋魄妖丹', '高阶']);
+    var crystal = itemByName([], '虚天灵晶') || itemByName(['虚天灵晶']);
+    document.getElementById('cards').innerHTML =
+      card('锋魄妖丹·低阶', low, '攻击 +1 / 1 丹元') +
+      card('锋魄妖丹·高阶', high, '攻击 +5 / 5 丹元') +
+      card('虚天灵晶', crystal, '本命法宝升级材料');
+  }
+  function renderStamp() {
+    var el = document.getElementById('stamp');
+    if (!DATA.generated_at) { el.textContent = '暂无扫描数据'; return; }
+    var t = DATA.generated_ts ? DATA.generated_ts * 1000 : Date.parse(DATA.generated_at);
+    var diffMin = Math.max(0, Math.round((Date.now() - t) / 60000));
+    var fresh = diffMin <= 30 ? '' : '（数据可能稍旧，稍后刷新）';
+    el.innerHTML = '更新于 <b>' + esc(DATA.generated_at.replace('T', ' ').slice(0, 16)) + '</b> · 共 ' +
+      (DATA.scanned || items.length) + ' 件' + (fresh ? ' ' + fresh : '');
+  }
+
+  var state = { q: '', cat: '', sort: 'price_asc', max: null };
+  var $ = function (id) { return document.getElementById(id); };
+
+  function filtered() {
+    var q = state.q.trim().toLowerCase();
+    var out = items.filter(function (it) {
+      if (state.cat && it.category !== state.cat) return false;
+      if (state.max !== null && it.price > state.max) return false;
+      if (q) {
+        var hay = ((it.name || '') + ' ' + (it.category || '') + ' ' + (it.note || '')).toLowerCase();
+        if (hay.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+    out.sort(function (a, b) {
+      if (state.sort === 'price_desc') return b.price - a.price;
+      if (state.sort === 'listings_desc') return (b.listings || 0) - (a.listings || 0) || a.price - b.price;
+      if (state.sort === 'unit_asc') {
+        var au = (a.unit_num == null ? 1e9 : a.unit_num), bu = (b.unit_num == null ? 1e9 : b.unit_num);
+        return au - bu || a.price - b.price;
+      }
+      return a.price - b.price || (b.listings || 0) - (a.listings || 0);
+    });
+    return out;
+  }
+
+  function render() {
+    var rows = filtered();
+    $('count').textContent = '显示 ' + rows.length + ' / ' + items.length + ' 件物品';
+    if (!rows.length) { $('tbody').innerHTML = ''; $('empty').hidden = false; return; }
+    $('empty').hidden = true;
+    $('tbody').innerHTML = rows.map(function (it) {
+      var note = [];
+      if (it.note) note.push(it.note);
+      if (it.type && it.type !== it.category) note.push(it.type);
+      return '<tr>' +
+        '<td class="name"><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.name) + '</a>' +
+        (it.unit && it.unit !== '—' ? '<span class="tag">' + esc(it.unit) + '</span>' : '') + '</td>' +
+        '<td class="cat">' + esc(it.category) + '</td>' +
+        '<td class="price">' + yuan(it) + '</td>' +
+        '<td class="num">' + (it.listings == null ? '—' : it.listings) + '</td>' +
+        '<td class="note">' + esc(note.join(' · ') || '—') + '</td>' +
+        '</tr>';
+    }).join('');
+  }
+
+  function syncChips() {
+    var chips = document.querySelectorAll('.chip');
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].classList.toggle('on', chips[i].getAttribute('data-cat') === state.cat);
+    }
+  }
+  $('q').addEventListener('input', function (e) { state.q = e.target.value; render(); });
+  $('cat').addEventListener('change', function (e) { state.cat = e.target.value; syncChips(); render(); });
+  $('sort').addEventListener('change', function (e) { state.sort = e.target.value; render(); });
+  $('maxprice').addEventListener('input', function (e) {
+    var v = e.target.value.trim();
+    state.max = v === '' ? null : Math.max(0, Number(v));
+    if (isNaN(state.max)) state.max = null;
+    render();
+  });
+  $('reset').addEventListener('click', function () {
+    state.q = ''; state.cat = ''; state.sort = 'price_asc'; state.max = null;
+    $('q').value = ''; $('cat').value = ''; $('sort').value = 'price_asc'; $('maxprice').value = '';
+    syncChips(); render();
+  });
+  document.getElementById('chips').addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('.chip') : null;
+    if (!b) return;
+    state.cat = b.getAttribute('data-cat') || '';
+    $('cat').value = state.cat; syncChips(); render();
+  });
+  $('csv').addEventListener('click', function () {
+    var rows = filtered();
+    var quote = function (v) { return '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"'; };
+    var lines = ['物品,分类,最低价(元),在售数量,折算,备注,市场链接'];
+    rows.forEach(function (it) {
+      lines.push([it.name, it.category, Number(it.price).toFixed(2), it.listings, it.unit, it.note, it.url].map(quote).join(','));
+    });
+    var blob = new Blob(['\ufeff' + lines.join('\n')], { type: 'text/csv;charset=utf-8' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'fanxiu-market.csv';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+  });
+
+  renderStamp(); renderCards(); render();
+})();
+</script>
+</body>
+</html>
