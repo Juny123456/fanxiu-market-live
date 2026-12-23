@@ -10,8 +10,10 @@ on:
       - "data.json"
       - "index.html"
       - "market_search.html"
+      - "api_test.json"
       - "run.log"
       - "debug.log"
+      - "fetch.log"
       - "exit_code.txt"
 
 permissions:
@@ -29,14 +31,23 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Fetch market page
+      - name: Test market/actions
         run: |
           set +e
-          curl -sS -m 30 -L -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36" -H "Accept-Language: zh-CN,zh;q=0.9" -o market_search.html -w "HTTP %{http_code} size %{size_download}\n" "https://steamcommunity.com/market/search?appid=3301840&sort_column=price&sort_dir=asc&l=schinese&currency=23&country=CN" > fetch.log 2>&1
+          curl -sS -m 30 -X POST 'https://steamcommunity.com/market/actions' \
+            -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36" \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            -H 'x-valve-request-type: mutationAction' \
+            -H 'Accept: application/json, text/plain, */*' \
+            -H 'Origin: https://steamcommunity.com' \
+            -H 'Referer: https://steamcommunity.com/market/search?appid=3301840' \
+            -d '{"m":"Search","mp":[{"appid":3301840,"filters":{},"price":{"eCurrency":23},"accessoryFilters":{},"start":0,"count":30}]}' \
+            -D api_headers.txt -o api_test.json -w "HTTP %{http_code} size %{size_download}\n" > fetch.log 2>&1
           cat fetch.log
-          head -c 300 market_search.html
+          head -20 api_headers.txt
+          head -c 600 api_test.json
 
-      - name: Commit page
+      - name: Commit test output
         if: always()
         run: |
           git config user.name "github-actions[bot]"
