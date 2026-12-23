@@ -1,0 +1,78 @@
+{
+ "cookies": [
+  "timezoneName",
+  "steamCountry"
+ ],
+ "tests": [
+  {
+   "label": "old_cn_wx11",
+   "code": 400,
+   "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003��\u0005\u0000)�L\r\u0002\u0000\u0000\u0000"
+  },
+  {
+   "label": "old_default_wx11",
+   "code": 400,
+   "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003��\u0005\u0000)�L\r\u0002\u0000\u0000\u0000"
+  },
+  {
+   "label": "old_cn_wx12",
+   "code": 400,
+   "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003��\u0005\u0000)�L\r\u0002\u0000\u0000\u0000"
+  },
+  {
+   "label": "old_default_wx12",
+   "code": 400,
+   "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003��\u0005\u0000)�L\r\u0002\u0000\u0000\u0000"
+  },
+  {
+   "label": "old_cn_wx10",
+   "code": 400,
+   "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003��\u0005\u0000)�L\r\u0002\u0000\u0000\u0000"
+  },
+  {
+   "label": "old_cn_wx9",
+   "code": 400,
+   "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003��\u0005\u0000)�L\r\u0002\u0000\u0000\u0000"
+  },
+  {
+   "label": "old_cn_attack_low",
+   "code": 400,
+   "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003��\u0005\u0000)�L\r\u0002\u0000\u0000\u0000"
+  },
+  {
+   "label": "old_default_attack_low",
+   "code": 400,
+   "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003��\u0005\u0000)�L\r\u0002\u0000\u0000\u0000"
+  },
+  {
+   "label": "old_cn_blood_high",
+   "code": 400,
+   "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003��\u0005\u0000)�L\r\u0002\u0000\u0000\u0000"
+  },
+  {
+   "label": "old_cn_crystal",
+   "code": 400,
+   "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003��\u0005\u0000)�L\r\u0002\u0000\u0000\u0000"
+  },
+  {
+   "label": "new_0",
+   "code": 200,
+   "body": "{\"data\":{\"ecurrency\":1,\"prices\":[{\"time\":1794355200,\"price_median\":0.21432308852672577,\"purchases\":1},{\"time\":1794441600,\"price_median\":0.03782172128558159,\"purchases\":1},{\"time\":1794787200,\"price_median\":0.050947003066539764,\"purchases\":1},{\"time\":1794873600,\"price_median\":0.07441801577806473,\"purchases\":1},{\"time\":1795132800,\"price_median\":0.07443243265151978,\"purchases\":1},{\"time\":1795305600,\"price_median\":0.11610940098762512,\"purchases\":1},{\"time\":1796000400,\"price_median\":0.1162063330411911,\"purchases\":1},{\"time\":1796040000,\"price_median\":0.1817239224910736,\"purchases\":1},{\"time\":1796050800,\"price_median\":0.20410600304603577,\"purchases\":1},{\"time\":1796544000,\"price_median\":0.22355705499649048,\"purchases\":1},{\"time\":1796965200,\"price_median\":0.1490313559770584,\"purchases\":1},{\"time\":1796994000,\"price_median\":0.2235470414161682,\"purchases\":1},{\"time\":1797944400,\"price_median\":0.31282591819763184,\"purchases\":1},{\"time\":1798005600,\"price_median\":0.5901026129722595,\"purchases\":1}]}}"
+  },
+  {
+   "label": "new_1",
+   "code": 400,
+   "body": ""
+  },
+  {
+   "label": "new_2",
+   "code": 400,
+   "body": ""
+  },
+  {
+   "label": "new_3",
+   "code": 400,
+   "body": ""
+  }
+ ]
+}
