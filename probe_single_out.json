@@ -1,0 +1,82 @@
+[
+  {
+    "label": "search_sunfire",
+    "url": "https://steamcommunity.com/market/search?appid=3301840&q=%E6%97%A5%E6%9B%9C%E7%A0%82&l=schinese",
+    "status": 200,
+    "len": 3693792,
+    "rows": 0,
+    "prices": [],
+    "no_listing": false,
+    "title": "搜索 - Steam 社区市场"
+  },
+  {
+    "label": "search_primordial",
+    "url": "https://steamcommunity.com/market/search?appid=3301840&q=%E6%B7%B7%E5%85%83%E7%A0%82&l=schinese",
+    "status": 200,
+    "len": 3693799,
+    "rows": 0,
+    "prices": [],
+    "no_listing": false,
+    "title": "搜索 - Steam 社区市场"
+  },
+  {
+    "label": "search_catalyst",
+    "url": "https://steamcommunity.com/market/search?appid=3301840&q=%E7%8E%84%E5%93%81%E7%81%B5%E6%A0%B8&l=schinese",
+    "status": 200,
+    "len": 3727096,
+    "rows": 0,
+    "prices": [],
+    "no_listing": false,
+    "title": "搜索 - Steam 社区市场"
+  },
+  {
+    "label": "search_weapon_core",
+    "url": "https://steamcommunity.com/market/search?appid=3301840&q=%E6%AD%A6%E5%99%A8%E8%BF%9B%E8%8A%AF&l=schinese",
+    "status": 200,
+    "len": 3769689,
+    "rows": 0,
+    "prices": [],
+    "no_listing": false,
+    "title": "搜索 - Steam 社区市场"
+  },
+  {
+    "label": "listing_sunfire",
+    "url": "https://steamcommunity.com/market/listings/3301840/Sunfire%20Tempering%20Sand",
+    "status": 200,
+    "len": 182258,
+    "rows": 0,
+    "prices": [],
+    "no_listing": false,
+    "title": "市场物品 - Steam 社区市场"
+  },
+  {
+    "label": "listing_primordial",
+    "url": "https://steamcommunity.com/market/listings/3301840/Primordial%20Tempering%20Sand",
+    "status": 200,
+    "len": 182443,
+    "rows": 0,
+    "prices": [],
+    "no_listing": false,
+    "title": "市场物品 - Steam 社区市场"
+  },
+  {
+    "label": "listing_catalyst",
+    "url": "https://steamcommunity.com/market/listings/3301840/Perfect%20Catalyst",
+    "status": 200,
+    "len": 178705,
+    "rows": 0,
+    "prices": [],
+    "no_listing": false,
+    "title": "市场物品 - Steam 社区市场"
+  },
+  {
+    "label": "listing_weapon_core",
+    "url": "https://steamcommunity.com/market/listings/3301840/Weapon%20Advanced%20Spirit%20Core",
+    "status": 200,
+    "len": 178856,
+    "rows": 0,
+    "prices": [],
+    "no_listing": false,
+    "title": "市场物品 - Steam 社区市场"
+  }
+]
