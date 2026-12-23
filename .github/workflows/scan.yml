@@ -9,9 +9,10 @@ on:
     paths-ignore:
       - "data.json"
       - "index.html"
+      - "probe*.json"
+      - "probe*.log"
       - "market_search.html"
-      - "api_test*.json"
-      - "api_test*.txt"
+      - "api_test*"
       - "cookies.txt"
       - "run.log"
       - "debug.log"
@@ -33,29 +34,15 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Probe market actions
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Probe API
         run: |
-          set +e
-          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-          curl -sS -m 30 -c cookies.txt -A "$UA" 'https://steamcommunity.com/market/search?appid=3301840&l=schinese' -o /dev/null
-          echo "=== cookies" > probe.log
-          cat cookies.txt >> probe.log
-          BASE='https://steamcommunity.com/market/actions'
-          COMMON=(-A "$UA" -H 'Content-Type: application/json; charset=utf-8' -H 'Accept: application/json, text/plain, */*' -H 'Origin: https://steamcommunity.com' -H 'Referer: https://steamcommunity.com/market/search?appid=3301840' -b cookies.txt)
-          echo "=== A: exact" >> probe.log
-          curl -sS -m 30 -X POST "$BASE" "${COMMON[@]}" -H 'x-valve-request-type: mutationAction' -d '{"m":"Search","mp":[{"appid":3301840,"filters":{},"price":{"eCurrency":23},"accessoryFilters":{},"start":0,"count":30}]}' -D - -o api_test_A.json -w '\nHTTP %{http_code} size %{size_download}\n' >> probe.log 2>&1
-          echo "=== B: no price" >> probe.log
-          curl -sS -m 30 -X POST "$BASE" "${COMMON[@]}" -H 'x-valve-request-type: mutationAction' -d '{"m":"Search","mp":[{"appid":3301840,"filters":{},"accessoryFilters":{},"start":0,"count":30}]}' -D - -o api_test_B.json -w '\nHTTP %{http_code} size %{size_download}\n' >> probe.log 2>&1
-          echo "=== C: extra action header" >> probe.log
-          curl -sS -m 30 -X POST "$BASE" "${COMMON[@]}" -H 'x-valve-request-type: mutationAction' -H 'x-valve-action-type: Search' -H 'x-valve-loader-index: 0' -d '{"m":"Search","mp":[{"appid":3301840,"filters":{},"price":{"eCurrency":23},"accessoryFilters":{},"start":0,"count":30}]}' -D - -o api_test_C.json -w '\nHTTP %{http_code} size %{size_download}\n' >> probe.log 2>&1
-          echo "=== D: GET query action" >> probe.log
-          Q='https://steamcommunity.com/market/actions?q=Search&qp=%5B%7B%22appid%22%3A3301840%2C%22filters%22%3A%7B%7D%2C%22price%22%3A%7B%22eCurrency%22%3A23%7D%2C%22accessoryFilters%22%3A%7B%7D%2C%22start%22%3A0%2C%22count%22%3A30%7D%5D'
-          curl -sS -m 30 "$Q" -A "$UA" -H 'x-valve-request-type: queryAction' -H 'Accept: application/json, text/plain, */*' -b cookies.txt -D - -o api_test_D.json -w '\nHTTP %{http_code} size %{size_download}\n' >> probe.log 2>&1
-          echo "=== E: body no array" >> probe.log
-          curl -sS -m 30 -X POST "$BASE" "${COMMON[@]}" -H 'x-valve-request-type: mutationAction' -d '{"m":"Search","mp":{"appid":3301840,"filters":{},"price":{"eCurrency":23},"accessoryFilters":{},"start":0,"count":30}}' -D - -o api_test_E.json -w '\nHTTP %{http_code} size %{size_download}\n' >> probe.log 2>&1
-          sed -i -E 's/(Set-Cookie: [^;=]+)=[^;]*/\1=<redacted>/I' probe.log
-          cat probe.log | head -120
-          for f in api_test_A.json api_test_B.json api_test_C.json api_test_D.json api_test_E.json; do echo "--$f--"; head -c 300 "$f"; echo; done
+          base64 -d probe2.py.gz.b64 | gunzip > probe2.py
+          python3 probe2.py
 
       - name: Commit probe output
         if: always()
