@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T02:25:17+08:00",
- "generated_ts": 1798050317,
- "scan_seconds": 8.7,
+ "generated_at": "2026-12-24T02:33:50+08:00",
+ "generated_ts": 1798050830,
+ "scan_seconds": 8.3,
  "requests": 8,
  "appid": 3301840,
  "currency": "CNY",
  "usd_cny_rate": 6.71,
  "price_note": "Steam 未登录接口以美元计价，按固定汇率折算人民币",
- "total": 711,
- "scanned": 711,
+ "total": 712,
+ "scanned": 712,
  "items": [
   {
    "name": "流言",
@@ -9401,6 +9401,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%2011%20Page"
   },
   {
+   "name": "寒冰芝中包",
+   "hash_name": "Medium Hanbing Zhi Pack",
+   "market_hash_name": "Medium Hanbing Zhi Pack",
+   "type": "炼丹资源包",
+   "category": "箱子/道具",
+   "price": 4.43,
+   "price_cents": 443,
+   "price_usd": 0.66,
+   "listings": 1,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Hanbing%20Zhi%20Pack"
+  },
+  {
    "name": "混元砂小包",
    "hash_name": "Small Primordial Tempering Sand Pack",
    "market_hash_name": "Small Primordial Tempering Sand Pack",
@@ -9409,7 +9424,7 @@
    "price": 4.83,
    "price_cents": 483,
    "price_usd": 0.72,
-   "listings": 2,
+   "listings": 1,
    "unit": "—",
    "unit_num": null,
    "note": "",
