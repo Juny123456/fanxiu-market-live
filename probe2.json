@@ -1,0 +1,67 @@
+[
+ {
+  "variant": "A_l",
+  "total": 711,
+  "n": 30,
+  "eCurrency": 1,
+  "price": "US$0.06",
+  "name": "赤傀术五",
+  "type": "功法残页",
+  "hash": "Ember Puppet Art Layer 5 Page",
+  "keys": [
+   "data"
+  ]
+ },
+ {
+  "variant": "B_cookie",
+  "total": 711,
+  "n": 30,
+  "eCurrency": 1,
+  "price": "US$0.06",
+  "name": "赤傀术五",
+  "type": "功法残页",
+  "hash": "Ember Puppet Art Layer 5 Page",
+  "keys": [
+   "data"
+  ]
+ },
+ {
+  "variant": "C_query",
+  "total": 711,
+  "n": 30,
+  "eCurrency": 1,
+  "price": "US$0.06",
+  "name": "赤傀术五",
+  "type": "功法残页",
+  "hash": "Ember Puppet Art Layer 5 Page",
+  "keys": [
+   "data"
+  ]
+ },
+ {
+  "variant": "D_count100",
+  "total": 711,
+  "n": 100,
+  "eCurrency": 1,
+  "price": "US$0.06",
+  "name": "赤傀术五",
+  "type": "功法残页",
+  "hash": "Ember Puppet Art Layer 5 Page",
+  "keys": [
+   "data"
+  ]
+ },
+ {
+  "variant": "E_both",
+  "total": 711,
+  "n": 30,
+  "eCurrency": 1,
+  "price": "US$0.06",
+  "name": "赤傀术五",
+  "type": "功法残页",
+  "hash": "Ember Puppet Art Layer 5 Page",
+  "keys": [
+   "data"
+  ]
+ }
+]
