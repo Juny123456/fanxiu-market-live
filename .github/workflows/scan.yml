@@ -9,6 +9,8 @@ on:
     paths-ignore:
       - "data.json"
       - "index.html"
+      - "run.log"
+      - "exit_code.txt"
 
 permissions:
   contents: write
@@ -36,15 +38,22 @@ jobs:
           base64 -d template.html.gz.b64 | gunzip > template.html
 
       - name: Scan Steam market
-        run: python scan.py --out data.json --html index.html
+        run: |
+          set +e
+          python scan.py --out data.json --html index.html > run.log 2>&1
+          rc=$?
+          cat run.log
+          echo "$rc" > exit_code.txt
+          exit $rc
 
-      - name: Commit latest data
+      - name: Commit latest data or log
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json index.html
+          git add -A
           if git diff --cached --quiet; then
-            echo "No data changes"
+            echo "No changes"
           else
             git commit -m "data: $(TZ=Asia/Shanghai date +'%F %H:%M')"
             git push
