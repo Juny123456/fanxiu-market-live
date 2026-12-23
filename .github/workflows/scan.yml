@@ -1,0 +1,46 @@
+name: scan-fanxiu-market
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data.json"
+      - "index.html"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fanxiu-market-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Scan Steam market
+        run: python scan.py --out data.json --html index.html
+
+      - name: Commit latest data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json index.html
+          if git diff --cached --quiet; then
+            echo "No data changes"
+          else
+            git commit -m "data: $(TZ=Asia/Shanghai date +'%F %H:%M')"
+            git push
+          fi
