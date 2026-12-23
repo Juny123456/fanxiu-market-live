@@ -1,0 +1,86 @@
+name: probe-price-history
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/history.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Query Steam price history
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.parse, http.cookiejar, json, time
+          from pathlib import Path
+
+          items = {
+              "wx11": "Myriad Forms Art Layer 11 Page",
+              "wx12": "Myriad Forms Art Layer 12 Page",
+              "wx10": "Myriad Forms Art Layer 10 Page",
+              "wx9": "Myriad Forms Art Layer 9 Page",
+              "attack_low": "Edge Soul Demon Pill - Low",
+              "blood_high": "Blood Soul Demon Pill - High",
+              "crystal": "Void Spirit Crystal",
+          }
+          cj = http.cookiejar.CookieJar()
+          opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
+          ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          headers = {"User-Agent": ua, "Accept-Language": "zh-CN,zh;q=0.9", "Accept": "application/json, text/plain, */*", "Referer": "https://steamcommunity.com/market/"}
+          try:
+              opener.open(urllib.request.Request("https://steamcommunity.com/market/?l=schinese", headers=headers), timeout=30).read(1000)
+          except Exception as e:
+              print("warmup err", e)
+          out = {"cookies": [c.name for c in cj], "tests": []}
+          def fetch(label, url, hdr=None):
+              h = dict(headers)
+              if hdr: h.update(hdr)
+              try:
+                  r = opener.open(urllib.request.Request(url, headers=h), timeout=30)
+                  text = r.read().decode("utf-8", "replace")
+                  code = r.status
+              except urllib.error.HTTPError as e:
+                  code = e.code
+                  text = e.read().decode("utf-8", "replace")
+              except Exception as e:
+                  code = 0
+                  text = repr(e)
+              print(label, code, text[:180].replace("\n", " "))
+              out["tests"].append({"label": label, "code": code, "body": text[:30000]})
+              time.sleep(1.0)
+          for key, name in items.items():
+              q = urllib.parse.urlencode({"appid": 3301840, "market_hash_name": name, "currency": 23, "country": "CN", "l": "schinese"})
+              fetch("old_cn_" + key, "https://steamcommunity.com/market/pricehistory/?" + q)
+              if key in ("wx11", "wx12", "attack_low"):
+                  q2 = urllib.parse.urlencode({"appid": 3301840, "market_hash_name": name})
+                  fetch("old_default_" + key, "https://steamcommunity.com/market/pricehistory/?" + q2)
+          name = items["wx12"]
+          variants = [
+              [3301840, name],
+              [{"appid": 3301840, "market_hash_name": name}],
+              [{"appid": 3301840, "market_hash_name": name, "currency": 23, "country": "CN"}],
+              [{"appid": 3301840, "market_hash_name": name, "eCurrency": 1}],
+          ]
+          for i, v in enumerate(variants):
+              q = urllib.parse.urlencode({"q": "QueryPriceHistory", "qp": json.dumps(v, ensure_ascii=False, separators=(",", ":")), "l": "schinese", "currency": 23, "country": "CN"})
+              fetch("new_%d" % i, "https://steamcommunity.com/market/actions?" + q, {"x-valve-request-type": "queryAction"})
+          Path("history_result.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+          print("saved", len(json.dumps(out)))
+          PY
+      - name: Commit probe result
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history_result.json
+          if git diff --cached --quiet; then echo nochange; else git commit -m "probe: price history"; git push; fi
