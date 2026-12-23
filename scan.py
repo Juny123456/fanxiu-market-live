@@ -112,6 +112,9 @@ def fetch_all_items(client, max_pages=30, page_size=100):
             "accessoryFilters": {},
             "start": start,
             "count": page_size,
+            # 按物品名排序：名称唯一，分页不会因同价商品顺序漂移而漏项
+            "sort": 1,
+            "direction": 1,
         }
         qp = json.dumps([params], ensure_ascii=False, separators=(",", ":"))
         url = f"{BASE}/market/actions?" + urllib.parse.urlencode({"q": "Search", "qp": qp}) + "&l=schinese"
