@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T02:35:35+08:00",
- "generated_ts": 1798050935,
+ "generated_at": "2026-12-24T02:45:13+08:00",
+ "generated_ts": 1798051513,
  "scan_seconds": 9.0,
  "requests": 8,
  "appid": 3301840,
@@ -2576,6 +2576,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Late%20Qi%20Herb%20Pack"
   },
   {
+   "name": "虚天灵尘小包",
+   "hash_name": "Small Void Spirit Dust Pack",
+   "market_hash_name": "Small Void Spirit Dust Pack",
+   "type": "本命法宝材料",
+   "category": "本命法宝",
+   "price": 0.27,
+   "price_cents": 27,
+   "price_usd": 0.04,
+   "listings": 63,
+   "unit": "—",
+   "unit_num": null,
+   "note": "本命法宝升级材料",
+   "url": "https://steamcommunity.com/market/listings/3301840/Small%20Void%20Spirit%20Dust%20Pack"
+  },
+  {
    "name": "筑基矿后微包",
    "hash_name": "Micro Late Foundation Ore Pack",
    "market_hash_name": "Micro Late Foundation Ore Pack",
@@ -2589,21 +2604,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Late%20Foundation%20Ore%20Pack"
-  },
-  {
-   "name": "虚天灵尘小包",
-   "hash_name": "Small Void Spirit Dust Pack",
-   "market_hash_name": "Small Void Spirit Dust Pack",
-   "type": "本命法宝材料",
-   "category": "本命法宝",
-   "price": 0.27,
-   "price_cents": 27,
-   "price_usd": 0.04,
-   "listings": 59,
-   "unit": "—",
-   "unit_num": null,
-   "note": "本命法宝升级材料",
-   "url": "https://steamcommunity.com/market/listings/3301840/Small%20Void%20Spirit%20Dust%20Pack"
   },
   {
    "name": "青冥藤微包",
@@ -4166,6 +4166,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Manual"
   },
   {
+   "name": "万毒圣女",
+   "hash_name": "Wandushengnv",
+   "market_hash_name": "Wandushengnv",
+   "type": "时装",
+   "category": "箱子/道具",
+   "price": 0.34,
+   "price_cents": 34,
+   "price_usd": 0.05,
+   "listings": 29,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Wandushengnv"
+  },
+  {
    "name": "晨露砂小包",
    "hash_name": "Small Chenlu Sha Pack",
    "market_hash_name": "Small Chenlu Sha Pack",
@@ -4194,21 +4209,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Illusion%20Break%20Art%20Layer%202%20Page"
-  },
-  {
-   "name": "万毒圣女",
-   "hash_name": "Wandushengnv",
-   "market_hash_name": "Wandushengnv",
-   "type": "时装",
-   "category": "箱子/道具",
-   "price": 0.34,
-   "price_cents": 34,
-   "price_usd": 0.05,
-   "listings": 28,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Wandushengnv"
   },
   {
    "name": "御兽猎人",
@@ -4384,7 +4384,7 @@
    "price": 0.34,
    "price_cents": 34,
    "price_usd": 0.05,
-   "listings": 15,
+   "listings": 16,
    "unit": "—",
    "unit_num": null,
    "note": "",
@@ -5029,7 +5029,7 @@
    "price": 0.47,
    "price_cents": 47,
    "price_usd": 0.07,
-   "listings": 19,
+   "listings": 20,
    "unit": "—",
    "unit_num": null,
    "note": "洗练一个法宝被动槽",
@@ -6086,6 +6086,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Body%20Ward%20Art%20Layer%209%20Page"
   },
   {
+   "name": "回春功三",
+   "hash_name": "Golden Renewal Art Layer 3 Page",
+   "market_hash_name": "Golden Renewal Art Layer 3 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 0.74,
+   "price_cents": 74,
+   "price_usd": 0.11,
+   "listings": 5,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Golden%20Renewal%20Art%20Layer%203%20Page"
+  },
+  {
    "name": "镇岳功八",
    "hash_name": "Mountain Ward Art Layer 8 Page",
    "market_hash_name": "Mountain Ward Art Layer 8 Page",
@@ -6099,21 +6114,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%208%20Page"
-  },
-  {
-   "name": "回春功三",
-   "hash_name": "Golden Renewal Art Layer 3 Page",
-   "market_hash_name": "Golden Renewal Art Layer 3 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 0.74,
-   "price_cents": 74,
-   "price_usd": 0.11,
-   "listings": 4,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Golden%20Renewal%20Art%20Layer%203%20Page"
   },
   {
    "name": "蚀骨诀八",
@@ -8299,7 +8299,7 @@
    "price": 2.08,
    "price_cents": 208,
    "price_usd": 0.31,
-   "listings": 39,
+   "listings": 40,
    "unit": "¥2.08/攻击点",
    "unit_num": 2.08,
    "note": "攻击 +1 / 占 1 丹元",
@@ -9634,7 +9634,7 @@
    "price": 5.64,
    "price_cents": 564,
    "price_usd": 0.84,
-   "listings": 12,
+   "listings": 11,
    "unit": "—",
    "unit_num": null,
    "note": "",
