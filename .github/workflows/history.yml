@@ -15,6 +15,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -83,4 +85,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add history_result.json
-          if git diff --cached --quiet; then echo nochange; else git commit -m "probe: price history"; git push; fi
+          if git diff --cached --quiet; then echo nochange; exit 0; fi
+          git commit -m "probe: price history"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            sleep 2
+          done
