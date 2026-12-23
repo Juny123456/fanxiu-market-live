@@ -1,4 +1,3 @@
-# rerun
 import urllib.request, urllib.parse, re, time, json
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
 BASE = 'https://steamcommunity.com'
@@ -24,9 +23,10 @@ for label, url in urls:
     except Exception as e:
         out.append({'label': label, 'url': url, 'error': repr(e)})
         continue
-    if label.startswith('listing_'):
-        open('probe_' + label + '.html', 'w', encoding='utf-8').write(text)
-    out.append({'label': label, 'url': url, 'status': status, 'len': len(text), 'has_steam_item': 'steam_item' in text, 'has_market_listing': 'market_listing' in text, 'has_yen': '¥' in text, 'has_no_listings_cn': '没有' in text})
+    totals = re.findall(r'total_count\D{0,5}(\d+)', text)
+    strhash = text.count('strHash')
+    prices = re.findall(r'US\$\d+(?:\.\d+)?', text)[:8]
+    out.append({'label': label, 'status': status, 'len': len(text), 'totals': totals[:8], 'strhash': strhash, 'prices': prices, 'has_yen': '¥' in text, 'has_no_cn': '没有' in text})
 with open('probe_single_out.json', 'w', encoding='utf-8') as f:
     json.dump(out, f, ensure_ascii=False, indent=2)
 print(json.dumps(out, ensure_ascii=False, indent=2))
