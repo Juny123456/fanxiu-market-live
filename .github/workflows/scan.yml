@@ -43,6 +43,9 @@ jobs:
           s = s.replace('"USD_CNY_RATE", "7.25"', '"USD_CNY_RATE", "6.71"')
           s = s.replace('if "妖丹" in n or any(k in typ for k in ("丹", "Pill")):\n        return "妖丹"', 'if "妖丹" in name:\n        return "妖丹"')
           s = s.replace('("箱", "符", "地图", "悟性", "时装", "包", "礼包")', '("箱", "符", "地图", "悟性", "时装", "包", "礼包", "资源包")')
+          old = '            "start": start,\n            "count": page_size,\n        }'
+          new = '            "start": start,\n            "count": page_size,\n            # 按物品名排序：名称唯一，分页不会因同价商品顺序漂移而漏项\n            "sort": 1,\n            "direction": 1,\n        }'
+          s = s.replace(old, new)
           p.write_text(s, encoding='utf-8')
           t = Path('template.html')
           h = t.read_text(encoding='utf-8').replace('$1 = ¥7.25', '$1 ≈ ¥6.71')
