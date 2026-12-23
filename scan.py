@@ -30,7 +30,7 @@ BASE = os.environ.get("STEAM_COMMUNITY_BASE", "https://steamcommunity.com").rstr
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 APPID = 3301840
-USD_CNY_RATE = float(os.environ.get("USD_CNY_RATE", "7.25"))
+USD_CNY_RATE = float(os.environ.get("USD_CNY_RATE", "6.71"))
 BJ = timezone(timedelta(hours=8))
 
 
@@ -155,13 +155,13 @@ def fetch_all_items(client, max_pages=30, page_size=100):
 
 def classify(name, typ=""):
     n = f"{name} {typ}"
-    if "妖丹" in n or any(k in typ for k in ("丹", "Pill")):
+    if "妖丹" in name:
         return "妖丹"
     if any(k in n for k in ("虚天灵晶", "虚天灵尘", "本源器髓", "洗灵石", "重塑珠")):
         return "本命法宝"
     if "功法" in n or typ in ("Gongfa Page",):
         return "功法"
-    if any(k in n for k in ("箱", "符", "地图", "悟性", "时装", "包", "礼包")):
+    if any(k in n for k in ("箱", "符", "地图", "悟性", "时装", "包", "礼包", "资源包")):
         return "箱子/道具"
     if any(k in n for k in ("弓", "护甲", "头盔", "护腕", "护腰", "足履", "戒指",
                              "腰带", "宝珠", "项链", "信物", "傀儡", "法器")):
