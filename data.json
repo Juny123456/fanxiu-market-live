@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T02:33:50+08:00",
- "generated_ts": 1798050830,
- "scan_seconds": 8.3,
+ "generated_at": "2026-12-24T02:35:35+08:00",
+ "generated_ts": 1798050935,
+ "scan_seconds": 9.0,
  "requests": 8,
  "appid": 3301840,
  "currency": "CNY",
@@ -1001,6 +1001,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Illusion%20Break%20Art%20Manual"
   },
   {
+   "name": "90级仙品箱",
+   "hash_name": "Level 90 Immortal Equipment Chest",
+   "market_hash_name": "Level 90 Immortal Equipment Chest",
+   "type": "装备箱",
+   "category": "箱子/道具",
+   "price": 0.2,
+   "price_cents": 20,
+   "price_usd": 0.03,
+   "listings": 38,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Level%2090%20Immortal%20Equipment%20Chest"
+  },
+  {
    "name": "万象诀书",
    "hash_name": "Myriad Forms Art Manual",
    "market_hash_name": "Myriad Forms Art Manual",
@@ -1029,21 +1044,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%201%20Page"
-  },
-  {
-   "name": "90级仙品箱",
-   "hash_name": "Level 90 Immortal Equipment Chest",
-   "market_hash_name": "Level 90 Immortal Equipment Chest",
-   "type": "装备箱",
-   "category": "箱子/道具",
-   "price": 0.2,
-   "price_cents": 20,
-   "price_usd": 0.03,
-   "listings": 37,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Level%2090%20Immortal%20Equipment%20Chest"
   },
   {
    "name": "万象诀一",
@@ -2299,7 +2299,7 @@
    "price": 0.27,
    "price_cents": 27,
    "price_usd": 0.04,
-   "listings": 83,
+   "listings": 84,
    "unit": "—",
    "unit_num": null,
    "note": "",
@@ -2486,6 +2486,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Tide%20Art%20Layer%201%20Page"
   },
   {
+   "name": "紫霄秘钥",
+   "hash_name": "Zixiao Secret Key",
+   "market_hash_name": "Zixiao Secret Key",
+   "type": "秘境道具",
+   "category": "其他",
+   "price": 0.27,
+   "price_cents": 27,
+   "price_usd": 0.04,
+   "listings": 69,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Zixiao%20Secret%20Key"
+  },
+  {
    "name": "灵铜砂微包",
    "hash_name": "Micro Spirit Copper Tempering Sand Pack",
    "market_hash_name": "Micro Spirit Copper Tempering Sand Pack",
@@ -2499,21 +2514,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Spirit%20Copper%20Tempering%20Sand%20Pack"
-  },
-  {
-   "name": "紫霄秘钥",
-   "hash_name": "Zixiao Secret Key",
-   "market_hash_name": "Zixiao Secret Key",
-   "type": "秘境道具",
-   "category": "其他",
-   "price": 0.27,
-   "price_cents": 27,
-   "price_usd": 0.04,
-   "listings": 68,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Zixiao%20Secret%20Key"
   },
   {
    "name": "玄品灵核微包",
