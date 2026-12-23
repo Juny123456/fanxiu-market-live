@@ -1,82 +1,118 @@
 [
   {
     "label": "search_sunfire",
-    "url": "https://steamcommunity.com/market/search?appid=3301840&q=%E6%97%A5%E6%9B%9C%E7%A0%82&l=schinese",
     "status": 200,
-    "len": 3696833,
-    "has_steam_item": false,
-    "has_market_listing": false,
+    "len": 3693792,
+    "totals": [
+      "1"
+    ],
+    "strhash": 1,
+    "prices": [
+      "US$0.60",
+      "US$0.60"
+    ],
     "has_yen": false,
-    "has_no_listings_cn": false
+    "has_no_cn": false
   },
   {
     "label": "search_primordial",
-    "url": "https://steamcommunity.com/market/search?appid=3301840&q=%E6%B7%B7%E5%85%83%E7%A0%82&l=schinese",
     "status": 200,
-    "len": 3696841,
-    "has_steam_item": false,
-    "has_market_listing": false,
+    "len": 3693801,
+    "totals": [
+      "1"
+    ],
+    "strhash": 1,
+    "prices": [
+      "US$0.72",
+      "US$0.72"
+    ],
     "has_yen": false,
-    "has_no_listings_cn": false
+    "has_no_cn": false
   },
   {
     "label": "search_catalyst",
-    "url": "https://steamcommunity.com/market/search?appid=3301840&q=%E7%8E%84%E5%93%81%E7%81%B5%E6%A0%B8&l=schinese",
     "status": 200,
-    "len": 3730136,
-    "has_steam_item": false,
-    "has_market_listing": false,
+    "len": 3727079,
+    "totals": [
+      "12"
+    ],
+    "strhash": 12,
+    "prices": [
+      "US$0.03",
+      "US$0.19",
+      "US$0.04",
+      "US$0.03",
+      "US$0.03",
+      "US$0.04",
+      "US$0.03",
+      "US$0.04"
+    ],
     "has_yen": false,
-    "has_no_listings_cn": false
+    "has_no_cn": false
   },
   {
     "label": "search_weapon_core",
-    "url": "https://steamcommunity.com/market/search?appid=3301840&q=%E6%AD%A6%E5%99%A8%E8%BF%9B%E8%8A%AF&l=schinese",
     "status": 200,
-    "len": 3772729,
-    "has_steam_item": false,
-    "has_market_listing": false,
+    "len": 3769688,
+    "totals": [
+      "26"
+    ],
+    "strhash": 26,
+    "prices": [
+      "US$0.04",
+      "US$0.04",
+      "US$0.04",
+      "US$0.11",
+      "US$0.15",
+      "US$0.15",
+      "US$0.15",
+      "US$0.15"
+    ],
     "has_yen": false,
-    "has_no_listings_cn": false
+    "has_no_cn": false
   },
   {
     "label": "listing_sunfire",
-    "url": "https://steamcommunity.com/market/listings/3301840/Sunfire%20Tempering%20Sand?l=schinese",
     "status": 200,
-    "len": 182317,
-    "has_steam_item": false,
-    "has_market_listing": false,
+    "len": 181556,
+    "totals": [],
+    "strhash": 0,
+    "prices": [],
     "has_yen": false,
-    "has_no_listings_cn": false
+    "has_no_cn": false
   },
   {
     "label": "listing_primordial",
-    "url": "https://steamcommunity.com/market/listings/3301840/Primordial%20Tempering%20Sand?l=schinese",
     "status": 200,
-    "len": 181736,
-    "has_steam_item": false,
-    "has_market_listing": false,
+    "len": 182504,
+    "totals": [
+      "0"
+    ],
+    "strhash": 0,
+    "prices": [],
     "has_yen": false,
-    "has_no_listings_cn": false
+    "has_no_cn": false
   },
   {
     "label": "listing_catalyst",
-    "url": "https://steamcommunity.com/market/listings/3301840/Perfect%20Catalyst?l=schinese",
     "status": 200,
     "len": 181825,
-    "has_steam_item": false,
-    "has_market_listing": false,
+    "totals": [
+      "0"
+    ],
+    "strhash": 0,
+    "prices": [],
     "has_yen": false,
-    "has_no_listings_cn": false
+    "has_no_cn": false
   },
   {
     "label": "listing_weapon_core",
-    "url": "https://steamcommunity.com/market/listings/3301840/Weapon%20Advanced%20Spirit%20Core?l=schinese",
     "status": 200,
-    "len": 182748,
-    "has_steam_item": false,
-    "has_market_listing": false,
+    "len": 181976,
+    "totals": [],
+    "strhash": 0,
+    "prices": [],
     "has_yen": false,
-    "has_no_listings_cn": false
+    "has_no_cn": false
   }
 ]
