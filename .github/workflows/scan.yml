@@ -30,6 +30,11 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Prepare source files
+        run: |
+          base64 -d scan.py.gz.b64 | gunzip > scan.py
+          base64 -d template.html.gz.b64 | gunzip > template.html
+
       - name: Scan Steam market
         run: python scan.py --out data.json --html index.html
 
