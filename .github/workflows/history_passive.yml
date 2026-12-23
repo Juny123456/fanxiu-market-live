@@ -1,0 +1,84 @@
+name: fetch-passive-price-history
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/history_passive.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  passive-history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Fetch passive price history
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.parse, json, time
+          from pathlib import Path
+          from datetime import datetime, timezone, timedelta
+
+          names = [
+            "青锋诀三","青锋诀十","青锋诀十一","长春功八","长春功十一",
+            "既济功七","既济功九","炎壤功八","炎壤功十","炎壤功十一",
+            "淬金功十","淬金功十一","凝神功四","凝神功六","凝神功十",
+            "御灵诀四","御灵诀五","御灵诀六","疾风诀七","疾风诀九","疾风诀十",
+            "会心诀七","会心诀八","破军诀十二","镇心功七","镇心功八","镇心功十","镇心功十二",
+          ]
+          data = json.loads(Path("data.json").read_text(encoding="utf-8"))
+          byname = {x["name"]: x for x in data["items"]}
+          ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          headers = {"User-Agent": ua, "Accept-Language": "zh-CN,zh;q=0.9", "Accept": "application/json, text/plain, */*", "Referer": "https://steamcommunity.com/market/", "x-valve-request-type": "queryAction"}
+          results = {}
+          for nm in names:
+              it = byname.get(nm)
+              if not it:
+                  print("missing in data", nm, flush=True); continue
+              h = it["market_hash_name"]
+              q = urllib.parse.urlencode({"q": "QueryPriceHistory", "qp": json.dumps([3301840, h], ensure_ascii=False, separators=(",", ":")), "l": "schinese"})
+              url = "https://steamcommunity.com/market/actions?" + q
+              last = ""; got = None
+              for attempt in range(5):
+                  try:
+                      req = urllib.request.Request(url, headers=headers)
+                      with urllib.request.urlopen(req, timeout=30) as r:
+                          body = json.loads(r.read().decode("utf-8", "replace"))
+                      d = body.get("data") if isinstance(body, dict) else None
+                      prices = (d or {}).get("prices") or []
+                      out = [[int(row.get("time") or 0), float(row.get("price_median") or 0), int(row.get("purchases") or 0)] for row in prices if isinstance(row, dict)]
+                      got = {"name": nm, "current_usd": it.get("price_usd"), "prices": out}
+                      print("ok", nm, len(out), flush=True)
+                      break
+                  except Exception as e:
+                      last = repr(e)
+                      time.sleep(12 if "429" in last else 2)
+              if got is None:
+                  print("FAIL", nm, last, flush=True)
+                  got = {"name": nm, "current_usd": it.get("price_usd"), "error": last, "prices": []}
+              results[h] = got
+              time.sleep(1.0)
+          out = {"fetched_at": datetime.now(timezone(timedelta(hours=8))).isoformat(timespec="seconds"), "rate": data.get("usd_cny_rate", 6.71), "items": results}
+          Path("history_passive.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+          print("saved", len(results))
+          PY
+      - name: Commit passive history
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history_passive.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo nochange; exit 0; fi
+          git commit -m "probe: passive price history"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            sleep 2
+          done
