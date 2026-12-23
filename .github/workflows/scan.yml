@@ -73,35 +73,3 @@ jobs:
             git commit -m "data: $(TZ=Asia/Shanghai date +'%F %H:%M')"
             git push
           fi
-
-  deploy-pages:
-    needs: scan
-    if: needs.scan.result == 'success'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          ref: main
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - name: Stage site
-        run: |
-          mkdir -p _site
-          cp index.html _site/index.html
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
