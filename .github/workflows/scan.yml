@@ -9,14 +9,7 @@ on:
     paths-ignore:
       - "data.json"
       - "index.html"
-      - "probe*.json"
-      - "probe*.log"
-      - "market_search.html"
-      - "api_test*"
-      - "cookies.txt"
       - "run.log"
-      - "debug.log"
-      - "fetch.log"
       - "exit_code.txt"
 
 permissions:
@@ -39,15 +32,29 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Probe API
+      - name: Prepare source files
         run: |
-          base64 -d probe2.py.gz.b64 | gunzip > probe2.py
-          python3 probe2.py
+          base64 -d scan.py.gz.b64 | gunzip > scan.py
+          base64 -d template.html.gz.b64 | gunzip > template.html
 
-      - name: Commit probe output
+      - name: Scan Steam market
+        run: |
+          set +e
+          python scan.py --out data.json --html index.html > run.log 2>&1
+          rc=$?
+          cat run.log
+          echo "$rc" > exit_code.txt
+          exit $rc
+
+      - name: Commit latest data
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          if git diff --cached --quiet; then echo "no changes"; else git commit -m "debug: $(TZ=Asia/Shanghai date +'%F %H:%M:%S')"; git push; fi
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "data: $(TZ=Asia/Shanghai date +'%F %H:%M')"
+            git push
+          fi
