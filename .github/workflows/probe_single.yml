@@ -24,10 +24,9 @@ jobs:
       - name: Commit result
         if: always()
         run: |
-          test -f probe_single_out.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add probe_single_out.json
+          git add probe_single_out.json probe_*.html
           if git diff --cached --quiet; then echo 'no changes'; else
             git commit -m "probe: single material result"
             for i in 1 2 3 4 5; do
