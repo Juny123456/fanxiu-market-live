@@ -1,0 +1,90 @@
+name: fetch-selected-price-history
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/history_select.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  history-select:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Fetch selected price history
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.parse, json, time
+          from pathlib import Path
+          from datetime import datetime, timezone, timedelta
+
+          names = [
+            "万象诀九","万象诀十","万象诀十一","万象诀十二",
+            "御灵诀七","御灵诀八","御灵诀十一","御灵诀十二",
+            "锋魄妖丹·低阶","锋魄妖丹·高阶","岩魄妖丹·低阶","岩魄妖丹·高阶","血魄妖丹·低阶","血魄妖丹·高阶","虚天灵晶",
+            "疾风诀十一","疾风诀十二","寒瘴诀六","寒瘴诀七","寒瘴诀九","枯荣诀十一","枯荣诀十二",
+            "熔甲诀九","熔甲诀十","焚金诀十二","长春功十二","破妄诀十二","会心诀十二",
+            "缠藤诀十二","回春功十二","既济功十二","护体功十二","淬金功十二","炎壤功十二",
+            "万象诀书","寒瘴诀书","瑶光龙吟","105级先天箱","105级完美箱",
+          ]
+          data = json.loads(Path("data.json").read_text(encoding="utf-8"))
+          byname = {x["name"]: x for x in data["items"]}
+          ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          headers = {"User-Agent": ua, "Accept-Language": "zh-CN,zh;q=0.9", "Accept": "application/json, text/plain, */*", "Referer": "https://steamcommunity.com/market/", "x-valve-request-type": "queryAction"}
+          results = {}
+          for nm in names:
+              it = byname.get(nm)
+              if not it:
+                  print("missing in data", nm, flush=True); continue
+              h = it["market_hash_name"]
+              q = urllib.parse.urlencode({"q": "QueryPriceHistory", "qp": json.dumps([3301840, h], ensure_ascii=False, separators=(",", ":")), "l": "schinese"})
+              url = "https://steamcommunity.com/market/actions?" + q
+              last = ""
+              got = None
+              for attempt in range(4):
+                  try:
+                      req = urllib.request.Request(url, headers=headers)
+                      with urllib.request.urlopen(req, timeout=30) as r:
+                          body = json.loads(r.read().decode("utf-8", "replace"))
+                      d = body.get("data") if isinstance(body, dict) else None
+                      prices = (d or {}).get("prices") or []
+                      out = []
+                      for row in prices:
+                          if isinstance(row, dict):
+                              out.append([int(row.get("time") or 0), float(row.get("price_median") or 0), int(row.get("purchases") or 0)])
+                      got = {"name": nm, "current_usd": it.get("price_usd"), "prices": out}
+                      print("ok", nm, len(out), flush=True)
+                      break
+                  except Exception as e:
+                      last = repr(e)
+                      time.sleep(8 if "429" in last else 2)
+              if got is None:
+                  print("FAIL", nm, last, flush=True)
+                  got = {"name": nm, "current_usd": it.get("price_usd"), "error": last, "prices": []}
+              results[h] = got
+              time.sleep(0.8)
+          out = {"fetched_at": datetime.now(timezone(timedelta(hours=8))).isoformat(timespec="seconds"), "rate": data.get("usd_cny_rate", 6.71), "items": results}
+          Path("history_select.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+          print("saved", len(results))
+          PY
+      - name: Commit selected history
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history_select.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo nochange; exit 0; fi
+          git commit -m "probe: selected price history"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            sleep 2
+          done
