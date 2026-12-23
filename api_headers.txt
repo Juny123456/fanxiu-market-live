@@ -1,0 +1,8 @@
+HTTP/1.1 400 Bad Request
+Server: nginx
+Content-Length: 0
+Date: Wed, 23 Dec 2026 18:12:49 GMT
+Connection: close
+Set-Cookie: timezoneName=America%2FLos_Angeles; Max-Age=31536000; Path=/; Expires=Thu, 23 Dec 2027 18:12:49 GMT; Secure; SameSite=None
+Set-Cookie: steamCountry=US%7Cd9722dc868874548517feb84d7c90f33; Path=/; HttpOnly; Secure; SameSite=None
+
