@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T02:51:52+08:00",
- "generated_ts": 1798051912,
- "scan_seconds": 8.7,
+ "generated_at": "2026-12-24T03:34:17+08:00",
+ "generated_ts": 1798054457,
+ "scan_seconds": 9.2,
  "requests": 8,
  "appid": 3301840,
  "currency": "CNY",
@@ -364,7 +364,7 @@
    "price": 0.2,
    "price_cents": 20,
    "price_usd": 0.03,
-   "listings": 298,
+   "listings": 307,
    "unit": "—",
    "unit_num": null,
    "note": "本命法宝升级材料",
@@ -1119,6 +1119,21 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%201%20Page"
+  },
+  {
+   "name": "长春功书",
+   "hash_name": "Evergreen Art Manual",
+   "market_hash_name": "Evergreen Art Manual",
+   "type": "功法秘籍",
+   "category": "功法",
+   "price": 0.2,
+   "price_cents": 20,
+   "price_usd": 0.03,
+   "listings": 36,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Manual"
   },
   {
    "name": "赤傀术二",
@@ -2749,7 +2764,7 @@
    "price": 0.27,
    "price_cents": 27,
    "price_usd": 0.04,
-   "listings": 50,
+   "listings": 49,
    "unit": "—",
    "unit_num": null,
    "note": "",
@@ -3296,6 +3311,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Slayer%20Token"
   },
   {
+   "name": "既济功三",
+   "hash_name": "Harmonized Elements Art Layer 3 Page",
+   "market_hash_name": "Harmonized Elements Art Layer 3 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 0.27,
+   "price_cents": 27,
+   "price_usd": 0.04,
+   "listings": 23,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%203%20Page"
+  },
+  {
    "name": "靴履初芯微包",
    "hash_name": "Micro Footwear Basic Spirit Core Pack",
    "market_hash_name": "Micro Footwear Basic Spirit Core Pack",
@@ -3341,21 +3371,6 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Helmet%20Basic%20Spirit%20Core%20Pack"
   },
   {
-   "name": "既济功三",
-   "hash_name": "Harmonized Elements Art Layer 3 Page",
-   "market_hash_name": "Harmonized Elements Art Layer 3 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 0.27,
-   "price_cents": 27,
-   "price_usd": 0.04,
-   "listings": 22,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%203%20Page"
-  },
-  {
    "name": "武器进芯微包",
    "hash_name": "Micro Weapon Advanced Spirit Core Pack",
    "market_hash_name": "Micro Weapon Advanced Spirit Core Pack",
@@ -3384,21 +3399,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Middle%20Qi%20Stone%20Pack"
-  },
-  {
-   "name": "青锋诀一",
-   "hash_name": "Azure Edge Art Layer 1 Page",
-   "market_hash_name": "Azure Edge Art Layer 1 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 0.27,
-   "price_cents": 27,
-   "price_usd": 0.04,
-   "listings": 22,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Edge%20Art%20Layer%201%20Page"
   },
   {
    "name": "傀儡高芯微包",
@@ -3489,6 +3489,21 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Tide%20Art%20Layer%204%20Page"
+  },
+  {
+   "name": "青锋诀一",
+   "hash_name": "Azure Edge Art Layer 1 Page",
+   "market_hash_name": "Azure Edge Art Layer 1 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 0.27,
+   "price_cents": 27,
+   "price_usd": 0.04,
+   "listings": 21,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Edge%20Art%20Layer%201%20Page"
   },
   {
    "name": "游历仙子",
@@ -4061,6 +4076,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Earthfiend%20Tempering%20Sand%20Pack"
   },
   {
+   "name": "镇心功三",
+   "hash_name": "Steadfast Heart Art Layer 3 Page",
+   "market_hash_name": "Steadfast Heart Art Layer 3 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 0.27,
+   "price_cents": 27,
+   "price_usd": 0.04,
+   "listings": 5,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%203%20Page"
+  },
+  {
    "name": "筑基液后小包",
    "hash_name": "Small Late Foundation Dew Pack",
    "market_hash_name": "Small Late Foundation Dew Pack",
@@ -4149,21 +4179,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Tempered%20Metal%20Art%20Manual"
-  },
-  {
-   "name": "长春功书",
-   "hash_name": "Evergreen Art Manual",
-   "market_hash_name": "Evergreen Art Manual",
-   "type": "功法秘籍",
-   "category": "功法",
-   "price": 0.34,
-   "price_cents": 34,
-   "price_usd": 0.05,
-   "listings": 34,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Manual"
   },
   {
    "name": "万毒圣女",
@@ -4524,21 +4539,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Body%20Ward%20Art%20Layer%2011%20Page"
-  },
-  {
-   "name": "镇心功三",
-   "hash_name": "Steadfast Heart Art Layer 3 Page",
-   "market_hash_name": "Steadfast Heart Art Layer 3 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 0.34,
-   "price_cents": 34,
-   "price_usd": 0.05,
-   "listings": 5,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%203%20Page"
   },
   {
    "name": "筑基液中小包",
@@ -5029,7 +5029,7 @@
    "price": 0.47,
    "price_cents": 47,
    "price_usd": 0.07,
-   "listings": 20,
+   "listings": 21,
    "unit": "—",
    "unit_num": null,
    "note": "洗练一个法宝被动槽",
@@ -6446,21 +6446,6 @@
    "url": "https://steamcommunity.com/market/listings/3301840/HupoLiuguang"
   },
   {
-   "name": "会心诀六",
-   "hash_name": "Keen Strike Art Layer 6 Page",
-   "market_hash_name": "Keen Strike Art Layer 6 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 0.94,
-   "price_cents": 94,
-   "price_usd": 0.14,
-   "listings": 10,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Keen%20Strike%20Art%20Layer%206%20Page"
-  },
-  {
    "name": "凝神功三",
    "hash_name": "Still Mind Art Layer 3 Page",
    "market_hash_name": "Still Mind Art Layer 3 Page",
@@ -7196,6 +7181,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Orb%20Advanced%20Spirit%20Core%20Pack"
   },
   {
+   "name": "疾风诀六",
+   "hash_name": "Gale Art Layer 6 Page",
+   "market_hash_name": "Gale Art Layer 6 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 1.07,
+   "price_cents": 107,
+   "price_usd": 0.16,
+   "listings": 12,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Layer%206%20Page"
+  },
+  {
    "name": "寒锋诀五",
    "hash_name": "Frost Edge Art Layer 5 Page",
    "market_hash_name": "Frost Edge Art Layer 5 Page",
@@ -7241,6 +7241,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Blazing%20Earth%20Art%20Layer%205%20Page"
   },
   {
+   "name": "项链高芯小包",
+   "hash_name": "Small Necklace Superior Spirit Core Pack",
+   "market_hash_name": "Small Necklace Superior Spirit Core Pack",
+   "type": "装备养成资源包",
+   "category": "箱子/道具",
+   "price": 1.07,
+   "price_cents": 107,
+   "price_usd": 0.16,
+   "listings": 6,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Small%20Necklace%20Superior%20Spirit%20Core%20Pack"
+  },
+  {
    "name": "寒锋诀六",
    "hash_name": "Frost Edge Art Layer 6 Page",
    "market_hash_name": "Frost Edge Art Layer 6 Page",
@@ -7269,21 +7284,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%2010%20Page"
-  },
-  {
-   "name": "疾风诀六",
-   "hash_name": "Gale Art Layer 6 Page",
-   "market_hash_name": "Gale Art Layer 6 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 1.14,
-   "price_cents": 114,
-   "price_usd": 0.17,
-   "listings": 12,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Layer%206%20Page"
   },
   {
    "name": "破妄诀五",
@@ -7361,21 +7361,6 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%205%20Page"
   },
   {
-   "name": "项链高芯小包",
-   "hash_name": "Small Necklace Superior Spirit Core Pack",
-   "market_hash_name": "Small Necklace Superior Spirit Core Pack",
-   "type": "装备养成资源包",
-   "category": "箱子/道具",
-   "price": 1.14,
-   "price_cents": 114,
-   "price_usd": 0.17,
-   "listings": 6,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Small%20Necklace%20Superior%20Spirit%20Core%20Pack"
-  },
-  {
    "name": "腰带高芯小包",
    "hash_name": "Small Belt Superior Spirit Core Pack",
    "market_hash_name": "Small Belt Superior Spirit Core Pack",
@@ -7434,21 +7419,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Orb%20Superior%20Spirit%20Core%20Pack"
-  },
-  {
-   "name": "长春功五",
-   "hash_name": "Evergreen Art Layer 5 Page",
-   "market_hash_name": "Evergreen Art Layer 5 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 1.21,
-   "price_cents": 121,
-   "price_usd": 0.18,
-   "listings": 8,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Layer%205%20Page"
   },
   {
    "name": "噬灵诀九",
@@ -7539,6 +7509,21 @@
    "unit_num": null,
    "note": "至宝品质",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Treasure%20Catalyst%20Pack"
+  },
+  {
+   "name": "会心诀六",
+   "hash_name": "Keen Strike Art Layer 6 Page",
+   "market_hash_name": "Keen Strike Art Layer 6 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 1.27,
+   "price_cents": 127,
+   "price_usd": 0.19,
+   "listings": 9,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Keen%20Strike%20Art%20Layer%206%20Page"
   },
   {
    "name": "地心火莲小包",
@@ -7721,6 +7706,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%2010%20Page"
   },
   {
+   "name": "碧萝芳华",
+   "hash_name": "BiluoFanghua",
+   "market_hash_name": "BiluoFanghua",
+   "type": "时装",
+   "category": "箱子/道具",
+   "price": 1.54,
+   "price_cents": 154,
+   "price_usd": 0.23,
+   "listings": 24,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/BiluoFanghua"
+  },
+  {
    "name": "破妄诀六",
    "hash_name": "Illusion Break Art Layer 6 Page",
    "market_hash_name": "Illusion Break Art Layer 6 Page",
@@ -7766,21 +7766,6 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%2012%20Page"
   },
   {
-   "name": "碧萝芳华",
-   "hash_name": "BiluoFanghua",
-   "market_hash_name": "BiluoFanghua",
-   "type": "时装",
-   "category": "箱子/道具",
-   "price": 1.61,
-   "price_cents": 161,
-   "price_usd": 0.24,
-   "listings": 24,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/BiluoFanghua"
-  },
-  {
    "name": "青帝长生",
    "hash_name": "QingdiChangsheng",
    "market_hash_name": "QingdiChangsheng",
@@ -7796,19 +7781,19 @@
    "url": "https://steamcommunity.com/market/listings/3301840/QingdiChangsheng"
   },
   {
-   "name": "既济功七",
-   "hash_name": "Harmonized Elements Art Layer 7 Page",
-   "market_hash_name": "Harmonized Elements Art Layer 7 Page",
+   "name": "长春功五",
+   "hash_name": "Evergreen Art Layer 5 Page",
+   "market_hash_name": "Evergreen Art Layer 5 Page",
    "type": "功法残页",
    "category": "功法",
    "price": 1.61,
    "price_cents": 161,
    "price_usd": 0.24,
-   "listings": 8,
+   "listings": 7,
    "unit": "—",
    "unit_num": null,
    "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%207%20Page"
+   "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Layer%205%20Page"
   },
   {
    "name": "会心诀七",
@@ -7824,6 +7809,21 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Keen%20Strike%20Art%20Layer%207%20Page"
+  },
+  {
+   "name": "既济功七",
+   "hash_name": "Harmonized Elements Art Layer 7 Page",
+   "market_hash_name": "Harmonized Elements Art Layer 7 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 1.68,
+   "price_cents": 168,
+   "price_usd": 0.25,
+   "listings": 7,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%207%20Page"
   },
   {
    "name": "回春功十二",
@@ -8004,21 +8004,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Starlight%20Tempering%20Sand%20Pack"
-  },
-  {
-   "name": "既济功十二",
-   "hash_name": "Harmonized Elements Art Layer 12 Page",
-   "market_hash_name": "Harmonized Elements Art Layer 12 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 1.81,
-   "price_cents": 181,
-   "price_usd": 0.27,
-   "listings": 5,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%2012%20Page"
   },
   {
    "name": "噬灵诀十",
@@ -9401,6 +9386,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%2011%20Page"
   },
   {
+   "name": "既济功十二",
+   "hash_name": "Harmonized Elements Art Layer 12 Page",
+   "market_hash_name": "Harmonized Elements Art Layer 12 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 4.43,
+   "price_cents": 443,
+   "price_usd": 0.66,
+   "listings": 4,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%2012%20Page"
+  },
+  {
    "name": "寒冰芝中包",
    "hash_name": "Medium Hanbing Zhi Pack",
    "market_hash_name": "Medium Hanbing Zhi Pack",
@@ -10496,6 +10496,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Armor%20Art%20Layer%205%20Page"
   },
   {
+   "name": "熔甲诀七",
+   "hash_name": "Molten Armor Art Layer 7 Page",
+   "market_hash_name": "Molten Armor Art Layer 7 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 29.93,
+   "price_cents": 2993,
+   "price_usd": 4.46,
+   "listings": 1,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Armor%20Art%20Layer%207%20Page"
+  },
+  {
    "name": "御龙曜金",
    "hash_name": "Solar Dragon Lord",
    "market_hash_name": "Solar Dragon Lord",
@@ -10509,21 +10524,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Solar%20Dragon%20Lord"
-  },
-  {
-   "name": "熔甲诀七",
-   "hash_name": "Molten Armor Art Layer 7 Page",
-   "market_hash_name": "Molten Armor Art Layer 7 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 34.96,
-   "price_cents": 3496,
-   "price_usd": 5.21,
-   "listings": 1,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Armor%20Art%20Layer%207%20Page"
   },
   {
    "name": "熔甲诀九",
