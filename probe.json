@@ -1,5 +1,47 @@
 {
- "listing_status": "ok",
- "listing_len": 194238,
- "item_nameid": null
+ "listing_len": 194237,
+ "item_nameid": [],
+ "itemNameId": [],
+ "orderbook": [
+  "ureCount\\\":0,\\\"fetchFailureReason\\\":null,\\\"fetchMeta\\\":null,\\\"isInvalidated\\\":false,\\\"status\\\":\\\"success\\\",\\\"fetchStatus\\\":\\\"idle\\\"},\\\"queryKey\\\":[\\\"market\\\",\\\"orderbook\\\",3301840,\\\"Void Spirit Crystal\\\"],\\\"queryHash\\\":\\\"[\\\\\\\"market\\\\\\\",\\\\\\\"orderbook\\\\\\\",3301840,\\\\\\\"Void Spirit Crystal\\\\\\\"]\\\"},{\\\"state\\\":{\\\"data\\\":{\\\"version\\\":1,\\\"preference_state\\\":0},\\\"dataUpdateCount\\\":1,\\\"dataUpdatedAt\\\":1798253943976,\\\"error\\\":n",
+  "se,\\\"status\\\":\\\"success\\\",\\\"fetchStatus\\\":\\\"idle\\\"},\\\"queryKey\\\":[\\\"market\\\",\\\"orderbook\\\",3301840,\\\"Void Spirit Crystal\\\"],\\\"queryHash\\\":\\\"[\\\\\\\"market\\\\\\\",\\\\\\\"orderbook\\\\\\\",3301840,\\\\\\\"Void Spirit Crystal\\\\\\\"]\\\"},{\\\"state\\\":{\\\"data\\\":{\\\"version\\\":1,\\\"preference_state\\\":0},\\\"dataUpdateCount\\\":1,\\\"dataUpdatedAt\\\":1798253943976,\\\"error\\\":null,\\\"errorUpdateCount\\\":0,\\\"errorUpdatedAt\\\":0,\\\"fetchFailureCount\\\":0,\\\"fetchFa"
+ ],
+ "OrderBook": [
+  "ureCount\\\":0,\\\"fetchFailureReason\\\":null,\\\"fetchMeta\\\":null,\\\"isInvalidated\\\":false,\\\"status\\\":\\\"success\\\",\\\"fetchStatus\\\":\\\"idle\\\"},\\\"queryKey\\\":[\\\"market\\\",\\\"orderbook\\\",3301840,\\\"Void Spirit Crystal\\\"],\\\"queryHash\\\":\\\"[\\\\\\\"market\\\\\\\",\\\\\\\"orderbook\\\\\\\",3301840,\\\\\\\"Void Spirit Crystal\\\\\\\"]\\\"},{\\\"state\\\":{\\\"data\\\":{\\\"version\\\":1,\\\"preference_state\\\":0},\\\"dataUpdateCount\\\":1,\\\"dataUpdatedAt\\\":1798253943976,\\\"error\\\":n",
+  "se,\\\"status\\\":\\\"success\\\",\\\"fetchStatus\\\":\\\"idle\\\"},\\\"queryKey\\\":[\\\"market\\\",\\\"orderbook\\\",3301840,\\\"Void Spirit Crystal\\\"],\\\"queryHash\\\":\\\"[\\\\\\\"market\\\\\\\",\\\\\\\"orderbook\\\\\\\",3301840,\\\\\\\"Void Spirit Crystal\\\\\\\"]\\\"},{\\\"state\\\":{\\\"data\\\":{\\\"version\\\":1,\\\"preference_state\\\":0},\\\"dataUpdateCount\\\":1,\\\"dataUpdatedAt\\\":1798253943976,\\\"error\\\":null,\\\"errorUpdateCount\\\":0,\\\"errorUpdatedAt\\\":0,\\\"fetchFailureCount\\\":0,\\\"fetchFa"
+ ],
+ "buy_order": [],
+ "buyOrder": [
+  "301840,\\\"strItemName\\\":\\\"Void Spirit Crystal\\\",\\\"filters\\\":{},\\\"accessoryFilters\\\":{},\\\"propertyFilters\\\":{}},\\\"initialSelectedListing\\\":null,\\\"myOrders\\\":{\\\"rgBuyOrders\\\":[],\\\"rgSellOrders\\\":[]},\\\"bCommodity\\\":true,\\\"focusedSellOrderAssetID\\\":null,\\\"bUnplayedAppWarning\\\":false}\"],\"clientAssets\":{\"js\":[{\"href\":\"https://cdn.akamai.steamstatic.com/steamcommunity/public/ssr/Hg5-DUcn.js\",\"integrity\":\"sha384-9POnI5Xlq+Bbb",
+  "y\\\",3301840,\\\"Void Spirit Crystal\\\"],\\\"queryHash\\\":\\\"[\\\\\\\"market\\\\\\\",\\\\\\\"pricehistory\\\\\\\",3301840,\\\\\\\"Void Spirit Crystal\\\\\\\"]\\\"},{\\\"state\\\":{\\\"data\\\":{\\\"amtMaxBuyOrder\\\":419,\\\"amtMinSellOrder\\\":566,\\\"eCurrency\\\":1,\\\"cBuyOrders\\\":29,\\\"cSellOrders\\\":10,\\\"rgCompactBuyOrders\\\":[419,10,415,5,374,2,329,4,296,2,163,1,147,1,73,1,14,1,5,2],\\\"rgCompactSellOrders\\\":[566,2,595,1,680,1,696,1,745,1,784,2,788,1,969,1]},\\\"dataUpdat",
+  "market\\\\\\\",\\\\\\\"pricehistory\\\\\\\",3301840,\\\\\\\"Void Spirit Crystal\\\\\\\"]\\\"},{\\\"state\\\":{\\\"data\\\":{\\\"amtMaxBuyOrder\\\":419,\\\"amtMinSellOrder\\\":566,\\\"eCurrency\\\":1,\\\"cBuyOrders\\\":29,\\\"cSellOrders\\\":10,\\\"rgCompactBuyOrders\\\":[419,10,415,5,374,2,329,4,296,2,163,1,147,1,73,1,14,1,5,2],\\\"rgCompactSellOrders\\\":[566,2,595,1,680,1,696,1,745,1,784,2,788,1,969,1]},\\\"dataUpdateCount\\\":1,\\\"dataUpdatedAt\\\":1798253943960,\\\"error\\\":null,",
+  "oid Spirit Crystal\\\\\\\"]\\\"},{\\\"state\\\":{\\\"data\\\":{\\\"amtMaxBuyOrder\\\":419,\\\"amtMinSellOrder\\\":566,\\\"eCurrency\\\":1,\\\"cBuyOrders\\\":29,\\\"cSellOrders\\\":10,\\\"rgCompactBuyOrders\\\":[419,10,415,5,374,2,329,4,296,2,163,1,147,1,73,1,14,1,5,2],\\\"rgCompactSellOrders\\\":[566,2,595,1,680,1,696,1,745,1,784,2,788,1,969,1]},\\\"dataUpdateCount\\\":1,\\\"dataUpdatedAt\\\":1798253943960,\\\"error\\\":null,\\\"errorUpdateCount\\\":0,\\\"errorUpdatedAt\\\":0,\\",
+  "8FF1WUrxI\"},{\"regex\":\"^\\\\/market\\\\/history\\\\/?$\",\"hash\":\"0u8FF1WUrxI\"},{\"regex\":\"^\\\\/market\\\\/activelistings\\\\/?$\",\"hash\":\"0u8FF1WUrxI\"},{\"regex\":\"^\\\\/market\\\\/buyorders\\\\/?$\",\"hash\":\"0u8FF1WUrxI\"},{\"regex\":\"^\\\\/market\\\\/listings(?:\\\\/([^/]+?))(?:\\\\/([^/]+?))(?:\\\\/([^/]+?))?\\\\/?$\",\"hash\":\"0u8FF1WUrxI\"},{\"regex\":\"^\\\\/market\\\\/search\\\\/?$\",\"hash\":\"0u8FF1WUrxI\"},{\"regex\":\"^\\\\/workshop\\\\/browse\\\\/?$\",\"hash\":\"SWTiS8saFlI\""
+ ],
+ "highest_buy": [],
+ "lowest_sell": [],
+ "Market_LoadOrderSpread": [],
+ "strMinSell": [],
+ "cBuyOrders": [
+  "\"market\\\\\\\",\\\\\\\"pricehistory\\\\\\\",3301840,\\\\\\\"Void Spirit Crystal\\\\\\\"]\\\"},{\\\"state\\\":{\\\"data\\\":{\\\"amtMaxBuyOrder\\\":419,\\\"amtMinSellOrder\\\":566,\\\"eCurrency\\\":1,\\\"cBuyOrders\\\":29,\\\"cSellOrders\\\":10,\\\"rgCompactBuyOrders\\\":[419,10,415,5,374,2,329,4,296,2,163,1,147,1,73,1,14,1,5,2],\\\"rgCompactSellOrders\\\":[566,2,595,1,680,1,696,1,745,1,784,2,788,1,969,1]},\\\"dataUpdateCount\\\":1,\\\"dataUpdatedAt\\\":1798253943960,\\\"error\\\":null"
+ ],
+ "market/actions": [],
+ "itemordershistogram": [],
+ "scripts": [
+  "https://cdn.akamai.steamstatic.com/steamcommunity/public/ssr/Hg5-DUcn.js",
+  "https://cdn.akamai.steamstatic.com/steamcommunity/public/ssr/B8DrUvjs.js",
+  "https://cdn.akamai.steamstatic.com/steamcommunity/public/ssr/Brn2wg6W.js",
+  "https://cdn.akamai.steamstatic.com/steamcommunity/public/ssr/2eHkdG5J.js",
+  "https://cdn.akamai.steamstatic.com/steamcommunity/public/ssr/BkDKJxwX.js"
+ ],
+ "links": [
+  "https://steamcommunity.com/market/\\",
+  "https://steamcommunity.com/market/listings/3301840/Void%20Spirit%20Crystal?l=schinese\\\\u0026currency=23\\",
+  "https://steamcommunity.com/market/listings/3301840/Void%20Spirit%20Crystal?l=tchinese\\\\u0026currency=23\\",
+  "https://steamcommunity.com/market/listings/3301840/Void%20Spirit%20Crystal?l=japanese\\\\u0026currency=23\\",
+  "https://steamcommunity.com/market/listings/3301840/Void%20Spirit%20Crystal?l=koreana\\\\u0026currency=23\\",
+  "https://steamcommunity.com/market/listings/3301840/Void%20Spirit%20Crystal?l=thai\\\\u0026currency=23\\",
+  "https://steamcommunity.com/market/listings/3301840/Void%20Spirit%20Crystal?l=indonesian\\\\u0026currency=23\\",
+  "https://steamcommunity.com/market/listings/3301840/Void%20Spirit%20Crystal?l=malay\\\\u0026currency=23\\"
+ ]
 }
