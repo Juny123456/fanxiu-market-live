@@ -1,0 +1,87 @@
+{
+ "keys": [
+  "app",
+  "asset_description",
+  "cBuyOrders",
+  "cSellOrders",
+  "eCurrency",
+  "strHash",
+  "strMinSellSubtotal",
+  "unPublisherFee",
+  "unSteamFee"
+ ],
+ "results": [
+  {
+   "strHash": "Level 105 Innate Equipment Chest",
+   "cSellOrders": 1,
+   "cBuyOrders": 0,
+   "unSteamFee": 6,
+   "unPublisherFee": 13,
+   "eCurrency": 1,
+   "strMinSellSubtotal": "US$1.49",
+   "asset_description": {
+    "appid": 3301840,
+    "classid": "9307974850",
+    "background_color": "1B2330",
+    "icon_url": "9hyYvNt9gCCECKXcHM4kIX4rS-EU5wepouZB7EbJZ_YaofZqQ3rsEuVmaJq87ZuuV3Bng_LQRVurcbp0dgYj9gG0PuGTk1K0nq-M-XtbxoDHIstBmyS-4cEfDf-HBZ5GLlhpI4dNCg",
+    "descriptions": [],
+    "tradable": true,
+    "actions": [],
+    "owner_descriptions": [],
+    "owner_actions": [],
+    "fraudwarnings": [],
+    "name": "105级先天箱",
+    "name_color": "D4AF37",
+    "type": "装备箱",
+    "market_name": "105级先天箱",
+    "market_hash_name": "Level 105 Innate Equipment Chest",
+    "market_actions": [],
+    "commodity": true,
+    "tags": [],
+    "market_bucket_group_name": "105级先天箱",
+    "market_bucket_group_id": ""
+   },
+   "app": {
+    "appid": 3301840,
+    "strName": "凡修",
+    "strIcon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3301840/687d0b1d4bf8dcd44cdf4c844997483b75296bd3.jpg"
+   }
+  },
+  {
+   "strHash": "Level 105 Perfect Equipment Chest",
+   "cSellOrders": 1,
+   "cBuyOrders": 0,
+   "unSteamFee": 3,
+   "unPublisherFee": 6,
+   "eCurrency": 1,
+   "strMinSellSubtotal": "US$0.74",
+   "asset_description": {
+    "appid": 3301840,
+    "classid": "9296884484",
+    "background_color": "1B2330",
+    "icon_url": "9hyYvNt9gCCECKXcHM4kIX4rS-EU5wepouZB7EbJZ_YaofZqQ3rsEuVmaJq87ZuuV3Bng_LQRVurcbp0dgYj9gG0PuGTk1K0nq-M-XtbxoDHIstBmyS-4cEfDf-HBZ5GLlhpI4dNCg",
+    "descriptions": [],
+    "tradable": true,
+    "actions": [],
+    "owner_descriptions": [],
+    "owner_actions": [],
+    "fraudwarnings": [],
+    "name": "105级完美箱",
+    "name_color": "D4AF37",
+    "type": "装备箱",
+    "market_name": "105级完美箱",
+    "market_hash_name": "Level 105 Perfect Equipment Chest",
+    "market_actions": [],
+    "commodity": true,
+    "tags": [],
+    "market_bucket_group_name": "105级完美箱",
+    "market_bucket_group_id": ""
+   },
+   "app": {
+    "appid": 3301840,
+    "strName": "凡修",
+    "strIcon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3301840/687d0b1d4bf8dcd44cdf4c844997483b75296bd3.jpg"
+   }
+  }
+ ]
+}
