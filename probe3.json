@@ -1,6 +1,38 @@
 {
- "generated_at": "2026-12-26T11:29:00+08:00",
+ "generated_at": "2026-12-26T11:32:13+08:00",
  "data_at": "2026-12-26T11:21:43+08:00",
- "targets": 47,
- "books": []
+ "targets": 44,
+ "books": [],
+ "errors": [
+  {
+   "i": 0,
+   "name": "疾风诀十二",
+   "err": "<HTTPError 429: 'Too Many Requests'>",
+   "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Layer%2012%20Page?l=schinese&currency=23"
+  },
+  {
+   "i": 1,
+   "name": "碎岳诀十二",
+   "err": "<HTTPError 429: 'Too Many Requests'>",
+   "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Sundering%20Art%20Layer%2012%20Page?l=schinese&currency=23"
+  },
+  {
+   "i": 2,
+   "name": "枯荣诀十二",
+   "err": "<HTTPError 429: 'Too Many Requests'>",
+   "url": "https://steamcommunity.com/market/listings/3301840/Withering%20Bloom%20Art%20Layer%2012%20Page?l=schinese&currency=23"
+  },
+  {
+   "i": 3,
+   "name": "寒瘴诀六",
+   "err": "<HTTPError 429: 'Too Many Requests'>",
+   "url": "https://steamcommunity.com/market/listings/3301840/Cold%20Miasma%20Art%20Layer%206%20Page?l=schinese&currency=23"
+  },
+  {
+   "i": 4,
+   "name": "瑶光龙吟",
+   "err": "<HTTPError 429: 'Too Many Requests'>",
+   "url": "https://steamcommunity.com/market/listings/3301840/Luminous%20Dragon%20Maiden?l=schinese&currency=23"
+  }
+ ]
 }
