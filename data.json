@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T11:08:39+08:00",
- "generated_ts": 1798254519,
- "scan_seconds": 8.6,
+ "generated_at": "2026-12-26T11:21:43+08:00",
+ "generated_ts": 1798255303,
+ "scan_seconds": 8.7,
  "requests": 8,
  "appid": 3301840,
  "currency": "CNY",
@@ -34,7 +34,7 @@
    "price": 0.2,
    "price_cents": 20,
    "price_usd": 0.03,
-   "listings": 6772,
+   "listings": 6773,
    "unit": "—",
    "unit_num": null,
    "note": "",
@@ -1166,21 +1166,6 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%201%20Page"
   },
   {
-   "name": "镇心功一",
-   "hash_name": "Steadfast Heart Art Layer 1 Page",
-   "market_hash_name": "Steadfast Heart Art Layer 1 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 0.2,
-   "price_cents": 20,
-   "price_usd": 0.03,
-   "listings": 36,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%201%20Page"
-  },
-  {
    "name": "淬金功一",
    "hash_name": "Tempered Metal Art Layer 1 Page",
    "market_hash_name": "Tempered Metal Art Layer 1 Page",
@@ -1209,6 +1194,21 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Ember%20Puppet%20Art%20Layer%202%20Page"
+  },
+  {
+   "name": "镇心功一",
+   "hash_name": "Steadfast Heart Art Layer 1 Page",
+   "market_hash_name": "Steadfast Heart Art Layer 1 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 0.2,
+   "price_cents": 20,
+   "price_usd": 0.03,
+   "listings": 35,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%201%20Page"
   },
   {
    "name": "护体功书",
@@ -5126,6 +5126,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Late%20Foundation%20Dew%20Pack"
   },
   {
+   "name": "金线草小包",
+   "hash_name": "Small Jinxian Cao Pack",
+   "market_hash_name": "Small Jinxian Cao Pack",
+   "type": "炼丹资源包",
+   "category": "箱子/道具",
+   "price": 0.54,
+   "price_cents": 54,
+   "price_usd": 0.08,
+   "listings": 47,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Small%20Jinxian%20Cao%20Pack"
+  },
+  {
    "name": "青锋诀二",
    "hash_name": "Azure Edge Art Layer 2 Page",
    "market_hash_name": "Azure Edge Art Layer 2 Page",
@@ -5306,21 +5321,6 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Middle%20Qi%20Elixir%20Pack"
   },
   {
-   "name": "金线草小包",
-   "hash_name": "Small Jinxian Cao Pack",
-   "market_hash_name": "Small Jinxian Cao Pack",
-   "type": "炼丹资源包",
-   "category": "箱子/道具",
-   "price": 0.6,
-   "price_cents": 60,
-   "price_usd": 0.09,
-   "listings": 47,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Small%20Jinxian%20Cao%20Pack"
-  },
-  {
    "name": "75级先天箱",
    "hash_name": "Level 75 Innate Equipment Chest",
    "market_hash_name": "Level 75 Innate Equipment Chest",
@@ -5484,6 +5484,21 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Yunyoudaoren"
+  },
+  {
+   "name": "地煞砂小包",
+   "hash_name": "Small Earthfiend Tempering Sand Pack",
+   "market_hash_name": "Small Earthfiend Tempering Sand Pack",
+   "type": "装备养成资源包",
+   "category": "箱子/道具",
+   "price": 0.6,
+   "price_cents": 60,
+   "price_usd": 0.09,
+   "listings": 11,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Small%20Earthfiend%20Tempering%20Sand%20Pack"
   },
   {
    "name": "碧潮诀七",
@@ -6084,21 +6099,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Ninglu%20Sha%20Pack"
-  },
-  {
-   "name": "地煞砂小包",
-   "hash_name": "Small Earthfiend Tempering Sand Pack",
-   "market_hash_name": "Small Earthfiend Tempering Sand Pack",
-   "type": "装备养成资源包",
-   "category": "箱子/道具",
-   "price": 0.81,
-   "price_cents": 81,
-   "price_usd": 0.12,
-   "listings": 11,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Small%20Earthfiend%20Tempering%20Sand%20Pack"
   },
   {
    "name": "天青花微包",
@@ -7376,6 +7376,21 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Origin%20Renewal%20Art%20Layer%206%20Page"
   },
   {
+   "name": "玄刺诀八",
+   "hash_name": "Mire Spike Art Layer 8 Page",
+   "market_hash_name": "Mire Spike Art Layer 8 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 1.14,
+   "price_cents": 114,
+   "price_usd": 0.17,
+   "listings": 3,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Mire%20Spike%20Art%20Layer%208%20Page"
+  },
+  {
    "name": "武器进芯小包",
    "hash_name": "Small Weapon Advanced Spirit Core Pack",
    "market_hash_name": "Small Weapon Advanced Spirit Core Pack",
@@ -7449,21 +7464,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Layer%204%20Page"
-  },
-  {
-   "name": "玄刺诀八",
-   "hash_name": "Mire Spike Art Layer 8 Page",
-   "market_hash_name": "Mire Spike Art Layer 8 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 1.21,
-   "price_cents": 121,
-   "price_usd": 0.18,
-   "listings": 3,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Mire%20Spike%20Art%20Layer%208%20Page"
   },
   {
    "name": "噬灵诀七",
