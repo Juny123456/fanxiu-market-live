@@ -1,4 +1,4 @@
-import json, re, time, random, urllib.request, urllib.parse, sys
+import json, re, time, random, urllib.request, urllib.parse
 
 BASE = 'https://steamcommunity.com'
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
@@ -11,24 +11,23 @@ def get_text(url):
         return r.read().decode('utf-8', 'replace')
 
 D = json.load(open('data.json', encoding='utf-8'))
-top = sorted(D['items'], key=lambda x: -(x.get('price') or 0))[:30]
+top = sorted(D['items'], key=lambda x: -(x.get('price') or 0))[:25]
 sel = {x['hash_name']: x for x in top}
 for x in D['items']:
     if any(k in x['name'] for k in RELEVANT): sel[x['hash_name']] = x
 items = sorted(sel.values(), key=lambda x: -(x.get('price') or 0))
 print('data', D.get('generated_at'), 'targets', len(items), flush=True)
 
-out = []; errors = 0
+out = []; errors = []
 for i, x in enumerate(items):
     url = BASE + '/market/listings/3301840/' + urllib.parse.quote(x['hash_name'], safe='') + '?l=schinese&currency=23'
     try:
         body = get_text(url)
     except Exception as e:
-        errors += 1
+        errors.append({'i': i, 'name': x['name'], 'err': repr(e), 'url': url})
         print('ERR', i, x['name'], repr(e), flush=True)
-        if errors >= 5: print('too many errors, stop', flush=True); break
-        time.sleep(3); continue
-    errors = 0
+        if len(errors) >= 5: print('too many errors, stop', flush=True); break
+        time.sleep(4); continue
     flat = body.replace('\\"', '"')
     def ain(pat):
         m = re.search(pat, flat); return int(m.group(1)) if m else None
@@ -38,8 +37,8 @@ for i, x in enumerate(items):
     rec = {'name': x['name'], 'hash_name': x['hash_name'], 'ask_cny': x.get('price'), 'ask_sub_usd': x.get('price_usd'), 'listings': x.get('listings'), 'max_buy_usd_cents': ain(r'amtMaxBuyOrder"\s*:\s*(\d+)'), 'min_sell_usd_cents': ain(r'amtMinSellOrder"\s*:\s*(\d+)'), 'cBuyOrders': ain(r'cBuyOrders"\s*:\s*(\d+)'), 'cSellOrders': ain(r'cSellOrders"\s*:\s*(\d+)'), 'buy_levels': nums(mb)[:16], 'sell_levels': nums(ms)[:16]}
     out.append(rec)
     if i % 10 == 0: print(i + 1, x['name'], rec['max_buy_usd_cents'], rec['min_sell_usd_cents'], flush=True)
-    time.sleep(random.uniform(0.8, 1.2))
+    time.sleep(random.uniform(0.9, 1.3))
 
-res = {'generated_at': time.strftime('%Y-%m-%dT%H:%M:%S+08:00', time.gmtime(time.time() + 8 * 3600)), 'data_at': D.get('generated_at'), 'targets': len(items), 'books': out}
+res = {'generated_at': time.strftime('%Y-%m-%dT%H:%M:%S+08:00', time.gmtime(time.time() + 8 * 3600)), 'data_at': D.get('generated_at'), 'targets': len(items), 'books': out, 'errors': errors}
 open('probe3.json', 'w', encoding='utf-8').write(json.dumps(res, ensure_ascii=False, indent=1))
-print('DONE', len(out), flush=True)
+print('DONE', len(out), 'errors', len(errors), flush=True)
