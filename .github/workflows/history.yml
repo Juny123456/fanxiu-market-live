@@ -8,9 +8,9 @@ on:
       - "history.py"
       - ".github/workflows/history.yml"
   schedule:
-    # 北京时间每天 03:23 / 05:23 / 08:23 / 12:23 各刷 8 项。
-    # Steam 历史接口约 10 次连续请求后返回 429，所以小批量、5 秒间隔分时跑：
-    # 前两批优先刷新主号在练功法/被动，后两批按最久未刷优先轮换其余。
+    # 北京时间每天 03:23 / 05:23 / 08:23 / 12:23 各刷 12 项。
+    # Steam 历史接口连续请求容易 429，所以小批量、4.5 秒间隔分时跑；
+    # 不在同一任务里再扫全市场，页面由随后的 scan.yml 自动并入新历史摘要。
     - cron: "23 19 * * *"
     - cron: "23 21 * * *"
     - cron: "23 0 * * *"
@@ -26,7 +26,7 @@ concurrency:
 jobs:
   history:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -49,7 +49,7 @@ jobs:
             *) mode="--exclude-priority" ;;
           esac
           echo "history batch mode=$mode (Beijing hour=$hour)"
-          python3 history.py $mode --stale-first --limit 8 --delay 5.0 --retries 1 2>&1 | tee history_run.log
+          python3 history.py $mode --stale-first --limit 12 --delay 4.5 --retries 1 2>&1 | tee history_run.log
 
       - name: Upload history log
         if: always()
@@ -59,16 +59,6 @@ jobs:
           path: history_run.log
           if-no-files-found: ignore
 
-      - name: Rebuild market page with new history
-        env:
-          USD_CNY_RATE: "6.71"
-          STEAM_RETRIES: "3"
-          STEAM_RETRY_BASE: "20"
-        run: |
-          set -o pipefail
-          python3 scan.py --out data.json --html index.html --status scan_status.json 2>&1 | tee scan_after_history.log || echo "scan failed; keep previous data.json/index.html"
-          rm -f scan_after_history.log
-
       - name: Commit history data
         if: always()
         run: |
@@ -76,7 +66,7 @@ jobs:
           git checkout -B main origin/main
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add history_data.json history_summary.json history_status.json data.json index.html scan_status.json
+          git add history_data.json history_summary.json history_status.json
           if git diff --cached --quiet; then
             echo "No history changes"
             exit 0
