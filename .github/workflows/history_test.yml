@@ -22,17 +22,17 @@ jobs:
       - name: Small history batch
         run: |
           cp history_data.json /tmp/test_history.json
-          python3 history.py --history /tmp/test_history.json --summary /tmp/test_summary.json --status /tmp/test_status.json --limit 8 --delay 2.0 --retries 1 > history_test.log 2>&1 || true
+          python3 history.py --history /tmp/test_history.json --summary /tmp/test_summary.json --status /tmp/test_status.json --limit 8 --delay 2.0 --retries 1 > history_test.txt 2>&1 || true
           cp /tmp/test_summary.json history_test_summary.json
           cp /tmp/test_status.json history_test_status.json
-          cat history_test.log
+          cat history_test.txt
       - name: Commit test result
         if: always()
         run: |
           set -e
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add history_test.log history_test_summary.json history_test_status.json
+          git add history_test.txt history_test_summary.json history_test_status.json
           if git diff --cached --quiet; then echo nochange; exit 0; fi
           git commit -m 'test: history small batch timing'
           for i in 1 2 3; do
