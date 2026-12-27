@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-28T01:17:12+08:00",
- "generated_ts": 1798391832,
- "scan_seconds": 10.6,
- "requests": 8,
+ "generated_at": "2026-12-28T01:22:46+08:00",
+ "generated_ts": 1798392166,
+ "scan_seconds": 237.5,
+ "requests": 10,
  "appid": 3301840,
  "currency": "CNY",
  "usd_cny_rate": 6.71,
  "price_note": "Steam 未登录接口以美元计价，按固定汇率折算人民币",
  "total": 721,
  "scanned": 721,
- "history_generated_at": "2026-12-28T01:17:01+08:00",
+ "history_generated_at": "2026-12-28T01:18:47+08:00",
  "history_note": "历史成交为成交量加权均价；窗口以历史刷新时间为终点，没有近期成交的条目不显示折价",
  "history_covered": 416,
  "items": [
@@ -1180,29 +1180,6 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Middle%20Foundation%20Dew%20Pack"
   },
   {
-   "name": "万象诀书",
-   "hash_name": "Myriad Forms Art Manual",
-   "market_hash_name": "Myriad Forms Art Manual",
-   "type": "功法秘籍",
-   "category": "功法",
-   "price": 0.2,
-   "price_cents": 20,
-   "price_usd": 0.03,
-   "listings": 39,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Manual",
-   "hist": {
-    "d7": 0.21,
-    "d14": 0.21,
-    "v7": 4,
-    "v14": 4,
-    "last": 0.21,
-    "lts": 1798146000
-   }
-  },
-  {
    "name": "长春功书",
    "hash_name": "Evergreen Art Manual",
    "market_hash_name": "Evergreen Art Manual",
@@ -1226,10 +1203,10 @@
    }
   },
   {
-   "name": "万象诀一",
-   "hash_name": "Myriad Forms Art Layer 1 Page",
-   "market_hash_name": "Myriad Forms Art Layer 1 Page",
-   "type": "功法残页",
+   "name": "万象诀书",
+   "hash_name": "Myriad Forms Art Manual",
+   "market_hash_name": "Myriad Forms Art Manual",
+   "type": "功法秘籍",
    "category": "功法",
    "price": 0.2,
    "price_cents": 20,
@@ -1238,14 +1215,14 @@
    "unit": "—",
    "unit_num": null,
    "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%201%20Page",
+   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Manual",
    "hist": {
     "d7": 0.21,
     "d14": 0.21,
     "v7": 4,
-    "v14": 5,
+    "v14": 4,
     "last": 0.21,
-    "lts": 1798038000
+    "lts": 1798146000
    }
   },
   {
@@ -1269,6 +1246,29 @@
     "v14": 5,
     "last": 0.21,
     "lts": 1798308000
+   }
+  },
+  {
+   "name": "万象诀一",
+   "hash_name": "Myriad Forms Art Layer 1 Page",
+   "market_hash_name": "Myriad Forms Art Layer 1 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 0.2,
+   "price_cents": 20,
+   "price_usd": 0.03,
+   "listings": 37,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%201%20Page",
+   "hist": {
+    "d7": 0.21,
+    "d14": 0.21,
+    "v7": 4,
+    "v14": 5,
+    "last": 0.21,
+    "lts": 1798038000
    }
   },
   {
@@ -1523,29 +1523,6 @@
    }
   },
   {
-   "name": "万象诀二",
-   "hash_name": "Myriad Forms Art Layer 2 Page",
-   "market_hash_name": "Myriad Forms Art Layer 2 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 0.2,
-   "price_cents": 20,
-   "price_usd": 0.03,
-   "listings": 30,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%202%20Page",
-   "hist": {
-    "d7": 0.21,
-    "d14": 0.26,
-    "v7": 4,
-    "v14": 9,
-    "last": 0.23,
-    "lts": 1798203600
-   }
-  },
-  {
    "name": "既济功一",
    "hash_name": "Harmonized Elements Art Layer 1 Page",
    "market_hash_name": "Harmonized Elements Art Layer 1 Page",
@@ -1612,6 +1589,29 @@
     "v14": 6,
     "last": 0.21,
     "lts": 1798099200
+   }
+  },
+  {
+   "name": "万象诀二",
+   "hash_name": "Myriad Forms Art Layer 2 Page",
+   "market_hash_name": "Myriad Forms Art Layer 2 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 0.2,
+   "price_cents": 20,
+   "price_usd": 0.03,
+   "listings": 29,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%202%20Page",
+   "hist": {
+    "d7": 0.21,
+    "d14": 0.26,
+    "v7": 4,
+    "v14": 9,
+    "last": 0.23,
+    "lts": 1798203600
    }
   },
   {
@@ -1736,29 +1736,6 @@
    }
   },
   {
-   "name": "缠藤诀五",
-   "hash_name": "Entangling Vine Art Layer 5 Page",
-   "market_hash_name": "Entangling Vine Art Layer 5 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 0.2,
-   "price_cents": 20,
-   "price_usd": 0.03,
-   "listings": 26,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%205%20Page",
-   "hist": {
-    "d7": 0.21,
-    "d14": 0.21,
-    "v7": 1,
-    "v14": 1,
-    "last": 0.21,
-    "lts": 1798376400
-   }
-  },
-  {
    "name": "高阶灵核小包",
    "hash_name": "Small Superior Catalyst Pack",
    "market_hash_name": "Small Superior Catalyst Pack",
@@ -1789,6 +1766,29 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Artifact%20Basic%20Spirit%20Core%20Pack"
   },
   {
+   "name": "缠藤诀五",
+   "hash_name": "Entangling Vine Art Layer 5 Page",
+   "market_hash_name": "Entangling Vine Art Layer 5 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 0.2,
+   "price_cents": 20,
+   "price_usd": 0.03,
+   "listings": 25,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%205%20Page",
+   "hist": {
+    "d7": 0.21,
+    "d14": 0.21,
+    "v7": 1,
+    "v14": 1,
+    "last": 0.21,
+    "lts": 1798376400
+   }
+  },
+  {
    "name": "镇岳功三",
    "hash_name": "Mountain Ward Art Layer 3 Page",
    "market_hash_name": "Mountain Ward Art Layer 3 Page",
@@ -1809,29 +1809,6 @@
     "v14": 11,
     "last": 0.25,
     "lts": 1798210800
-   }
-  },
-  {
-   "name": "万象诀三",
-   "hash_name": "Myriad Forms Art Layer 3 Page",
-   "market_hash_name": "Myriad Forms Art Layer 3 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 0.2,
-   "price_cents": 20,
-   "price_usd": 0.03,
-   "listings": 24,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%203%20Page",
-   "hist": {
-    "d7": 0.21,
-    "d14": 0.26,
-    "v7": 4,
-    "v14": 8,
-    "last": 0.21,
-    "lts": 1798203600
    }
   },
   {
@@ -1904,32 +1881,9 @@
    }
   },
   {
-   "name": "缠藤诀三",
-   "hash_name": "Entangling Vine Art Layer 3 Page",
-   "market_hash_name": "Entangling Vine Art Layer 3 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 0.2,
-   "price_cents": 20,
-   "price_usd": 0.03,
-   "listings": 24,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%203%20Page",
-   "hist": {
-    "d7": 0.21,
-    "d14": 0.21,
-    "v7": 1,
-    "v14": 1,
-    "last": 0.21,
-    "lts": 1798376400
-   }
-  },
-  {
-   "name": "缠藤诀二",
-   "hash_name": "Entangling Vine Art Layer 2 Page",
-   "market_hash_name": "Entangling Vine Art Layer 2 Page",
+   "name": "万象诀三",
+   "hash_name": "Myriad Forms Art Layer 3 Page",
+   "market_hash_name": "Myriad Forms Art Layer 3 Page",
    "type": "功法残页",
    "category": "功法",
    "price": 0.2,
@@ -1939,12 +1893,35 @@
    "unit": "—",
    "unit_num": null,
    "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%202%20Page",
+   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%203%20Page",
+   "hist": {
+    "d7": 0.21,
+    "d14": 0.26,
+    "v7": 4,
+    "v14": 8,
+    "last": 0.21,
+    "lts": 1798203600
+   }
+  },
+  {
+   "name": "缠藤诀三",
+   "hash_name": "Entangling Vine Art Layer 3 Page",
+   "market_hash_name": "Entangling Vine Art Layer 3 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 0.2,
+   "price_cents": 20,
+   "price_usd": 0.03,
+   "listings": 23,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%203%20Page",
    "hist": {
     "d7": 0.21,
     "d14": 0.21,
-    "v7": 2,
-    "v14": 2,
+    "v7": 1,
+    "v14": 1,
     "last": 0.21,
     "lts": 1798376400
    }
@@ -2054,6 +2031,29 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Early%20Foundation%20Dew%20Pack"
+  },
+  {
+   "name": "缠藤诀二",
+   "hash_name": "Entangling Vine Art Layer 2 Page",
+   "market_hash_name": "Entangling Vine Art Layer 2 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 0.2,
+   "price_cents": 20,
+   "price_usd": 0.03,
+   "listings": 22,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%202%20Page",
+   "hist": {
+    "d7": 0.21,
+    "d14": 0.21,
+    "v7": 2,
+    "v14": 2,
+    "last": 0.21,
+    "lts": 1798376400
+   }
   },
   {
    "name": "镇岳功二",
@@ -2278,7 +2278,7 @@
    "price": 0.2,
    "price_cents": 20,
    "price_usd": 0.03,
-   "listings": 12,
+   "listings": 11,
    "unit": "—",
    "unit_num": null,
    "note": "",
@@ -2301,7 +2301,7 @@
    "price": 0.2,
    "price_cents": 20,
    "price_usd": 0.03,
-   "listings": 10,
+   "listings": 9,
    "unit": "—",
    "unit_num": null,
    "note": "",
@@ -4666,29 +4666,6 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Token%20Advanced%20Spirit%20Core%20Pack"
   },
   {
-   "name": "缠藤诀四",
-   "hash_name": "Entangling Vine Art Layer 4 Page",
-   "market_hash_name": "Entangling Vine Art Layer 4 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 0.27,
-   "price_cents": 27,
-   "price_usd": 0.04,
-   "listings": 12,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%204%20Page",
-   "hist": {
-    "d7": 0.28,
-    "d14": 0.4,
-    "v7": 1,
-    "v14": 3,
-    "last": 0.28,
-    "lts": 1798376400
-   }
-  },
-  {
    "name": "项链进芯微包",
    "hash_name": "Micro Necklace Advanced Spirit Core Pack",
    "market_hash_name": "Micro Necklace Advanced Spirit Core Pack",
@@ -4739,6 +4716,29 @@
     "v14": 6,
     "last": 0.28,
     "lts": 1798354800
+   }
+  },
+  {
+   "name": "缠藤诀四",
+   "hash_name": "Entangling Vine Art Layer 4 Page",
+   "market_hash_name": "Entangling Vine Art Layer 4 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 0.27,
+   "price_cents": 27,
+   "price_usd": 0.04,
+   "listings": 11,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%204%20Page",
+   "hist": {
+    "d7": 0.28,
+    "d14": 0.4,
+    "v7": 1,
+    "v14": 3,
+    "last": 0.28,
+    "lts": 1798376400
    }
   },
   {
@@ -5538,29 +5538,6 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Artifact%20Superior%20Spirit%20Core%20Pack"
   },
   {
-   "name": "甘霖功书",
-   "hash_name": "Sweet Rain Art Manual",
-   "market_hash_name": "Sweet Rain Art Manual",
-   "type": "功法秘籍",
-   "category": "功法",
-   "price": 0.34,
-   "price_cents": 34,
-   "price_usd": 0.05,
-   "listings": 6,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Sweet%20Rain%20Art%20Manual",
-   "hist": {
-    "d7": 0.33,
-    "d14": 0.44,
-    "v7": 3,
-    "v14": 5,
-    "last": 0.31,
-    "lts": 1798326000
-   }
-  },
-  {
    "name": "筑基液中小包",
    "hash_name": "Small Middle Foundation Dew Pack",
    "market_hash_name": "Small Middle Foundation Dew Pack",
@@ -5926,29 +5903,6 @@
    }
   },
   {
-   "name": "万象诀四",
-   "hash_name": "Myriad Forms Art Layer 4 Page",
-   "market_hash_name": "Myriad Forms Art Layer 4 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 0.4,
-   "price_cents": 40,
-   "price_usd": 0.06,
-   "listings": 8,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%204%20Page",
-   "hist": {
-    "d7": 0.41,
-    "d14": 0.46,
-    "v7": 4,
-    "v14": 7,
-    "last": 0.41,
-    "lts": 1798203600
-   }
-  },
-  {
    "name": "赤傀术五",
    "hash_name": "Ember Puppet Art Layer 5 Page",
    "market_hash_name": "Ember Puppet Art Layer 5 Page",
@@ -5969,6 +5923,29 @@
     "v14": 11,
     "last": 0.38,
     "lts": 1798200000
+   }
+  },
+  {
+   "name": "万象诀四",
+   "hash_name": "Myriad Forms Art Layer 4 Page",
+   "market_hash_name": "Myriad Forms Art Layer 4 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 0.4,
+   "price_cents": 40,
+   "price_usd": 0.06,
+   "listings": 7,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%204%20Page",
+   "hist": {
+    "d7": 0.41,
+    "d14": 0.46,
+    "v7": 4,
+    "v14": 7,
+    "last": 0.41,
+    "lts": 1798203600
    }
   },
   {
@@ -6124,29 +6101,6 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Fuling%20Cao%20Pack"
   },
   {
-   "name": "缠藤诀八",
-   "hash_name": "Entangling Vine Art Layer 8 Page",
-   "market_hash_name": "Entangling Vine Art Layer 8 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 0.47,
-   "price_cents": 47,
-   "price_usd": 0.07,
-   "listings": 6,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%208%20Page",
-   "hist": {
-    "d7": 0.41,
-    "d14": 0.44,
-    "v7": 2,
-    "v14": 3,
-    "last": 0.42,
-    "lts": 1798376400
-   }
-  },
-  {
    "name": "碎岳诀四",
    "hash_name": "Mountain Sundering Art Layer 4 Page",
    "market_hash_name": "Mountain Sundering Art Layer 4 Page",
@@ -6167,6 +6121,29 @@
     "v14": 1,
     "last": 0.75,
     "lts": 1798131600
+   }
+  },
+  {
+   "name": "缠藤诀八",
+   "hash_name": "Entangling Vine Art Layer 8 Page",
+   "market_hash_name": "Entangling Vine Art Layer 8 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 0.47,
+   "price_cents": 47,
+   "price_usd": 0.07,
+   "listings": 5,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%208%20Page",
+   "hist": {
+    "d7": 0.41,
+    "d14": 0.44,
+    "v7": 2,
+    "v14": 3,
+    "last": 0.42,
+    "lts": 1798376400
    }
   },
   {
@@ -6526,6 +6503,29 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Fire%20Spirit%20Pill"
   },
   {
+   "name": "甘霖功书",
+   "hash_name": "Sweet Rain Art Manual",
+   "market_hash_name": "Sweet Rain Art Manual",
+   "type": "功法秘籍",
+   "category": "功法",
+   "price": 0.54,
+   "price_cents": 54,
+   "price_usd": 0.08,
+   "listings": 5,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Sweet%20Rain%20Art%20Manual",
+   "hist": {
+    "d7": 0.33,
+    "d14": 0.44,
+    "v7": 3,
+    "v14": 5,
+    "last": 0.31,
+    "lts": 1798326000
+   }
+  },
+  {
    "name": "碎岳诀书",
    "hash_name": "Mountain Sundering Art Manual",
    "market_hash_name": "Mountain Sundering Art Manual",
@@ -6736,29 +6736,6 @@
     "v14": 33,
     "last": 1.02,
     "lts": 1798369200
-   }
-  },
-  {
-   "name": "缠藤诀十",
-   "hash_name": "Entangling Vine Art Layer 10 Page",
-   "market_hash_name": "Entangling Vine Art Layer 10 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 0.6,
-   "price_cents": 60,
-   "price_usd": 0.09,
-   "listings": 9,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%2010%20Page",
-   "hist": {
-    "d7": 0.74,
-    "d14": 0.86,
-    "v7": 1,
-    "v14": 2,
-    "last": 0.74,
-    "lts": 1798225200
    }
   },
   {
@@ -8272,29 +8249,6 @@
    }
   },
   {
-   "name": "万象诀五",
-   "hash_name": "Myriad Forms Art Layer 5 Page",
-   "market_hash_name": "Myriad Forms Art Layer 5 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 1.01,
-   "price_cents": 101,
-   "price_usd": 0.15,
-   "listings": 9,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%205%20Page",
-   "hist": {
-    "d7": 0.86,
-    "d14": 0.75,
-    "v7": 4,
-    "v14": 8,
-    "last": 1.0,
-    "lts": 1798203600
-   }
-  },
-  {
    "name": "项链高芯小包",
    "hash_name": "Small Necklace Superior Spirit Core Pack",
    "market_hash_name": "Small Necklace Superior Spirit Core Pack",
@@ -8318,6 +8272,29 @@
    }
   },
   {
+   "name": "万象诀五",
+   "hash_name": "Myriad Forms Art Layer 5 Page",
+   "market_hash_name": "Myriad Forms Art Layer 5 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 1.01,
+   "price_cents": 101,
+   "price_usd": 0.15,
+   "listings": 8,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%205%20Page",
+   "hist": {
+    "d7": 0.86,
+    "d14": 0.75,
+    "v7": 4,
+    "v14": 8,
+    "last": 1.0,
+    "lts": 1798203600
+   }
+  },
+  {
    "name": "晨露砂中包",
    "hash_name": "Medium Chenlu Sha Pack",
    "market_hash_name": "Medium Chenlu Sha Pack",
@@ -8337,6 +8314,29 @@
     "v14": 3,
     "last": 0.35,
     "lts": 1797739200
+   }
+  },
+  {
+   "name": "缠藤诀十",
+   "hash_name": "Entangling Vine Art Layer 10 Page",
+   "market_hash_name": "Entangling Vine Art Layer 10 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 1.01,
+   "price_cents": 101,
+   "price_usd": 0.15,
+   "listings": 8,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%2010%20Page",
+   "hist": {
+    "d7": 0.74,
+    "d14": 0.86,
+    "v7": 1,
+    "v14": 2,
+    "last": 0.74,
+    "lts": 1798225200
    }
   },
   {
@@ -8363,29 +8363,6 @@
    }
   },
   {
-   "name": "缠藤诀九",
-   "hash_name": "Entangling Vine Art Layer 9 Page",
-   "market_hash_name": "Entangling Vine Art Layer 9 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 1.01,
-   "price_cents": 101,
-   "price_usd": 0.15,
-   "listings": 7,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%209%20Page",
-   "hist": {
-    "d7": 0.51,
-    "d14": 0.68,
-    "v7": 2,
-    "v14": 3,
-    "last": 0.6,
-    "lts": 1798225200
-   }
-  },
-  {
    "name": "金丹晶初中包",
    "hash_name": "Medium Early Core Crystal Pack",
    "market_hash_name": "Medium Early Core Crystal Pack",
@@ -8405,29 +8382,6 @@
     "v14": 2,
     "last": 1.13,
     "lts": 1797512400
-   }
-  },
-  {
-   "name": "万象诀六",
-   "hash_name": "Myriad Forms Art Layer 6 Page",
-   "market_hash_name": "Myriad Forms Art Layer 6 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 1.01,
-   "price_cents": 101,
-   "price_usd": 0.15,
-   "listings": 6,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%206%20Page",
-   "hist": {
-    "d7": 0.91,
-    "d14": 0.84,
-    "v7": 5,
-    "v14": 7,
-    "last": 1.03,
-    "lts": 1798203600
    }
   },
   {
@@ -8451,6 +8405,29 @@
     "v14": 4,
     "last": 0.5,
     "lts": 1798038000
+   }
+  },
+  {
+   "name": "缠藤诀九",
+   "hash_name": "Entangling Vine Art Layer 9 Page",
+   "market_hash_name": "Entangling Vine Art Layer 9 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 1.01,
+   "price_cents": 101,
+   "price_usd": 0.15,
+   "listings": 6,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%209%20Page",
+   "hist": {
+    "d7": 0.51,
+    "d14": 0.68,
+    "v7": 2,
+    "v14": 3,
+    "last": 0.6,
+    "lts": 1798225200
    }
   },
   {
@@ -9150,29 +9127,6 @@
    }
   },
   {
-   "name": "万象诀八",
-   "hash_name": "Myriad Forms Art Layer 8 Page",
-   "market_hash_name": "Myriad Forms Art Layer 8 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 1.14,
-   "price_cents": 114,
-   "price_usd": 0.17,
-   "listings": 2,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%208%20Page",
-   "hist": {
-    "d7": 1.25,
-    "d14": 0.87,
-    "v7": 4,
-    "v14": 7,
-    "last": 1.5,
-    "lts": 1798203600
-   }
-  },
-  {
    "name": "武器进芯小包",
    "hash_name": "Small Weapon Advanced Spirit Core Pack",
    "market_hash_name": "Small Weapon Advanced Spirit Core Pack",
@@ -9759,6 +9713,29 @@
    }
   },
   {
+   "name": "万象诀六",
+   "hash_name": "Myriad Forms Art Layer 6 Page",
+   "market_hash_name": "Myriad Forms Art Layer 6 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 1.41,
+   "price_cents": 141,
+   "price_usd": 0.21,
+   "listings": 5,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%206%20Page",
+   "hist": {
+    "d7": 0.91,
+    "d14": 0.84,
+    "v7": 5,
+    "v14": 7,
+    "last": 1.03,
+    "lts": 1798203600
+   }
+  },
+  {
    "name": "凝神功四",
    "hash_name": "Still Mind Art Layer 4 Page",
    "market_hash_name": "Still Mind Art Layer 4 Page",
@@ -9932,29 +9909,6 @@
     "v14": 47,
     "last": 1.0,
     "lts": 1798304400
-   }
-  },
-  {
-   "name": "万象诀九",
-   "hash_name": "Myriad Forms Art Layer 9 Page",
-   "market_hash_name": "Myriad Forms Art Layer 9 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 1.61,
-   "price_cents": 161,
-   "price_usd": 0.24,
-   "listings": 8,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%209%20Page",
-   "hist": {
-    "d7": 1.27,
-    "d14": 1.27,
-    "v7": 7,
-    "v14": 7,
-    "last": 1.59,
-    "lts": 1798203600
    }
   },
   {
@@ -10429,6 +10383,29 @@
    }
   },
   {
+   "name": "万象诀九",
+   "hash_name": "Myriad Forms Art Layer 9 Page",
+   "market_hash_name": "Myriad Forms Art Layer 9 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 1.95,
+   "price_cents": 195,
+   "price_usd": 0.29,
+   "listings": 7,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%209%20Page",
+   "hist": {
+    "d7": 1.27,
+    "d14": 1.27,
+    "v7": 7,
+    "v14": 7,
+    "last": 1.59,
+    "lts": 1798203600
+   }
+  },
+  {
    "name": "镇岳功十一",
    "hash_name": "Mountain Ward Art Layer 11 Page",
    "market_hash_name": "Mountain Ward Art Layer 11 Page",
@@ -10832,29 +10809,6 @@
    }
   },
   {
-   "name": "万象诀七",
-   "hash_name": "Myriad Forms Art Layer 7 Page",
-   "market_hash_name": "Myriad Forms Art Layer 7 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 2.28,
-   "price_cents": 228,
-   "price_usd": 0.34,
-   "listings": 3,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%207%20Page",
-   "hist": {
-    "d7": 1.13,
-    "d14": 0.89,
-    "v7": 5,
-    "v14": 11,
-    "last": 1.17,
-    "lts": 1798340400
-   }
-  },
-  {
    "name": "炎壤功九",
    "hash_name": "Blazing Earth Art Layer 9 Page",
    "market_hash_name": "Blazing Earth Art Layer 9 Page",
@@ -10982,6 +10936,29 @@
     "v14": 9,
     "last": 2.44,
     "lts": 1798387200
+   }
+  },
+  {
+   "name": "万象诀七",
+   "hash_name": "Myriad Forms Art Layer 7 Page",
+   "market_hash_name": "Myriad Forms Art Layer 7 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 2.42,
+   "price_cents": 242,
+   "price_usd": 0.36,
+   "listings": 2,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%207%20Page",
+   "hist": {
+    "d7": 1.13,
+    "d14": 0.89,
+    "v7": 5,
+    "v14": 11,
+    "last": 1.17,
+    "lts": 1798340400
    }
   },
   {
@@ -11168,29 +11145,6 @@
    }
   },
   {
-   "name": "缠藤诀十一",
-   "hash_name": "Entangling Vine Art Layer 11 Page",
-   "market_hash_name": "Entangling Vine Art Layer 11 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 2.68,
-   "price_cents": 268,
-   "price_usd": 0.4,
-   "listings": 7,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%2011%20Page",
-   "hist": {
-    "d7": 1.49,
-    "d14": 0.78,
-    "v7": 1,
-    "v14": 5,
-    "last": 1.49,
-    "lts": 1797969600
-   }
-  },
-  {
    "name": "破妄诀九",
    "hash_name": "Illusion Break Art Layer 9 Page",
    "market_hash_name": "Illusion Break Art Layer 9 Page",
@@ -11302,6 +11256,29 @@
     "v14": 5,
     "last": 1.88,
     "lts": 1797994800
+   }
+  },
+  {
+   "name": "缠藤诀十一",
+   "hash_name": "Entangling Vine Art Layer 11 Page",
+   "market_hash_name": "Entangling Vine Art Layer 11 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 2.75,
+   "price_cents": 275,
+   "price_usd": 0.41,
+   "listings": 6,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%2011%20Page",
+   "hist": {
+    "d7": 1.49,
+    "d14": 0.78,
+    "v7": 1,
+    "v14": 5,
+    "last": 1.49,
+    "lts": 1797969600
    }
   },
   {
@@ -11807,29 +11784,6 @@
     "v14": 5,
     "last": 3.66,
     "lts": 1798387200
-   }
-  },
-  {
-   "name": "缠藤诀十二",
-   "hash_name": "Entangling Vine Art Layer 12 Page",
-   "market_hash_name": "Entangling Vine Art Layer 12 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 3.62,
-   "price_cents": 362,
-   "price_usd": 0.54,
-   "listings": 3,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%2012%20Page",
-   "hist": {
-    "d7": 1.5,
-    "d14": 0.99,
-    "v7": 1,
-    "v14": 2,
-    "last": 1.5,
-    "lts": 1798077600
    }
   },
   {
@@ -12610,6 +12564,29 @@
    }
   },
   {
+   "name": "缠藤诀十二",
+   "hash_name": "Entangling Vine Art Layer 12 Page",
+   "market_hash_name": "Entangling Vine Art Layer 12 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 5.5,
+   "price_cents": 550,
+   "price_usd": 0.82,
+   "listings": 2,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%2012%20Page",
+   "hist": {
+    "d7": 1.5,
+    "d14": 0.99,
+    "v7": 1,
+    "v14": 2,
+    "last": 1.5,
+    "lts": 1798077600
+   }
+  },
+  {
    "name": "碧潮诀十",
    "hash_name": "Azure Tide Art Layer 10 Page",
    "market_hash_name": "Azure Tide Art Layer 10 Page",
@@ -12805,6 +12782,29 @@
     "v14": 2,
     "last": 9.72,
     "lts": 1797768000
+   }
+  },
+  {
+   "name": "万象诀八",
+   "hash_name": "Myriad Forms Art Layer 8 Page",
+   "market_hash_name": "Myriad Forms Art Layer 8 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 5.9,
+   "price_cents": 590,
+   "price_usd": 0.88,
+   "listings": 1,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%208%20Page",
+   "hist": {
+    "d7": 1.25,
+    "d14": 0.87,
+    "v7": 4,
+    "v14": 7,
+    "last": 1.5,
+    "lts": 1798203600
    }
   },
   {
