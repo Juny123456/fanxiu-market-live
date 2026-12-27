@@ -80,6 +80,12 @@
   td.price { color: var(--gold); font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
   td.num { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
   td.unit { color: var(--green); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td.hist { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td.hist .hv { color: var(--text); }
+  td.hist .sub { display: block; color: var(--muted); font-size: 11px; }
+  .tag.low { color: var(--green); border-color: rgba(111,211,155,.45); background: rgba(111,211,155,.08); }
+  .tag.high { color: var(--red); border-color: rgba(255,138,138,.4); }
+  .tag.warn { color: var(--gold); border-color: rgba(232,185,106,.35); }
   td.note { color: var(--muted); font-size: 12px; }
   .empty { padding: 30px; text-align: center; color: var(--muted); }
   footer { color: var(--muted); font-size: 12px; margin-top: 14px; line-height: 1.7; }
@@ -124,6 +130,8 @@
         <option value="price_desc">价格：高 → 低</option>
         <option value="listings_desc">在售数量：多 → 少</option>
         <option value="unit_asc">妖丹性价比优先</option>
+        <option value="hist_discount">较7日均价：折价最多</option>
+        <option value="hist_volume">7日成交量：多 → 少</option>
       </select>
       <input id="maxprice" type="number" min="0" step="0.01" placeholder="最高价 ¥">
       <button id="reset" type="button">重置</button>
@@ -145,6 +153,7 @@
             <th>物品</th>
             <th class="cat">分类</th>
             <th>最低价</th>
+            <th>7日成交</th>
             <th>在售</th>
             <th>性价比 / 备注</th>
           </tr>
@@ -156,7 +165,7 @@
   </div>
 
   <footer>
-    数据来自 Steam 社区市场公开挂单（appid 3301840），每 15 分钟自动扫描更新一次；同一物品可能有多个卖家，按最低挂单价计。<br>
+    数据来自 Steam 社区市场公开挂单（appid 3301840），挂单每 30 分钟自动扫描一次；同一物品可能有多个卖家，按最低挂单价计。历史成交每日自动刷新，7 日均价按当日成交量加权（中国时间）；没有近期成交或样本量少的物品不参与“折价”判断。<br>
     未登录的 Steam 接口以美元计价，页面按 $1 ≈ ¥6.71 折算人民币，实际人民币结算价可能有几分钱差异。
     妖丹折算：锋魄低阶 +1 攻击、高阶 +5 攻击；岩魄低阶 +3 防御、高阶 +15 防御；血魄低阶 +12 生命、高阶 +60 生命。<br>
     <a id="steamlink" href="https://steamcommunity.com/market/search?appid=3301840&l=schinese&sort_column=price&sort_dir=asc" target="_blank" rel="noopener">在 Steam 市场打开凡修</a>
@@ -212,8 +221,9 @@
     var t = DATA.generated_ts ? DATA.generated_ts * 1000 : Date.parse(DATA.generated_at);
     var diffMin = Math.max(0, Math.round((Date.now() - t) / 60000));
     var fresh = diffMin <= 30 ? '' : '（数据可能稍旧，稍后刷新）';
-    el.innerHTML = '更新于 <b>' + esc(DATA.generated_at.replace('T', ' ').slice(0, 16)) + '</b> · 共 ' +
-      (DATA.scanned || items.length) + ' 件' + (fresh ? ' ' + fresh : '');
+    var hist = DATA.history_generated_at ? ' · 历史成交 <b>' + esc(DATA.history_generated_at.replace('T', ' ').slice(0, 16)) + '</b>' : '';
+    el.innerHTML = '挂单更新于 <b>' + esc(DATA.generated_at.replace('T', ' ').slice(0, 16)) + '</b> · 共 ' +
+      (DATA.scanned || items.length) + ' 件' + hist + (fresh ? ' ' + fresh : '');
   }
 
   var state = { q: '', cat: '', sort: 'price_asc', max: null };
@@ -237,11 +247,35 @@
         var au = (a.unit_num == null ? 1e9 : a.unit_num), bu = (b.unit_num == null ? 1e9 : b.unit_num);
         return au - bu || a.price - b.price;
       }
+      if (state.sort === 'hist_discount') {
+        var ad = (a.hist && a.hist.d7) ? (a.price - a.hist.d7) / a.hist.d7 : 1e9;
+        var bd = (b.hist && b.hist.d7) ? (b.price - b.hist.d7) / b.hist.d7 : 1e9;
+        return ad - bd || a.price - b.price;
+      }
+      if (state.sort === 'hist_volume') {
+        var av = (a.hist && a.hist.v7) ? a.hist.v7 : -1, bv = (b.hist && b.hist.v7) ? b.hist.v7 : -1;
+        return bv - av || a.price - b.price;
+      }
       return a.price - b.price || (b.listings || 0) - (a.listings || 0);
     });
     return out;
   }
 
+  function histBadge(it) {
+    var h = it.hist; if (!h || h.d7 == null || !(h.d7 > 0)) return '';
+    var pct = (it.price - h.d7) / h.d7 * 100;
+    if (pct <= -10 && (h.v7 || 0) >= 3) return '<span class="tag low">低7日 ' + Math.round(-pct) + '%</span>';
+    if (pct >= 15 && (h.v7 || 0) >= 3) return '<span class="tag high">高7日 ' + Math.round(pct) + '%</span>';
+    if ((h.v7 || 0) < 3) return '<span class="tag warn">7日量少</span>';
+    return '';
+  }
+  function histCell(it) {
+    var h = it.hist;
+    if (!h || h.d7 == null) return '<td class="hist">—</td>';
+    var vol = h.v7 == null ? 0 : h.v7;
+    return '<td class="hist"><span class="hv">¥' + Number(h.d7).toFixed(2) + '</span>' +
+      '<span class="sub">量 ' + vol + (vol < 3 ? ' · 偏少' : '') + '</span></td>';
+  }
   function render() {
     var rows = filtered();
     $('count').textContent = '显示 ' + rows.length + ' / ' + items.length + ' 件物品';
@@ -253,9 +287,11 @@
       if (it.type && it.type !== it.category) note.push(it.type);
       return '<tr>' +
         '<td class="name"><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.name) + '</a>' +
-        (it.unit && it.unit !== '—' ? '<span class="tag">' + esc(it.unit) + '</span>' : '') + '</td>' +
+        (it.unit && it.unit !== '—' ? '<span class="tag">' + esc(it.unit) + '</span>' : '') +
+        histBadge(it) + '</td>' +
         '<td class="cat">' + esc(it.category) + '</td>' +
         '<td class="price">' + yuan(it) + '</td>' +
+        histCell(it) +
         '<td class="num">' + (it.listings == null ? '—' : it.listings) + '</td>' +
         '<td class="note">' + esc(note.join(' · ') || '—') + '</td>' +
         '</tr>';
@@ -291,9 +327,9 @@
   $('csv').addEventListener('click', function () {
     var rows = filtered();
     var quote = function (v) { return '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"'; };
-    var lines = ['物品,分类,最低价(元),在售数量,折算,备注,市场链接'];
+    var lines = ['物品,分类,最低价(元),7日均价(元),7日成交量,在售数量,折算,备注,市场链接'];
     rows.forEach(function (it) {
-      lines.push([it.name, it.category, Number(it.price).toFixed(2), it.listings, it.unit, it.note, it.url].map(quote).join(','));
+      lines.push([it.name, it.category, Number(it.price).toFixed(2), (it.hist && it.hist.d7 != null ? Number(it.hist.d7).toFixed(2) : ''), (it.hist && it.hist.v7 != null ? it.hist.v7 : ''), it.listings, it.unit, it.note, it.url].map(quote).join(','));
     });
     var blob = new Blob(['\ufeff' + lines.join('\n')], { type: 'text/csv;charset=utf-8' });
     var a = document.createElement('a');

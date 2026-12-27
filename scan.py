@@ -260,6 +260,35 @@ def atomic_write(path, text):
     os.replace(tmp, path)
 
 
+def load_history_summary(path=None):
+    """读取 history.py 生成的历史成交摘要；不存在时返回空字典，不影响挂单扫描。"""
+    p = Path(path) if path else HERE / "history_summary.json"
+    try:
+        obj = json.loads(p.read_text(encoding="utf-8"))
+        return obj if isinstance(obj, dict) else {}
+    except Exception:
+        return {}
+
+
+def attach_history(rows, summary):
+    """把 7/14 日成交量加权均价合并进行情行，页面和 CSV 共用。"""
+    hist_items = (summary or {}).get("items") or {}
+    attached = 0
+    for row in rows:
+        hs = hist_items.get(row.get("hash_name"))
+        if not isinstance(hs, dict):
+            continue
+        compact = {}
+        for src, dst in (("d7", "d7"), ("d14", "d14"), ("v7", "v7"), ("v14", "v14"), ("last", "last"), ("lts", "lts")):
+            val = hs.get(src)
+            if val is not None:
+                compact[dst] = round(val, 2) if src in ("d7", "d14", "last") else int(val)
+        if compact:
+            row["hist"] = compact
+            attached += 1
+    return attached
+
+
 def write_status(path, ok, **extra):
     status = {
         "ok": bool(ok),
@@ -281,12 +310,15 @@ def main():
     ap.add_argument("--rate", type=float, default=USD_CNY_RATE)
     ap.add_argument("--retries", type=int, default=int(os.environ.get("STEAM_RETRIES", "4")))
     ap.add_argument("--retry-base", type=int, default=int(os.environ.get("STEAM_RETRY_BASE", "15")))
+    ap.add_argument("--history-summary", default=str(HERE / "history_summary.json"))
     args = ap.parse_args()
 
     t0 = time.time()
     client = SteamClient(retries=args.retries, retry_base=args.retry_base)
     raw_items, total = fetch_all_items(client)
     rows = build_rows(raw_items, args.rate)
+    history_summary = load_history_summary(args.history_summary)
+    hist_count = attach_history(rows, history_summary)
     generated_at = datetime.now(BJ).isoformat(timespec="seconds")
     data = {
         "generated_at": generated_at,
@@ -299,6 +331,9 @@ def main():
         "price_note": "Steam 未登录接口以美元计价，按固定汇率折算人民币",
         "total": total,
         "scanned": len(rows),
+        "history_generated_at": history_summary.get("generated_at", ""),
+        "history_note": "历史成交为成交量加权均价；窗口以历史刷新时间为终点，没有近期成交的条目不显示折价",
+        "history_covered": hist_count,
         "items": rows,
     }
     out_path = Path(args.out)
