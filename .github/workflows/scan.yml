@@ -1,17 +1,16 @@
-# manual refresh 2026-12-24 12:20
 name: scan-fanxiu-market
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "*/15 * * * *"
+    # 每 30 分钟一次；避开整点，降低与 Steam 高峰及 GitHub 调度撞车的概率。
+    - cron: "7,37 * * * *"
   push:
     branches: [main]
-    paths-ignore:
-      - "data.json"
-      - "index.html"
-      - "run.log"
-      - "exit_code.txt"
+    paths:
+      - "scan.py"
+      - "template.html"
+      - ".github/workflows/scan.yml"
 
 permissions:
   contents: write
@@ -23,7 +22,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -33,44 +32,36 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Prepare source files
-        run: |
-          base64 -d scan.py.gz.b64 | gunzip > scan.py
-          base64 -d template.html.gz.b64 | gunzip > template.html
-          python3 - <<'PY'
-          from pathlib import Path
-          p = Path('scan.py')
-          s = p.read_text(encoding='utf-8')
-          s = s.replace('"USD_CNY_RATE", "7.25"', '"USD_CNY_RATE", "6.71"')
-          s = s.replace('if "妖丹" in n or any(k in typ for k in ("丹", "Pill")):\n        return "妖丹"', 'if "妖丹" in name:\n        return "妖丹"')
-          s = s.replace('("箱", "符", "地图", "悟性", "时装", "包", "礼包")', '("箱", "符", "地图", "悟性", "时装", "包", "礼包", "资源包")')
-          old = '            "start": start,\n            "count": page_size,\n        }'
-          new = '            "start": start,\n            "count": page_size,\n            # 按物品名排序：名称唯一，分页不会因同价商品顺序漂移而漏项\n            "sort": 1,\n            "direction": 1,\n        }'
-          s = s.replace(old, new)
-          p.write_text(s, encoding='utf-8')
-          t = Path('template.html')
-          h = t.read_text(encoding='utf-8').replace('$1 = ¥7.25', '$1 ≈ ¥6.71')
-          t.write_text(h, encoding='utf-8')
-          PY
-
       - name: Scan Steam market
+        env:
+          USD_CNY_RATE: "6.71"
+          STEAM_RETRIES: "4"
+          STEAM_RETRY_BASE: "20"
         run: |
-          set +e
-          python scan.py --out data.json --html index.html > run.log 2>&1
-          rc=$?
-          cat run.log
-          echo "$rc" > exit_code.txt
-          exit $rc
+          set -o pipefail
+          python3 scan.py --out data.json --html index.html --status scan_status.json 2>&1 | tee run.log
+
+      - name: Upload scan log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: scan-log
+          path: run.log
+          if-no-files-found: ignore
 
       - name: Commit latest data
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
+          # 只提交正式产物；日志、临时文件和调试文件不再进入仓库。
+          git add data.json index.html scan_status.json
           if git diff --cached --quiet; then
             echo "No changes"
-          else
-            git commit -m "data: $(TZ=Asia/Shanghai date +'%F %H:%M')"
-            git push
+            exit 0
           fi
+          git commit -m "data: $(TZ=Asia/Shanghai date +'%F %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            sleep 2
+          done
