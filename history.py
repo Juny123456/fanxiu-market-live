@@ -32,6 +32,8 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 APPID = 3301840
 BJ = timezone(timedelta(hours=8))
 TARGET_CATS = {"功法", "本命法宝", "妖丹"}
+# 主号当前在练/计划练的功法与被动关键词；历史刷新优先覆盖这些条目。
+PRIORITY_KEYWORDS = ("会心", "凝神", "长春", "寒锋", "破妄", "焚金", "沸海", "赤傀", "归元", "护体")
 DAY = 86400
 
 
@@ -218,10 +220,15 @@ def main() -> int:
     ap.add_argument("--rate", type=float, default=float(os.environ.get("USD_CNY_RATE", "6.71")))
     ap.add_argument("--delay", type=float, default=1.25)
     ap.add_argument("--retries", type=int, default=5)
+    ap.add_argument("--offset", type=int, default=0, help="跳过前 N 个（用于分批刷新）")
     ap.add_argument("--limit", type=int, default=0, help="只刷新前 N 个，调试用")
     ap.add_argument("--only", default="", help="只匹配名称或 hash_name 的子串，调试用")
     ap.add_argument("--summarize-only", action="store_true")
     ap.add_argument("--min-age-hours", type=float, default=0, help="距上次刷新不足该小时的条目跳过")
+    ap.add_argument("--priority", action="store_true", help="只刷新主号重点功法/被动")
+    ap.add_argument("--exclude-priority", action="store_true", help="跳过主号重点功法/被动，用于轮换其他条目")
+    ap.add_argument("--stale-first", action="store_true", help="按历史上次刷新时间从旧到新排序，优先刷新最旧的")
+    ap.add_argument("--dry-run", action="store_true", help="只打印待刷新列表，不请求 Steam")
     args = ap.parse_args()
 
     t0 = time.time()
@@ -243,16 +250,44 @@ def main() -> int:
     universe = []
     seen = set()
     for x in all_items:
-        if x.get("category") in TARGET_CATS and x.get("hash_name"):
+        if x.get("category") in TARGET_CATS and x.get("hash_name") and x["hash_name"] not in seen:
             universe.append(x["hash_name"]); seen.add(x["hash_name"])
-    for h in (unified.get("items") or {}).keys():
-        if h not in seen:
-            universe.append(h); seen.add(h)
     if args.only:
         needle = args.only.lower()
         universe = [h for h in universe if needle in h.lower() or needle in str((by_hash.get(h) or {}).get("name", "")).lower()]
+
+    def is_priority(h: str) -> bool:
+        it = by_hash.get(h) or {}
+        text = (str(it.get("name", "")) + " " + h).lower()
+        return any(k.lower() in text for k in PRIORITY_KEYWORDS)
+
+    if args.priority:
+        universe = [h for h in universe if is_priority(h)]
+    elif args.exclude_priority:
+        universe = [h for h in universe if not is_priority(h)]
+
+    # 按 hash_name 稳定排序，保证分时批次不会因行情页按价格排序而变化。
+    universe.sort(key=lambda x: x.lower())
+    if args.stale_first:
+        hist_items = unified.get("items") or {}
+
+        def fetched_ts(h: str) -> float:
+            row = hist_items.get(h) or {}
+            try:
+                return float(row.get("fetched_at_ts") or 0)
+            except (TypeError, ValueError):
+                return 0.0
+
+        universe.sort(key=lambda h: (fetched_ts(h), h.lower()))
+    if args.offset > 0:
+        universe = universe[args.offset:]
     if args.limit:
         universe = universe[:args.limit]
+    if args.dry_run:
+        print("[dry-run] 将刷新", len(universe), "项：")
+        for h in universe:
+            print(" -", (by_hash.get(h) or {}).get("name") or h)
+        return 0
 
     updated = 0
     failed = []
@@ -285,6 +320,8 @@ def main() -> int:
                         "name": it.get("name") or old.get("name") or name,
                         "current_usd": it.get("price_usd", old.get("current_usd")),
                         "prices": prices,
+                        "fetched_at": now_bj(),
+                        "fetched_at_ts": int(time.time()),
                     }
                     updated += 1
                 elif old:

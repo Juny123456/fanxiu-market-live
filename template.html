@@ -339,7 +339,28 @@
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
   });
 
+  var LIVE_URLS = [
+    'https://fastly.jsdelivr.net/gh/Juny123456/fanxiu-market-live@main/data.json?ts=' + Date.now(),
+    'https://raw.githubusercontent.com/Juny123456/fanxiu-market-live/main/data.json?ts=' + Date.now()
+  ];
+  function refreshLive() {
+    var tryUrl = function (idx) {
+      if (idx >= LIVE_URLS.length || !window.fetch) return;
+      fetch(LIVE_URLS[idx], { cache: 'no-store' }).then(function (r) {
+        if (!r.ok) throw new Error('bad status');
+        return r.json();
+      }).then(function (d) {
+        if (!d || !Array.isArray(d.items) || !d.items.length) throw new Error('bad data');
+        if ((d.generated_ts || 0) <= (DATA.generated_ts || 0)) throw new Error('not newer');
+        DATA = d; items = d.items;
+        renderStamp(); renderCards(); render();
+      }).catch(function () { tryUrl(idx + 1); });
+    };
+    tryUrl(0);
+  }
   renderStamp(); renderCards(); render();
+  refreshLive();
+  setInterval(refreshLive, 300000);
 })();
 </script>
 </body>
