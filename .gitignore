@@ -11,3 +11,5 @@ fetch.log
 market_search.html
 probe*
 run.log
+history_run.log
+.history_attempts.json
