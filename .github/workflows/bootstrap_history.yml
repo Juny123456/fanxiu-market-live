@@ -26,16 +26,15 @@ jobs:
           curl -fsSL 'https://aka.doubaocdn.com/s/0cAuVk5tZ3' -o scan.py
           curl -fsSL 'https://aka.doubaocdn.com/s/iUzRqTG3Rj' -o template.html
           curl -fsSL 'https://aka.doubaocdn.com/s/VAxy3ivxwD' -o history.py
-          curl -fsSL 'https://aka.doubaocdn.com/s/E9eNBu4rD9' -o .github/workflows/history.yml
           chmod +x scan.py history.py
           python3 -m py_compile scan.py history.py
-          wc -c scan.py template.html history.py .github/workflows/history.yml
+          wc -c scan.py template.html history.py
       - name: Commit market upgrade
         run: |
           set -e
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add scan.py template.html history.py .github/workflows/history.yml
+          git add scan.py template.html history.py
           git commit -m 'feat: auto-refresh price history and weighted 7d baseline'
           for i in 1 2 3 4 5; do
             git pull --rebase origin main || { git rebase --abort 2>/dev/null || true; sleep 2; continue; }

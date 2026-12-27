@@ -1,0 +1,83 @@
+name: refresh-fanxiu-price-history
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "history.py"
+      - ".github/workflows/history.yml"
+  schedule:
+    # 北京时间每天 03:23 刷新历史成交；14 分钟后由 scan.yml 自动并入行情。
+    - cron: "23 19 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fanxiu-market-history
+  cancel-in-progress: false
+
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Refresh price history
+        env:
+          USD_CNY_RATE: "6.71"
+        run: |
+          set -o pipefail
+          python3 history.py --delay 1.25 --retries 5 2>&1 | tee history_run.log
+
+      - name: Upload history log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: history-log
+          path: history_run.log
+          if-no-files-found: ignore
+
+      - name: Rebuild market page with new history
+        env:
+          USD_CNY_RATE: "6.71"
+          STEAM_RETRIES: "3"
+          STEAM_RETRY_BASE: "20"
+        run: |
+          set -o pipefail
+          python3 scan.py --out data.json --html index.html --status scan_status.json 2>&1 | tee scan_after_history.log || echo "scan failed; keep previous data.json/index.html"
+          rm -f scan_after_history.log
+
+      - name: Commit history data
+        if: always()
+        run: |
+          set -e
+          git checkout -B main origin/main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history_data.json history_summary.json history_status.json data.json index.html scan_status.json
+          if git diff --cached --quiet; then
+            echo "No history changes"
+            exit 0
+          fi
+          git commit -m "history: $(TZ=Asia/Shanghai date +'%F %H:%M')"
+          pushed=0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || { git rebase --abort 2>/dev/null || true; sleep 2; continue; }
+            if git push; then pushed=1; break; fi
+            sleep 2
+          done
+          if [ "$pushed" != "1" ]; then
+            echo "push failed after retries" >&2
+            exit 1
+          fi
