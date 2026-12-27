@@ -1,0 +1,13 @@
+*.log
+*.tmp
+*.pyc
+__pycache__/
+cookies.txt
+api_headers.txt
+api_test*.json
+debug*
+exit_code.txt
+fetch.log
+market_search.html
+probe*
+run.log
