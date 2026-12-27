@@ -1,0 +1,41 @@
+name: sync-market-files-once
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/sync_market_files.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download new files
+        run: |
+          set -e
+          curl -L --fail --retry 3 -o history.py "https://aka.doubaocdn.com/s/FoMlqbzy4B"
+          curl -L --fail --retry 3 -o template.html "https://aka.doubaocdn.com/s/cQbW392Tcy"
+          curl -L --fail --retry 3 -o README.md "https://aka.doubaocdn.com/s/MvqsPDqKv4"
+          python3 -m py_compile history.py
+          test -s template.html && test -s README.md
+          wc -c history.py template.html README.md
+      - name: Commit
+        run: |
+          set -e
+          git checkout -B main origin/main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history.py template.html README.md
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "feat: throttled priority history refresh + live page auto-refresh"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || { git rebase --abort 2>/dev/null || true; sleep 2; continue; }
+            if git push; then echo pushed; exit 0; fi
+            sleep 2
+          done
+          exit 1
