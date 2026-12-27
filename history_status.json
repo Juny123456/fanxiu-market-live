@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "checked_at": "2026-12-28T01:17:01+08:00",
+ "fetched_at": "2026-12-28T01:17:01+08:00",
+ "total": 471,
+ "updated": 430,
+ "failed": 0,
+ "failed_sample": [],
+ "elapsed_seconds": 1747.8,
+ "note": "仅刷新目标分类；失败条目保留旧缓存"
+}
