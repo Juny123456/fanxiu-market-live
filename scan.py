@@ -12,6 +12,7 @@ USD_CNY_RATE 折算成人民币，用于横向比价。
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
 import os
 import random
@@ -39,12 +40,20 @@ class SteamError(Exception):
 
 
 class SteamClient:
-    def __init__(self, delay=(1.0, 1.5)):
+    def __init__(self, delay=(1.2, 2.0), retries=4, retry_base=15):
         self.delay = delay
+        self.retries = max(0, int(retries))
+        self.retry_base = max(1, int(retry_base))
         self._next_at = 0.0
         self.requests = 0
 
-    def get_json(self, url, timeout=30, retries=3):
+    def _wait(self, seconds):
+        seconds = max(1, int(seconds))
+        print(f"[退避] 等待 {seconds}s 后重试", flush=True)
+        time.sleep(seconds)
+
+    def get_json(self, url, timeout=30, retries=None):
+        left = self.retries if retries is None else retries
         wait = self._next_at - time.time()
         if wait > 0:
             time.sleep(wait)
@@ -61,28 +70,35 @@ class SteamClient:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 raw = resp.read()
         except urllib.error.HTTPError as e:
-            if e.code == 429 and retries > 0:
-                wait_s = 60
-                print(f"[限流] HTTP 429，等待 {wait_s}s 后重试（剩 {retries} 次）", flush=True)
-                time.sleep(wait_s)
-                return self.get_json(url, timeout=timeout, retries=retries - 1)
-            if e.code >= 500 and retries > 0:
-                wait_s = 10
-                print(f"[Steam 异常] HTTP {e.code}，等待 {wait_s}s 后重试", flush=True)
-                time.sleep(wait_s)
-                return self.get_json(url, timeout=timeout, retries=retries - 1)
             body = ""
             try:
                 body = e.read().decode("utf-8", "replace")[:200]
             except Exception:
                 pass
+            # 429 是限流，503/502/504 是 Steam 网关抖动；都做指数退避。
+            # 不写成递归，避免重试次数大时栈增长或参数意外丢失。
+            if e.code == 429 and left > 0:
+                try:
+                    retry_after = int(str(e.headers.get("Retry-After", "")).strip())
+                except Exception:
+                    retry_after = 0
+                wait_s = retry_after or (75 * (self.retries - left + 1))
+                print(f"[限流] HTTP 429，剩余重试 {left} 次", flush=True)
+                self._wait(wait_s)
+                return self.get_json(url, timeout=timeout, retries=left - 1)
+            if e.code in (500, 502, 503, 504) and left > 0:
+                wait_s = self.retry_base * (2 ** (self.retries - left))
+                print(f"[Steam 异常] HTTP {e.code}，剩余重试 {left} 次", flush=True)
+                self._wait(wait_s)
+                return self.get_json(url, timeout=timeout, retries=left - 1)
             raise SteamError(f"Steam 返回 HTTP {e.code} {body}".strip()) from e
-        except (urllib.error.URLError, socket.timeout, TimeoutError) as e:
-            if retries > 0:
-                wait_s = 8
-                print(f"[网络异常] {e}，等待 {wait_s}s 后重试", flush=True)
-                time.sleep(wait_s)
-                return self.get_json(url, timeout=timeout, retries=retries - 1)
+        except (urllib.error.URLError, socket.timeout, TimeoutError, ConnectionError,
+                http.client.HTTPException, OSError) as e:
+            if left > 0:
+                wait_s = self.retry_base * (2 ** (self.retries - left))
+                print(f"[网络异常] {type(e).__name__}: {e}，剩余重试 {left} 次", flush=True)
+                self._wait(wait_s)
+                return self.get_json(url, timeout=timeout, retries=left - 1)
             raise SteamError(f"连不上 Steam 社区：{e}") from e
         try:
             return json.loads(raw.decode("utf-8", "replace"))
@@ -236,16 +252,39 @@ def render_html(template, data):
     return template.replace("__MARKET_DATA_JSON__", payload)
 
 
+def atomic_write(path, text):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(text, encoding="utf-8")
+    os.replace(tmp, path)
+
+
+def write_status(path, ok, **extra):
+    status = {
+        "ok": bool(ok),
+        "checked_at": datetime.now(BJ).isoformat(timespec="seconds"),
+    }
+    status.update(extra)
+    try:
+        atomic_write(path, json.dumps(status, ensure_ascii=False, indent=1))
+    except Exception as e:
+        print(f"[警告] 状态文件写入失败：{e}", flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(HERE / "data.json"))
     ap.add_argument("--html", default=str(HERE / "index.html"))
     ap.add_argument("--template", default=str(HERE / "template.html"))
+    ap.add_argument("--status", default=str(HERE / "scan_status.json"))
     ap.add_argument("--rate", type=float, default=USD_CNY_RATE)
+    ap.add_argument("--retries", type=int, default=int(os.environ.get("STEAM_RETRIES", "4")))
+    ap.add_argument("--retry-base", type=int, default=int(os.environ.get("STEAM_RETRY_BASE", "15")))
     args = ap.parse_args()
 
     t0 = time.time()
-    client = SteamClient()
+    client = SteamClient(retries=args.retries, retry_base=args.retry_base)
     raw_items, total = fetch_all_items(client)
     rows = build_rows(raw_items, args.rate)
     generated_at = datetime.now(BJ).isoformat(timespec="seconds")
@@ -263,12 +302,15 @@ def main():
         "items": rows,
     }
     out_path = Path(args.out)
-    out_path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    # 先完成全部抓取和渲染，再原子替换；抓取失败时不会留下半截或空的数据。
+    atomic_write(out_path, json.dumps(data, ensure_ascii=False, indent=1))
 
     template_path = Path(args.template)
     if template_path.exists():
         html_text = render_html(template_path.read_text(encoding="utf-8"), data)
-        Path(args.html).write_text(html_text, encoding="utf-8")
+        atomic_write(args.html, html_text)
+    write_status(args.status, True, generated_at=generated_at, total=total,
+                 scanned=len(rows), scan_seconds=data["scan_seconds"])
 
     cats = {}
     for r in rows:
@@ -286,4 +328,10 @@ if __name__ == "__main__":
         sys.exit(main())
     except SteamError as e:
         print(f"[失败] {e}", file=sys.stderr)
+        status_path = HERE / "scan_status.json"
+        for i, arg in enumerate(sys.argv):
+            if arg == "--status" and i + 1 < len(sys.argv):
+                status_path = Path(sys.argv[i + 1])
+        write_status(status_path, False, error=str(e),
+                     note="本次未覆盖 data.json / index.html，继续保留上一次成功快照")
         sys.exit(1)
