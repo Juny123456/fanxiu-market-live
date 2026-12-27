@@ -1,8 +1,8 @@
 {
  "ok": true,
- "checked_at": "2026-12-27T15:47:59+08:00",
- "generated_at": "2026-12-27T15:47:59+08:00",
- "total": 730,
- "scanned": 730,
- "note": "上次成功快照；后续失败不会覆盖 data.json"
+ "checked_at": "2026-12-28T00:15:54+08:00",
+ "generated_at": "2026-12-28T00:15:54+08:00",
+ "total": 731,
+ "scanned": 731,
+ "scan_seconds": 11.3
 }
