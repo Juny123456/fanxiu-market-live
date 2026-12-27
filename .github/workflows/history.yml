@@ -8,8 +8,13 @@ on:
       - "history.py"
       - ".github/workflows/history.yml"
   schedule:
-    # 北京时间每天 03:23 刷新历史成交；14 分钟后由 scan.yml 自动并入行情。
+    # 北京时间每天 03:23 / 05:23 / 08:23 / 12:23 各刷 8 项。
+    # Steam 历史接口约 10 次连续请求后返回 429，所以小批量、5 秒间隔分时跑：
+    # 前两批优先刷新主号在练功法/被动，后两批按最久未刷优先轮换其余。
     - cron: "23 19 * * *"
+    - cron: "23 21 * * *"
+    - cron: "23 0 * * *"
+    - cron: "23 4 * * *"
 
 permissions:
   contents: write
@@ -21,7 +26,7 @@ concurrency:
 jobs:
   history:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -33,12 +38,18 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Refresh price history
+      - name: Refresh price history batch
         env:
           USD_CNY_RATE: "6.71"
         run: |
           set -o pipefail
-          python3 history.py --delay 1.25 --retries 5 2>&1 | tee history_run.log
+          hour=$(TZ=Asia/Shanghai date +%H)
+          case "$hour" in
+            03|05) mode="--priority" ;;
+            *) mode="--exclude-priority" ;;
+          esac
+          echo "history batch mode=$mode (Beijing hour=$hour)"
+          python3 history.py $mode --stale-first --limit 8 --delay 5.0 --retries 1 2>&1 | tee history_run.log
 
       - name: Upload history log
         if: always()
