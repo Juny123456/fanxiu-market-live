@@ -27,19 +27,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Sync robust market update
-        run: |
-          set -e
-          curl -fsSL "https://aka.doubaocdn.com/s/kXRyIXoLt9" -o history.py
-          curl -fsSL "https://aka.doubaocdn.com/s/EWVhVrS1yy" -o scan.py
-          curl -fsSL "https://aka.doubaocdn.com/s/2krIJUcPvR" -o template.html
-          curl -fsSL "https://aka.doubaocdn.com/s/ip08wgNjzK" -o README.md
-          curl -fsSL "https://aka.doubaocdn.com/s/JwUmhmdLOA" -o history_summary.json
-          curl -fsSL "https://aka.doubaocdn.com/s/0NWTPX5OJx" -o index.html
-          curl -fsSL "https://aka.doubaocdn.com/s/d7gWWFd0dM" -o data.json
-          python3 -m py_compile history.py scan.py
-          python3 -c "import json; d=json.load(open('history_summary.json')); print('history entries', len(d.get('items', d)))"
-
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
@@ -69,7 +56,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # 只提交正式产物；日志、临时文件和调试文件不再进入仓库。
-          git add history.py scan.py template.html README.md history_summary.json data.json index.html scan_status.json
+          git add data.json index.html scan_status.json
           if git diff --cached --quiet; then
             echo "No data changes"
             exit 0
