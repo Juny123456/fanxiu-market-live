@@ -52,16 +52,23 @@ jobs:
       - name: Commit latest data
         if: always()
         run: |
+          set -e
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # 只提交正式产物；日志、临时文件和调试文件不再进入仓库。
           git add data.json index.html scan_status.json
           if git diff --cached --quiet; then
-            echo "No changes"
+            echo "No data changes"
             exit 0
           fi
           git commit -m "data: $(TZ=Asia/Shanghai date +'%F %H:%M')"
-          for i in 1 2 3; do
-            git pull --rebase origin main && git push && break
+          pushed=0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || { git rebase --abort 2>/dev/null || true; sleep 2; continue; }
+            if git push; then pushed=1; break; fi
             sleep 2
           done
+          if [ "$pushed" != "1" ]; then
+            echo "push failed after retries" >&2
+            exit 1
+          fi
