@@ -57,6 +57,8 @@
     outline: none;
   }
   input:focus, select:focus { border-color: var(--gold-dim); }
+  .chk { display: flex; align-items: center; gap: 5px; color: var(--muted); font-size: 12px; white-space: nowrap; cursor: pointer; }
+  .chk input { width: 14px; height: 14px; margin: 0; padding: 0; accent-color: #9c7a41; }
   #q { flex: 1 1 220px; min-width: 150px; }
   #maxprice { width: 110px; }
   button { cursor: pointer; }
@@ -129,10 +131,11 @@
         <option value="price_asc">价格：低 → 高</option>
         <option value="price_desc">价格：高 → 低</option>
         <option value="listings_desc">在售数量：多 → 少</option>
-        <option value="unit_asc">妖丹性价比优先</option>
-        <option value="hist_discount">较7日均价：折价最多</option>
+        <option value="unit_asc">妖丹：同类每点单价低→高</option>
+        <option value="hist_discount">稳健折价：便宜 → 贵</option>
         <option value="hist_volume">7日成交量：多 → 少</option>
       </select>
+      <label class="chk"><input type="checkbox" id="reliable"> 只看成交充足</label>
       <input id="maxprice" type="number" min="0" step="0.01" placeholder="最高价 ¥">
       <button id="reset" type="button">重置</button>
       <button id="csv" type="button">导出 CSV</button>
@@ -153,7 +156,7 @@
             <th>物品</th>
             <th class="cat">分类</th>
             <th>最低价</th>
-            <th>7日成交</th>
+            <th>近7日成交价</th>
             <th>在售</th>
             <th>性价比 / 备注</th>
           </tr>
@@ -165,7 +168,7 @@
   </div>
 
   <footer>
-    数据来自 Steam 社区市场公开挂单（appid 3301840），挂单每 30 分钟自动扫描一次；同一物品可能有多个卖家，按最低挂单价计。历史成交每日自动刷新，7 日均价按当日成交量加权（中国时间）；没有近期成交或样本量少的物品不参与“折价”判断。<br>
+    数据来自 Steam 社区市场公开挂单（appid 3301840），挂单每 30 分钟自动扫描一次；同一物品可能有多个卖家，按最低挂单价计。历史成交每日分批自动刷新；表中“稳健价”取近 7 日成交量加权中位价（不足 2 笔时回退 14 日中位价），排除单笔异常成交干扰；只有 14 日成交 ≥5 笔且 7 日 ≥2 个成交日才标折价/溢价，样本不足统一标“样本少”。<br>
     未登录的 Steam 接口以美元计价，页面按 $1 ≈ ¥6.71 折算人民币，实际人民币结算价可能有几分钱差异。
     妖丹折算：锋魄低阶 +1 攻击、高阶 +5 攻击；岩魄低阶 +3 防御、高阶 +15 防御；血魄低阶 +12 生命、高阶 +60 生命。<br>
     <a id="steamlink" href="https://steamcommunity.com/market/search?appid=3301840&l=schinese&sort_column=price&sort_dir=asc" target="_blank" rel="noopener">在 Steam 市场打开凡修</a>
@@ -226,14 +229,24 @@
       (DATA.scanned || items.length) + ' 件' + hist + (fresh ? ' ' + fresh : '');
   }
 
-  var state = { q: '', cat: '', sort: 'price_asc', max: null };
+  var state = { q: '', cat: '', sort: 'price_asc', max: null, reliable: false };
   var $ = function (id) { return document.getElementById(id); };
 
+  function histFair(it) {
+    var h = it && it.hist;
+    if (!h) return { reliable: false, fair: null, discount: null };
+    var reliable = (h.v14 || 0) >= 5 && (h.s7 || 0) >= 2;
+    if (!reliable) return { reliable: false, fair: null, discount: null };
+    var fair = (h.v7 || 0) >= 2 && h.m7 ? h.m7 : (h.m14 || h.m7 || h.d7);
+    if (!fair || !(fair > 0)) return { reliable: false, fair: null, discount: null };
+    return { reliable: true, fair: fair, discount: (it.price - fair) / fair };
+  }
   function filtered() {
     var q = state.q.trim().toLowerCase();
     var out = items.filter(function (it) {
       if (state.cat && it.category !== state.cat) return false;
       if (state.max !== null && it.price > state.max) return false;
+      if (state.reliable && !histFair(it).reliable) return false;
       if (q) {
         var hay = ((it.name || '') + ' ' + (it.category || '') + ' ' + (it.note || '')).toLowerCase();
         if (hay.indexOf(q) < 0) return false;
@@ -244,12 +257,20 @@
       if (state.sort === 'price_desc') return b.price - a.price;
       if (state.sort === 'listings_desc') return (b.listings || 0) - (a.listings || 0) || a.price - b.price;
       if (state.sort === 'unit_asc') {
+        var grp = function (it) {
+          if (it.unit_num == null) return 9;
+          if ((it.name || '').indexOf('锋魄') >= 0) return 0;
+          if ((it.name || '').indexOf('岩魄') >= 0) return 1;
+          if ((it.name || '').indexOf('血魄') >= 0) return 2;
+          return 8;
+        };
         var au = (a.unit_num == null ? 1e9 : a.unit_num), bu = (b.unit_num == null ? 1e9 : b.unit_num);
-        return au - bu || a.price - b.price;
+        return grp(a) - grp(b) || au - bu || a.price - b.price;
       }
       if (state.sort === 'hist_discount') {
-        var ad = (a.hist && a.hist.d7) ? (a.price - a.hist.d7) / a.hist.d7 : 1e9;
-        var bd = (b.hist && b.hist.d7) ? (b.price - b.hist.d7) / b.hist.d7 : 1e9;
+        var aa = histFair(a), bb = histFair(b);
+        var ad = aa.reliable ? aa.discount : 1e9;
+        var bd = bb.reliable ? bb.discount : 1e9;
         return ad - bd || a.price - b.price;
       }
       if (state.sort === 'hist_volume') {
@@ -262,19 +283,30 @@
   }
 
   function histBadge(it) {
-    var h = it.hist; if (!h || h.d7 == null || !(h.d7 > 0)) return '';
-    var pct = (it.price - h.d7) / h.d7 * 100;
-    if (pct <= -10 && (h.v7 || 0) >= 3) return '<span class="tag low">低7日 ' + Math.round(-pct) + '%</span>';
-    if (pct >= 15 && (h.v7 || 0) >= 3) return '<span class="tag high">高7日 ' + Math.round(pct) + '%</span>';
-    if ((h.v7 || 0) < 3) return '<span class="tag warn">7日量少</span>';
+    var h = it.hist; if (!h || (h.m7 == null && h.d7 == null)) return '';
+    var a = histFair(it);
+    if (!a.reliable) {
+      if ((h.v14 || 0) < 5 || (h.s7 || 0) < 2) {
+        return '<span class="tag warn" title="14日成交 ' + (h.v14 || 0) + ' 笔，7日 ' + (h.s7 || 0) + ' 个成交日；样本不足不标折价">样本少</span>';
+      }
+      return '';
+    }
+    var pct = a.discount * 100;
+    if (pct <= -10) return '<span class="tag low" title="比稳健价 ¥' + a.fair.toFixed(2) + ' 低 ' + Math.round(-pct) + '%；14日成交 ' + (h.v14 || 0) + ' 笔">折价 ' + Math.round(-pct) + '%</span>';
+    if (pct >= 15) return '<span class="tag high" title="比稳健价 ¥' + a.fair.toFixed(2) + ' 高 ' + Math.round(pct) + '%；14日成交 ' + (h.v14 || 0) + ' 笔">溢价 ' + Math.round(pct) + '%</span>';
     return '';
   }
   function histCell(it) {
     var h = it.hist;
-    if (!h || h.d7 == null) return '<td class="hist">—</td>';
-    var vol = h.v7 == null ? 0 : h.v7;
-    return '<td class="hist"><span class="hv">¥' + Number(h.d7).toFixed(2) + '</span>' +
-      '<span class="sub">量 ' + vol + (vol < 3 ? ' · 偏少' : '') + '</span></td>';
+    if (!h || (h.m7 == null && h.d7 == null)) return '<td class="hist">—</td>';
+    var main = h.m7 != null ? h.m7 : h.d7;
+    var avg = h.d7 != null ? '¥' + Number(h.d7).toFixed(2) : '—';
+    var dt = h.lts ? new Date(h.lts * 1000).toLocaleDateString('zh-CN') : '';
+    var tip = '加权中位 ¥' + Number(main).toFixed(2) + '；加权均价 ' + avg +
+      '；7日成交 ' + (h.v7 || 0) + ' 笔/' + (h.s7 || 0) + '天；14日成交 ' + (h.v14 || 0) + ' 笔' +
+      (dt ? '；末笔 ' + dt : '');
+    return '<td class="hist" title="' + esc(tip) + '"><span class="hv">¥' + Number(main).toFixed(2) + '</span>' +
+      '<span class="sub">均' + avg + ' · 7日' + (h.v7 || 0) + '笔 / 14日' + (h.v14 || 0) + '笔</span></td>';
   }
   function render() {
     var rows = filtered();
@@ -307,6 +339,7 @@
   $('q').addEventListener('input', function (e) { state.q = e.target.value; render(); });
   $('cat').addEventListener('change', function (e) { state.cat = e.target.value; syncChips(); render(); });
   $('sort').addEventListener('change', function (e) { state.sort = e.target.value; render(); });
+  $('reliable').addEventListener('change', function (e) { state.reliable = !!e.target.checked; render(); });
   $('maxprice').addEventListener('input', function (e) {
     var v = e.target.value.trim();
     state.max = v === '' ? null : Math.max(0, Number(v));
@@ -314,8 +347,8 @@
     render();
   });
   $('reset').addEventListener('click', function () {
-    state.q = ''; state.cat = ''; state.sort = 'price_asc'; state.max = null;
-    $('q').value = ''; $('cat').value = ''; $('sort').value = 'price_asc'; $('maxprice').value = '';
+    state.q = ''; state.cat = ''; state.sort = 'price_asc'; state.max = null; state.reliable = false;
+    $('q').value = ''; $('cat').value = ''; $('sort').value = 'price_asc'; $('maxprice').value = ''; $('reliable').checked = false;
     syncChips(); render();
   });
   document.getElementById('chips').addEventListener('click', function (e) {
@@ -327,9 +360,17 @@
   $('csv').addEventListener('click', function () {
     var rows = filtered();
     var quote = function (v) { return '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"'; };
-    var lines = ['物品,分类,最低价(元),7日均价(元),7日成交量,在售数量,折算,备注,市场链接'];
+    var lines = ['物品,分类,最低价(元),7日均价(元),7日加权中位(元),稳健价(元),稳健折价(%),7日成交量(笔),7日成交天数,14日均价(元),14日成交量(笔),末笔成交(元),末笔日期,样本充足,在售数量,折算,备注,市场链接'];
     rows.forEach(function (it) {
-      lines.push([it.name, it.category, Number(it.price).toFixed(2), (it.hist && it.hist.d7 != null ? Number(it.hist.d7).toFixed(2) : ''), (it.hist && it.hist.v7 != null ? it.hist.v7 : ''), it.listings, it.unit, it.note, it.url].map(quote).join(','));
+      var h = it.hist || {}, a = histFair(it);
+      var pct = a.reliable ? (a.discount * 100).toFixed(1) + '%' : '';
+      var dt = h.lts ? new Date(h.lts * 1000).toLocaleDateString('zh-CN') : '';
+      lines.push([it.name, it.category, Number(it.price).toFixed(2),
+        h.d7 != null ? Number(h.d7).toFixed(2) : '', h.m7 != null ? Number(h.m7).toFixed(2) : '',
+        a.fair != null ? Number(a.fair).toFixed(2) : '', pct, h.v7 != null ? h.v7 : '', h.s7 != null ? h.s7 : '',
+        h.d14 != null ? Number(h.d14).toFixed(2) : '', h.v14 != null ? h.v14 : '',
+        h.last != null ? Number(h.last).toFixed(2) : '', dt, a.reliable ? '是' : '否',
+        it.listings, it.unit, it.note, it.url].map(quote).join(','));
     });
     var blob = new Blob(['\ufeff' + lines.join('\n')], { type: 'text/csv;charset=utf-8' });
     var a = document.createElement('a');
@@ -339,14 +380,18 @@
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
   });
 
-  var LIVE_URLS = [
-    'https://fastly.jsdelivr.net/gh/Juny123456/fanxiu-market-live@main/data.json?ts=' + Date.now(),
-    'https://raw.githubusercontent.com/Juny123456/fanxiu-market-live/main/data.json?ts=' + Date.now()
-  ];
+  function liveUrls() {
+    var ts = Date.now();
+    return [
+      'https://fastly.jsdelivr.net/gh/Juny123456/fanxiu-market-live@main/data.json?ts=' + ts,
+      'https://raw.githubusercontent.com/Juny123456/fanxiu-market-live/main/data.json?ts=' + ts
+    ];
+  }
   function refreshLive() {
+    var urls = liveUrls();
     var tryUrl = function (idx) {
-      if (idx >= LIVE_URLS.length || !window.fetch) return;
-      fetch(LIVE_URLS[idx], { cache: 'no-store' }).then(function (r) {
+      if (idx >= urls.length || !window.fetch) return;
+      fetch(urls[idx], { cache: 'no-store' }).then(function (r) {
         if (!r.ok) throw new Error('bad status');
         return r.json();
       }).then(function (d) {

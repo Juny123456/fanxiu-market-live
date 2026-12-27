@@ -147,9 +147,12 @@ def merge_legacy(unified: dict) -> dict:
 
 
 def summarize(unified: dict, rate: float, data: dict) -> dict:
-    """按成交量加权计算各窗口均价，输出紧凑摘要（不含逐日价格）。"""
+    """按成交量加权计算 3/7/14/30 日均价、加权中位价与成交天数。
+
+    稳健价用「成交量加权中位数」：单笔异常高价/低价不会像均价那样被放大；
+    同时保留加权均价和最近成交，前端只在 14 日成交>=5 笔且 7 日>=2 个成交日时标折价。
+    """
     ref_ts = int(datetime.now(BJ).timestamp())
-    # 如果旧缓存全部来自更早时间，仍以当前时间为窗口终点，避免陈旧价格被当成最近7天。
     rows = {}
     items = unified.get("items") or {}
     by_hash = {x.get("hash_name"): x for x in data.get("items", []) if isinstance(x, dict)}
@@ -167,35 +170,49 @@ def summarize(unified: dict, rate: float, data: dict) -> dict:
         if not prices:
             continue
         prices.sort()
+
         def window(days):
             cut = ref_ts - days * DAY
-            chosen = [(usd, purchases) for ts, usd, purchases in prices if ts >= cut]
+            chosen = [(ts, usd, purchases) for ts, usd, purchases in prices if ts >= cut and purchases > 0]
             if not chosen:
-                return None, 0
-            volume = sum(max(1, p) for _, p in chosen)
-            avg_usd = sum(usd * max(1, p) for usd, p in chosen) / volume
-            return round(avg_usd * rate, 4), sum(p for _, p in chosen)
-        avg7, vol7 = window(7)
-        avg14, vol14 = window(14)
-        avg30, vol30 = window(30)
+                return None, 0, None, 0
+            volume = sum(p for _, _, p in chosen)
+            avg_usd = sum(usd * p for _, usd, p in chosen) / volume
+            ordered = sorted(chosen, key=lambda x: x[1])
+            half = volume / 2.0
+            acc = 0
+            median_usd = ordered[-1][1]
+            for _, usd, p in ordered:
+                acc += p
+                if acc >= half:
+                    median_usd = usd
+                    break
+            sale_days = len({ts // DAY for ts, _, _ in chosen})
+            return round(avg_usd * rate, 4), volume, round(median_usd * rate, 4), sale_days
+
+        avg3, vol3, med3, days3 = window(3)
+        avg7, vol7, med7, days7 = window(7)
+        avg14, vol14, med14, days14 = window(14)
+        avg30, vol30, med30, days30 = window(30)
         last_ts, last_usd, _ = prices[-1]
         cur = by_hash.get(h)
         rows[h] = {
             "n": (cur or {}).get("name") or item.get("name") or h,
-            "d7": avg7, "v7": vol7,
-            "d14": avg14, "v14": vol14,
-            "d30": avg30, "v30": vol30,
+            "d3": avg3, "v3": vol3, "m3": med3,
+            "d7": avg7, "v7": vol7, "m7": med7, "s7": days7,
+            "d14": avg14, "v14": vol14, "m14": med14, "s14": days14,
+            "d30": avg30, "v30": vol30, "m30": med30, "s30": days30,
             "last": round(last_usd * rate, 4),
             "lts": last_ts,
             "days": len({ts // DAY for ts, _, _ in prices}),
+            "fetched_at": item.get("fetched_at") or "",
         }
     return {
         "generated_at": now_bj(),
         "rate": rate,
-        "window_note": "窗口以生成时间为终点；均价按每日 purchases 加权；v7=最近7日成交笔数",
+        "window_note": "窗口以生成时间为终点；d=成交量加权均价，m=成交量加权中位价，s=有成交天数；v=成交量（笔数）",
         "items": rows,
     }
-
 
 def build_status(ok: bool, total: int = 0, updated: int = 0, failed: list | None = None, elapsed: float = 0, note: str = "") -> dict:
     return {

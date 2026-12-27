@@ -9,8 +9,8 @@
  "price_note": "Steam 未登录接口以美元计价，按固定汇率折算人民币",
  "total": 721,
  "scanned": 721,
- "history_generated_at": "2026-12-28T01:18:47+08:00",
- "history_note": "历史成交为成交量加权均价；窗口以历史刷新时间为终点，没有近期成交的条目不显示折价",
+ "history_generated_at": "2026-12-28T02:10:50+08:00",
+ "history_note": "稳健价=近7日成交量加权中位价；仅14日成交≥5笔且7日≥2个成交日标折价/溢价",
  "history_covered": 416,
  "items": [
   {
@@ -673,11 +673,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Tide%20Art%20Manual",
    "hist": {
-    "d7": 0.21,
-    "d14": 0.21,
+    "d3": 0.205,
+    "d7": 0.205,
+    "m7": 0.205,
+    "d14": 0.207,
+    "m14": 0.205,
+    "last": 0.205,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 3,
-    "last": 0.21,
+    "s14": 3,
     "lts": 1798185600
    }
   },
@@ -696,11 +702,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Tide%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.21,
-    "d14": 0.21,
+    "d3": 0.205,
+    "d7": 0.205,
+    "m7": 0.205,
+    "d14": 0.208,
+    "m14": 0.205,
+    "last": 0.205,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 2,
-    "last": 0.21,
+    "s14": 2,
     "lts": 1798185600
    }
   },
@@ -719,9 +731,12 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Manual",
    "hist": {
-    "v7": 0,
-    "v14": 0,
     "last": 0.21,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 0,
+    "s14": 0,
     "lts": 1797012000
    }
   },
@@ -741,9 +756,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Manual",
    "hist": {
     "d14": 0.21,
-    "v7": 0,
-    "v14": 1,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 1,
+    "s14": 1,
     "lts": 1797310800
    }
   },
@@ -762,11 +781,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mire%20Spike%20Art%20Manual",
    "hist": {
-    "d7": 0.22,
-    "d14": 0.22,
-    "v7": 3,
-    "v14": 6,
+    "d3": 0.21,
+    "d7": 0.223,
+    "m7": 0.21,
+    "d14": 0.216,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 1,
+    "v7": 3,
+    "s7": 3,
+    "v14": 6,
+    "s14": 6,
     "lts": 1798246800
    }
   },
@@ -801,10 +826,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Boiling%20Sea%20Art%20Manual",
    "hist": {
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 1,
-    "v14": 4,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 4,
+    "s14": 4,
     "lts": 1798081200
    }
   },
@@ -869,9 +899,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Star%20Art%20Manual",
    "hist": {
     "d14": 0.21,
-    "v7": 0,
-    "v14": 3,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 3,
+    "s14": 2,
     "lts": 1797318000
    }
   },
@@ -905,11 +939,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Blazing%20Earth%20Art%20Manual",
    "hist": {
-    "d7": 0.22,
-    "d14": 0.21,
-    "v7": 5,
-    "v14": 14,
+    "d3": 0.208,
+    "d7": 0.217,
+    "m7": 0.21,
+    "d14": 0.212,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 2,
+    "v7": 5,
+    "s7": 4,
+    "v14": 14,
+    "s14": 8,
     "lts": 1798243200
    }
   },
@@ -928,11 +968,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Golden%20Renewal%20Art%20Manual",
    "hist": {
-    "d7": 0.23,
-    "d14": 0.22,
-    "v7": 4,
-    "v14": 6,
+    "d7": 0.229,
+    "m7": 0.21,
+    "d14": 0.223,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 4,
+    "s7": 2,
+    "v14": 6,
+    "s14": 4,
     "lts": 1798120800
    }
   },
@@ -966,11 +1011,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Illusion%20Break%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.23,
-    "d14": 0.22,
-    "v7": 2,
-    "v14": 5,
+    "d3": 0.21,
+    "d7": 0.229,
+    "m7": 0.21,
+    "d14": 0.218,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 5,
+    "s14": 4,
     "lts": 1798308000
    }
   },
@@ -989,11 +1040,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Ember%20Puppet%20Art%20Manual",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 4,
-    "v14": 6,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 2,
+    "v7": 4,
+    "s7": 4,
+    "v14": 6,
+    "s14": 6,
     "lts": 1798358400
    }
   },
@@ -1013,9 +1070,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Star%20Art%20Layer%201%20Page",
    "hist": {
     "d14": 0.21,
-    "v7": 0,
-    "v14": 4,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 4,
+    "s14": 2,
     "lts": 1797318000
    }
   },
@@ -1035,10 +1096,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Mire%20Spike%20Art%20Layer%201%20Page",
    "hist": {
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 2,
-    "v14": 5,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 2,
+    "s7": 1,
+    "v14": 5,
+    "s14": 4,
     "lts": 1798110000
    }
   },
@@ -1057,11 +1123,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%201%20Page",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 1,
-    "v14": 1,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 1,
+    "s14": 1,
     "lts": 1798376400
    }
   },
@@ -1095,11 +1167,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Corrosive%20Root%20Art%20Manual",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 3,
-    "v14": 7,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 1,
+    "v7": 3,
+    "s7": 2,
+    "v14": 7,
+    "s14": 6,
     "lts": 1798326000
    }
   },
@@ -1134,10 +1212,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Body%20Ward%20Art%20Layer%201%20Page",
    "hist": {
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 1,
-    "v14": 3,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 3,
+    "s14": 3,
     "lts": 1797944400
    }
   },
@@ -1156,11 +1239,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Boiling%20Sea%20Art%20Layer%203%20Page",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.29,
-    "v7": 2,
-    "v14": 5,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 5,
+    "s14": 5,
     "lts": 1798354800
    }
   },
@@ -1194,11 +1283,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Manual",
    "hist": {
-    "d7": 0.23,
-    "d14": 0.22,
+    "d7": 0.229,
+    "m7": 0.21,
+    "d14": 0.221,
+    "m14": 0.21,
+    "last": 0.258,
+    "v3": 0,
     "v7": 8,
+    "s7": 4,
     "v14": 15,
-    "last": 0.26,
+    "s14": 8,
     "lts": 1798045200
    }
   },
@@ -1217,11 +1311,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Manual",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 4,
-    "v14": 4,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 1,
+    "v7": 4,
+    "s7": 3,
+    "v14": 4,
+    "s14": 3,
     "lts": 1798146000
    }
   },
@@ -1240,11 +1340,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Illusion%20Break%20Art%20Manual",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 2,
-    "v14": 5,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 5,
+    "s14": 4,
     "lts": 1798308000
    }
   },
@@ -1264,10 +1370,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%201%20Page",
    "hist": {
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 4,
-    "v14": 5,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 4,
+    "s7": 2,
+    "v14": 5,
+    "s14": 3,
     "lts": 1798038000
    }
   },
@@ -1286,11 +1397,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Boiling%20Sea%20Art%20Layer%201%20Page",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
-    "d14": 0.29,
-    "v7": 2,
-    "v14": 5,
+    "m7": 0.21,
+    "d14": 0.289,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 5,
+    "s14": 5,
     "lts": 1798354800
    }
   },
@@ -1309,11 +1426,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Tempered%20Metal%20Art%20Manual",
    "hist": {
-    "d7": 0.21,
-    "d14": 0.22,
-    "v7": 8,
-    "v14": 15,
+    "d3": 0.21,
+    "d7": 0.209,
+    "m7": 0.21,
+    "d14": 0.224,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 3,
+    "v7": 8,
+    "s7": 3,
+    "v14": 15,
+    "s14": 7,
     "lts": 1798239600
    }
   },
@@ -1333,10 +1456,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Ember%20Puppet%20Art%20Layer%202%20Page",
    "hist": {
     "d7": 0.23,
-    "d14": 0.22,
-    "v7": 3,
-    "v14": 8,
+    "m7": 0.23,
+    "d14": 0.218,
+    "m14": 0.21,
     "last": 0.23,
+    "v3": 0,
+    "v7": 3,
+    "s7": 1,
+    "v14": 8,
+    "s14": 5,
     "lts": 1797825600
    }
   },
@@ -1355,11 +1483,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.23,
-    "d14": 0.21,
+    "d3": 0.248,
+    "d7": 0.229,
+    "m7": 0.21,
+    "d14": 0.215,
+    "m14": 0.21,
+    "last": 0.248,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 8,
-    "last": 0.25,
+    "s14": 4,
     "lts": 1798210800
    }
   },
@@ -1379,10 +1513,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Body%20Ward%20Art%20Manual",
    "hist": {
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 1,
-    "v14": 1,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 1,
+    "s14": 1,
     "lts": 1798041600
    }
   },
@@ -1402,9 +1541,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Body%20Ward%20Art%20Layer%202%20Page",
    "hist": {
     "d14": 0.21,
-    "v7": 0,
-    "v14": 2,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 2,
+    "s14": 2,
     "lts": 1797519600
    }
   },
@@ -1423,11 +1566,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Tempered%20Metal%20Art%20Layer%201%20Page",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 3,
-    "v14": 7,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 2,
+    "v7": 3,
+    "s7": 3,
+    "v14": 7,
+    "s14": 6,
     "lts": 1798336800
    }
   },
@@ -1446,11 +1595,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Boiling%20Sea%20Art%20Layer%202%20Page",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
-    "d14": 0.37,
-    "v7": 1,
-    "v14": 5,
+    "m7": 0.21,
+    "d14": 0.369,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 5,
+    "s14": 5,
     "lts": 1798354800
    }
   },
@@ -1470,10 +1625,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Corrosive%20Root%20Art%20Layer%201%20Page",
    "hist": {
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 2,
-    "v14": 6,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 2,
+    "s7": 1,
+    "v14": 6,
+    "s14": 4,
     "lts": 1798099200
    }
   },
@@ -1493,9 +1653,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Body%20Ward%20Art%20Layer%203%20Page",
    "hist": {
     "d14": 0.21,
-    "v7": 0,
-    "v14": 2,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 2,
+    "s14": 2,
     "lts": 1797519600
    }
   },
@@ -1514,11 +1678,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Frost%20Edge%20Art%20Manual",
    "hist": {
-    "d7": 0.22,
-    "d14": 0.21,
+    "d3": 0.205,
+    "d7": 0.216,
+    "m7": 0.21,
+    "d14": 0.212,
+    "m14": 0.21,
+    "last": 0.205,
+    "v3": 1,
     "v7": 6,
+    "s7": 4,
     "v14": 10,
-    "last": 0.21,
+    "s14": 7,
     "lts": 1798185600
    }
   },
@@ -1537,11 +1707,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.22,
-    "d14": 0.21,
-    "v7": 6,
-    "v14": 10,
+    "d7": 0.216,
+    "m7": 0.21,
+    "d14": 0.214,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 6,
+    "s7": 4,
+    "v14": 10,
+    "s14": 7,
     "lts": 1798081200
    }
   },
@@ -1561,10 +1736,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Blazing%20Earth%20Art%20Layer%202%20Page",
    "hist": {
     "d7": 0.22,
-    "d14": 0.23,
-    "v7": 4,
-    "v14": 11,
+    "m7": 0.21,
+    "d14": 0.226,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 4,
+    "s7": 2,
+    "v14": 11,
+    "s14": 7,
     "lts": 1798095600
    }
   },
@@ -1584,10 +1764,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Corrosive%20Root%20Art%20Layer%202%20Page",
    "hist": {
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 1,
-    "v14": 6,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 6,
+    "s14": 3,
     "lts": 1798099200
    }
   },
@@ -1606,11 +1791,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.21,
-    "d14": 0.26,
-    "v7": 4,
-    "v14": 9,
+    "d3": 0.218,
+    "d7": 0.214,
+    "m7": 0.21,
+    "d14": 0.257,
+    "m14": 0.21,
     "last": 0.23,
+    "v3": 2,
+    "v7": 4,
+    "s7": 2,
+    "v14": 9,
+    "s14": 5,
     "lts": 1798203600
    }
   },
@@ -1660,10 +1851,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Ember%20Puppet%20Art%20Layer%201%20Page",
    "hist": {
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 2,
-    "v14": 4,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 2,
+    "s7": 1,
+    "v14": 4,
+    "s14": 3,
     "lts": 1797825600
    }
   },
@@ -1683,9 +1879,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Body%20Ward%20Art%20Layer%204%20Page",
    "hist": {
     "d14": 0.21,
-    "v7": 0,
-    "v14": 2,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 2,
+    "s14": 2,
     "lts": 1797519600
    }
   },
@@ -1704,11 +1904,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Star%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.21,
+    "d3": 0.205,
+    "d7": 0.208,
+    "m7": 0.205,
     "d14": 0.21,
+    "m14": 0.21,
+    "last": 0.205,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 7,
-    "last": 0.21,
+    "s14": 4,
     "lts": 1798178400
    }
   },
@@ -1728,10 +1934,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Mire%20Spike%20Art%20Layer%202%20Page",
    "hist": {
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 3,
-    "v14": 5,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 3,
+    "s7": 2,
+    "v14": 5,
+    "s14": 4,
     "lts": 1798110000
    }
   },
@@ -1780,11 +1991,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%205%20Page",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 1,
-    "v14": 1,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 1,
+    "s14": 1,
     "lts": 1798376400
    }
   },
@@ -1803,11 +2020,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.22,
-    "d14": 0.21,
+    "d3": 0.248,
+    "d7": 0.223,
+    "m7": 0.21,
+    "d14": 0.213,
+    "m14": 0.21,
+    "last": 0.248,
+    "v3": 1,
     "v7": 3,
+    "s7": 3,
     "v14": 11,
-    "last": 0.25,
+    "s14": 5,
     "lts": 1798210800
    }
   },
@@ -1826,11 +2049,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Golden%20Renewal%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.23,
-    "d14": 0.24,
+    "d7": 0.229,
+    "m7": 0.229,
+    "d14": 0.242,
+    "m14": 0.21,
+    "last": 0.229,
+    "v3": 0,
     "v7": 4,
+    "s7": 2,
     "v14": 15,
-    "last": 0.23,
+    "s14": 7,
     "lts": 1798120800
    }
   },
@@ -1850,10 +2078,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Star%20Art%20Layer%203%20Page",
    "hist": {
     "d7": 0.21,
-    "d14": 0.22,
-    "v7": 4,
-    "v14": 10,
+    "m7": 0.21,
+    "d14": 0.223,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 4,
+    "s7": 3,
+    "v14": 10,
+    "s14": 5,
     "lts": 1798005600
    }
   },
@@ -1872,11 +2105,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Tide%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.21,
-    "d14": 0.21,
+    "d3": 0.205,
+    "d7": 0.205,
+    "m7": 0.205,
+    "d14": 0.208,
+    "m14": 0.205,
+    "last": 0.205,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 2,
-    "last": 0.21,
+    "s14": 2,
     "lts": 1798185600
    }
   },
@@ -1895,11 +2134,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.21,
-    "d14": 0.26,
-    "v7": 4,
-    "v14": 8,
+    "d3": 0.208,
+    "d7": 0.209,
+    "m7": 0.21,
+    "d14": 0.259,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 2,
+    "v7": 4,
+    "s7": 2,
+    "v14": 8,
+    "s14": 5,
     "lts": 1798203600
    }
   },
@@ -1918,11 +2163,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%203%20Page",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 1,
-    "v14": 1,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 1,
+    "s14": 1,
     "lts": 1798376400
    }
   },
@@ -1972,10 +2223,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Mire%20Spike%20Art%20Layer%203%20Page",
    "hist": {
     "d7": 0.21,
-    "d14": 0.23,
-    "v7": 3,
-    "v14": 6,
+    "m7": 0.21,
+    "d14": 0.227,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 3,
+    "s7": 2,
+    "v14": 6,
+    "s14": 5,
     "lts": 1798110000
    }
   },
@@ -2009,11 +2265,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Tide%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.21,
-    "d14": 0.35,
+    "d3": 0.214,
+    "d7": 0.214,
+    "m7": 0.214,
+    "d14": 0.346,
+    "m14": 0.37,
+    "last": 0.214,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 7,
-    "last": 0.21,
+    "s14": 3,
     "lts": 1798185600
    }
   },
@@ -2047,11 +2309,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%202%20Page",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 2,
-    "v14": 2,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 2,
+    "v7": 2,
+    "s7": 2,
+    "v14": 2,
+    "s14": 2,
     "lts": 1798376400
    }
   },
@@ -2070,11 +2338,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.23,
-    "d14": 0.21,
+    "d3": 0.248,
+    "d7": 0.229,
+    "m7": 0.21,
+    "d14": 0.214,
+    "m14": 0.21,
+    "last": 0.248,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 9,
-    "last": 0.25,
+    "s14": 4,
     "lts": 1798210800
    }
   },
@@ -2093,11 +2367,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.23,
-    "d14": 0.21,
+    "d3": 0.248,
+    "d7": 0.229,
+    "m7": 0.21,
+    "d14": 0.214,
+    "m14": 0.21,
+    "last": 0.248,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 9,
-    "last": 0.25,
+    "s14": 4,
     "lts": 1798210800
    }
   },
@@ -2116,11 +2396,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Tempered%20Metal%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.21,
-    "d14": 0.23,
-    "v7": 4,
-    "v14": 8,
+    "d3": 0.21,
+    "d7": 0.212,
+    "m7": 0.21,
+    "d14": 0.233,
+    "m14": 0.22,
     "last": 0.21,
+    "v3": 1,
+    "v7": 4,
+    "s7": 4,
+    "v14": 8,
+    "s14": 7,
     "lts": 1798243200
    }
   },
@@ -2139,11 +2425,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Body%20Ward%20Art%20Layer%205%20Page",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 3,
-    "v14": 5,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 3,
+    "v7": 3,
+    "s7": 1,
+    "v14": 5,
+    "s14": 3,
     "lts": 1798264800
    }
   },
@@ -2162,11 +2454,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Ember%20Puppet%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.39,
-    "d14": 0.32,
-    "v7": 5,
-    "v14": 8,
+    "d3": 0.21,
+    "d7": 0.386,
+    "m7": 0.43,
+    "d14": 0.321,
+    "m14": 0.217,
     "last": 0.21,
+    "v3": 1,
+    "v7": 5,
+    "s7": 2,
+    "v14": 8,
+    "s14": 4,
     "lts": 1798282800
    }
   },
@@ -2215,11 +2513,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.21,
-    "d14": 0.21,
-    "v7": 9,
-    "v14": 10,
+    "d3": 0.21,
+    "d7": 0.214,
+    "m7": 0.21,
+    "d14": 0.214,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 3,
+    "v7": 9,
+    "s7": 4,
+    "v14": 10,
+    "s14": 5,
     "lts": 1798354800
    }
   },
@@ -2238,11 +2542,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Siphon%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.29,
-    "d14": 0.27,
+    "d3": 0.41,
+    "d7": 0.293,
+    "m7": 0.21,
+    "d14": 0.275,
+    "m14": 0.21,
+    "last": 0.609,
+    "v3": 2,
     "v7": 12,
+    "s7": 6,
     "v14": 17,
-    "last": 0.61,
+    "s14": 9,
     "lts": 1798308000
    }
   },
@@ -2261,11 +2571,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Tide%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.21,
-    "d14": 0.21,
+    "d3": 0.205,
+    "d7": 0.205,
+    "m7": 0.205,
+    "d14": 0.208,
+    "m14": 0.21,
+    "last": 0.205,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 3,
-    "last": 0.21,
+    "s14": 3,
     "lts": 1798185600
    }
   },
@@ -2284,11 +2600,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%206%20Page",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
-    "d14": 0.23,
-    "v7": 1,
-    "v14": 3,
+    "m7": 0.21,
+    "d14": 0.233,
+    "m14": 0.245,
     "last": 0.21,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 3,
+    "s14": 2,
     "lts": 1798376400
    }
   },
@@ -2307,11 +2629,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%207%20Page",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
-    "d14": 0.23,
-    "v7": 2,
-    "v14": 3,
+    "m7": 0.21,
+    "d14": 0.233,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 3,
+    "s14": 3,
     "lts": 1798376400
    }
   },
@@ -2330,11 +2658,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Boiling%20Sea%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 0.34,
-    "d14": 0.29,
-    "v7": 3,
-    "v14": 5,
+    "d3": 0.21,
+    "d7": 0.343,
+    "m7": 0.21,
+    "d14": 0.289,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 1,
+    "v7": 3,
+    "s7": 2,
+    "v14": 5,
+    "s14": 4,
     "lts": 1798354800
    }
   },
@@ -2353,11 +2687,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Armor%20Art%20Manual",
    "hist": {
-    "d7": 0.21,
-    "d14": 0.21,
+    "d3": 0.208,
+    "d7": 0.214,
+    "m7": 0.21,
+    "d14": 0.213,
+    "m14": 0.21,
+    "last": 0.205,
+    "v3": 5,
     "v7": 8,
+    "s7": 5,
     "v14": 9,
-    "last": 0.21,
+    "s14": 6,
     "lts": 1798304400
    }
   },
@@ -2407,9 +2747,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Cold%20Miasma%20Art%20Layer%201%20Page",
    "hist": {
     "d14": 0.75,
-    "v7": 0,
-    "v14": 1,
+    "m14": 0.75,
     "last": 0.75,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 1,
+    "s14": 1,
     "lts": 1797786000
    }
   },
@@ -2429,10 +2773,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Withering%20Bloom%20Art%20Layer%204%20Page",
    "hist": {
     "d7": 0.5,
+    "m7": 0.5,
     "d14": 0.5,
-    "v7": 1,
-    "v14": 1,
+    "m14": 0.5,
     "last": 0.5,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 1,
+    "s14": 1,
     "lts": 1797818400
    }
   },
@@ -2466,10 +2815,14 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Withering%20Bloom%20Art%20Layer%203%20Page",
    "hist": {
-    "d14": 0.47,
-    "v7": 0,
-    "v14": 2,
+    "d14": 0.465,
+    "m14": 0.45,
     "last": 0.48,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 2,
+    "s14": 2,
     "lts": 1797786000
    }
   },
@@ -2578,12 +2931,19 @@
    "note": "本命法宝升级材料",
    "url": "https://steamcommunity.com/market/listings/3301840/Artifact%20Essence",
    "hist": {
-    "d7": 0.4,
-    "d14": 0.35,
+    "d3": 0.452,
+    "d7": 0.396,
+    "m7": 0.21,
+    "d14": 0.348,
+    "m14": 0.21,
+    "last": 0.609,
+    "v3": 178,
     "v7": 232,
+    "s7": 3,
     "v14": 316,
-    "last": 0.61,
-    "lts": 1798304400
+    "s14": 7,
+    "lts": 1798304400,
+    "fetched_at": "2026-12-28T01:24:02+08:00"
    }
   },
   {
@@ -2886,11 +3246,17 @@
    "note": "本命法宝升级材料",
    "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Void%20Spirit%20Dust%20Pack",
    "hist": {
+    "d3": 0.21,
     "d7": 0.21,
+    "m7": 0.21,
     "d14": 0.21,
-    "v7": 26,
-    "v14": 26,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 26,
+    "v7": 26,
+    "s7": 2,
+    "v14": 26,
+    "s14": 2,
     "lts": 1798380000
    }
   },
@@ -3240,10 +3606,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Manual",
    "hist": {
     "d7": 0.28,
-    "d14": 0.26,
-    "v7": 4,
-    "v14": 9,
+    "m7": 0.28,
+    "d14": 0.263,
+    "m14": 0.27,
     "last": 0.28,
+    "v3": 0,
+    "v7": 4,
+    "s7": 3,
+    "v14": 9,
+    "s14": 7,
     "lts": 1798081200
    }
   },
@@ -3593,10 +3964,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Blazing%20Earth%20Art%20Layer%201%20Page",
    "hist": {
     "d7": 0.23,
-    "d14": 0.23,
-    "v7": 6,
-    "v14": 11,
+    "m7": 0.21,
+    "d14": 0.234,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 6,
+    "s7": 2,
+    "v14": 11,
+    "s14": 5,
     "lts": 1798095600
    }
   },
@@ -3645,12 +4021,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Army%20Breaker%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.27,
-    "d14": 0.29,
+    "d3": 0.29,
+    "d7": 0.274,
+    "m7": 0.27,
+    "d14": 0.291,
+    "m14": 0.27,
+    "last": 0.331,
+    "v3": 3,
     "v7": 7,
+    "s7": 3,
     "v14": 13,
-    "last": 0.33,
-    "lts": 1798207200
+    "s14": 7,
+    "lts": 1798207200,
+    "fetched_at": "2026-12-28T01:18:06+08:00"
    }
   },
   {
@@ -3668,11 +4051,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.22,
-    "d14": 0.22,
-    "v7": 11,
-    "v14": 12,
+    "d3": 0.235,
+    "d7": 0.222,
+    "m7": 0.21,
+    "d14": 0.221,
+    "m14": 0.21,
     "last": 0.27,
+    "v3": 4,
+    "v7": 11,
+    "s7": 5,
+    "v14": 12,
+    "s14": 6,
     "lts": 1798354800
    }
   },
@@ -3691,11 +4080,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Origin%20Renewal%20Art%20Manual",
    "hist": {
-    "d7": 0.22,
+    "d7": 0.216,
+    "m7": 0.21,
     "d14": 0.22,
-    "v7": 7,
-    "v14": 14,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 7,
+    "s7": 4,
+    "v14": 14,
+    "s14": 8,
     "lts": 1798117200
    }
   },
@@ -3819,11 +4213,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Illusion%20Break%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.29,
-    "d14": 0.32,
-    "v7": 4,
-    "v14": 7,
+    "d3": 0.28,
+    "d7": 0.291,
+    "m7": 0.28,
+    "d14": 0.322,
+    "m14": 0.332,
     "last": 0.28,
+    "v3": 1,
+    "v7": 4,
+    "s7": 3,
+    "v14": 7,
+    "s14": 5,
     "lts": 1798308000
    }
   },
@@ -3872,11 +4272,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Siphon%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.3,
-    "d14": 0.28,
-    "v7": 14,
-    "v14": 18,
+    "d3": 0.337,
+    "d7": 0.301,
+    "m7": 0.26,
+    "d14": 0.281,
+    "m14": 0.24,
     "last": 0.26,
+    "v3": 4,
+    "v7": 14,
+    "s7": 6,
+    "v14": 18,
+    "s14": 9,
     "lts": 1798372800
    }
   },
@@ -3940,11 +4346,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Origin%20Renewal%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.22,
-    "d14": 0.21,
-    "v7": 8,
-    "v14": 14,
+    "d3": 0.21,
+    "d7": 0.217,
+    "m7": 0.21,
+    "d14": 0.214,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 2,
+    "v7": 8,
+    "s7": 5,
+    "v14": 14,
+    "s14": 10,
     "lts": 1798383600
    }
   },
@@ -3993,11 +4405,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Frost%20Edge%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.24,
+    "d3": 0.227,
+    "d7": 0.241,
+    "m7": 0.25,
     "d14": 0.25,
-    "v7": 5,
-    "v14": 9,
+    "m14": 0.25,
     "last": 0.24,
+    "v3": 2,
+    "v7": 5,
+    "s7": 5,
+    "v14": 9,
+    "s14": 8,
     "lts": 1798275600
    }
   },
@@ -4046,11 +4464,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Manual",
    "hist": {
-    "d7": 0.29,
-    "d14": 0.28,
-    "v7": 7,
-    "v14": 14,
+    "d3": 0.28,
+    "d7": 0.287,
+    "m7": 0.28,
+    "d14": 0.278,
+    "m14": 0.28,
     "last": 0.28,
+    "v3": 2,
+    "v7": 7,
+    "s7": 4,
+    "v14": 14,
+    "s14": 9,
     "lts": 1798174800
    }
   },
@@ -4069,11 +4493,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.28,
-    "d14": 0.27,
-    "v7": 6,
-    "v14": 9,
+    "d7": 0.282,
+    "m7": 0.28,
+    "d14": 0.275,
+    "m14": 0.27,
     "last": 0.35,
+    "v3": 0,
+    "v7": 6,
+    "s7": 3,
+    "v14": 9,
+    "s14": 5,
     "lts": 1798081200
    }
   },
@@ -4167,11 +4596,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.29,
-    "d14": 0.35,
-    "v7": 5,
-    "v14": 7,
+    "d7": 0.292,
+    "m7": 0.28,
+    "d14": 0.351,
+    "m14": 0.35,
     "last": 0.28,
+    "v3": 0,
+    "v7": 5,
+    "s7": 3,
+    "v14": 7,
+    "s14": 4,
     "lts": 1798081200
    }
   },
@@ -4295,11 +4729,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Illusion%20Break%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.33,
-    "d14": 0.54,
-    "v7": 2,
-    "v14": 5,
+    "d3": 0.21,
+    "d7": 0.333,
+    "m7": 0.21,
+    "d14": 0.541,
+    "m14": 0.68,
     "last": 0.21,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 5,
+    "s14": 4,
     "lts": 1798279200
    }
   },
@@ -4348,11 +4788,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Golden%20Renewal%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.23,
-    "d14": 0.22,
-    "v7": 6,
-    "v14": 12,
+    "d3": 0.21,
+    "d7": 0.233,
+    "m7": 0.229,
+    "d14": 0.223,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 1,
+    "v7": 6,
+    "s7": 3,
+    "v14": 12,
+    "s14": 8,
     "lts": 1798326000
    }
   },
@@ -4371,11 +4817,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mire%20Spike%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.25,
-    "d14": 0.34,
-    "v7": 4,
-    "v14": 9,
+    "d3": 0.28,
+    "d7": 0.255,
+    "m7": 0.25,
+    "d14": 0.342,
+    "m14": 0.34,
     "last": 0.28,
+    "v3": 1,
+    "v7": 4,
+    "s7": 4,
+    "v14": 9,
+    "s14": 8,
     "lts": 1798282800
    }
   },
@@ -4394,12 +4846,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Edge%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.32,
-    "d14": 0.28,
-    "v7": 7,
-    "v14": 14,
+    "d3": 0.28,
+    "d7": 0.315,
+    "m7": 0.27,
+    "d14": 0.283,
+    "m14": 0.27,
     "last": 0.28,
-    "lts": 1798383600
+    "v3": 1,
+    "v7": 7,
+    "s7": 5,
+    "v14": 14,
+    "s14": 10,
+    "lts": 1798383600,
+    "fetched_at": "2026-12-28T01:24:08+08:00"
    }
   },
   {
@@ -4507,11 +4966,16 @@
    "note": "至宝品质",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Treasure%20Catalyst%20Pack",
    "hist": {
-    "d7": 0.65,
-    "d14": 0.52,
-    "v7": 9,
-    "v14": 16,
+    "d7": 0.653,
+    "m7": 0.709,
+    "d14": 0.518,
+    "m14": 0.411,
     "last": 0.21,
+    "v3": 0,
+    "v7": 9,
+    "s7": 2,
+    "v14": 16,
+    "s14": 5,
     "lts": 1797933600
    }
   },
@@ -4710,11 +5174,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Boiling%20Sea%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.39,
-    "d14": 0.34,
-    "v7": 3,
-    "v14": 6,
+    "d3": 0.28,
+    "d7": 0.386,
+    "m7": 0.28,
+    "d14": 0.343,
+    "m14": 0.28,
     "last": 0.28,
+    "v3": 1,
+    "v7": 3,
+    "s7": 2,
+    "v14": 6,
+    "s14": 5,
     "lts": 1798354800
    }
   },
@@ -4733,11 +5203,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%204%20Page",
    "hist": {
+    "d3": 0.28,
     "d7": 0.28,
-    "d14": 0.4,
-    "v7": 1,
-    "v14": 3,
+    "m7": 0.28,
+    "d14": 0.396,
+    "m14": 0.3,
     "last": 0.28,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 3,
+    "s14": 3,
     "lts": 1798376400
    }
   },
@@ -4787,10 +5263,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Corrosive%20Root%20Art%20Layer%203%20Page",
    "hist": {
     "d7": 0.28,
-    "d14": 0.26,
-    "v7": 1,
-    "v14": 7,
+    "m7": 0.28,
+    "d14": 0.256,
+    "m14": 0.255,
     "last": 0.28,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 7,
+    "s14": 3,
     "lts": 1798099200
    }
   },
@@ -4854,11 +5335,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mire%20Spike%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 0.34,
-    "d14": 0.35,
-    "v7": 3,
-    "v14": 7,
+    "d7": 0.343,
+    "m7": 0.375,
+    "d14": 0.352,
+    "m14": 0.28,
     "last": 0.28,
+    "v3": 0,
+    "v7": 3,
+    "s7": 1,
+    "v14": 7,
+    "s14": 5,
     "lts": 1797922800
    }
   },
@@ -4893,10 +5379,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Withering%20Bloom%20Art%20Layer%202%20Page",
    "hist": {
     "d7": 0.48,
-    "d14": 0.47,
-    "v7": 1,
-    "v14": 2,
+    "m7": 0.48,
+    "d14": 0.465,
+    "m14": 0.45,
     "last": 0.48,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 2,
+    "s14": 2,
     "lts": 1798041600
    }
   },
@@ -4915,11 +5406,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Ember%20Puppet%20Art%20Layer%208%20Page",
    "hist": {
+    "d3": 1.0,
     "d7": 1.0,
-    "d14": 1.11,
-    "v7": 2,
-    "v14": 4,
+    "m7": 1.0,
+    "d14": 1.112,
+    "m14": 1.0,
     "last": 1.0,
+    "v3": 2,
+    "v7": 2,
+    "s7": 1,
+    "v14": 4,
+    "s14": 3,
     "lts": 1798196400
    }
   },
@@ -4968,11 +5465,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Sundering%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.72,
+    "d7": 0.721,
+    "m7": 0.721,
     "d14": 0.8,
+    "m14": 0.721,
+    "last": 0.721,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 2,
-    "last": 0.72,
+    "s14": 2,
     "lts": 1797969600
    }
   },
@@ -5006,11 +5508,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Jinxian%20Cao%20Pack",
    "hist": {
-    "d7": 0.62,
-    "d14": 0.57,
-    "v7": 61,
-    "v14": 186,
+    "d3": 0.366,
+    "d7": 0.616,
+    "m7": 0.57,
+    "d14": 0.567,
+    "m14": 0.48,
     "last": 0.25,
+    "v3": 18,
+    "v7": 61,
+    "s7": 7,
+    "v14": 186,
+    "s14": 14,
     "lts": 1798383600
    }
   },
@@ -5029,11 +5537,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Edge%20Art%20Manual",
    "hist": {
-    "d7": 0.31,
-    "d14": 0.32,
-    "v7": 11,
-    "v14": 19,
+    "d3": 0.287,
+    "d7": 0.308,
+    "m7": 0.28,
+    "d14": 0.315,
+    "m14": 0.28,
     "last": 0.3,
+    "v3": 2,
+    "v7": 11,
+    "s7": 5,
+    "v14": 19,
+    "s14": 11,
     "lts": 1798383600
    }
   },
@@ -5052,11 +5566,17 @@
    "note": "本命法宝升级材料",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Void%20Spirit%20Dust%20Pack",
    "hist": {
-    "d7": 0.51,
-    "d14": 0.43,
-    "v7": 51,
-    "v14": 70,
+    "d3": 0.608,
+    "d7": 0.506,
+    "m7": 0.609,
+    "d14": 0.431,
+    "m14": 0.285,
     "last": 0.32,
+    "v3": 38,
+    "v7": 51,
+    "s7": 5,
+    "v14": 70,
+    "s14": 11,
     "lts": 1798380000
    }
   },
@@ -5075,11 +5595,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Siphon%20Art%20Manual",
    "hist": {
-    "d7": 0.39,
-    "d14": 0.4,
-    "v7": 9,
-    "v14": 14,
+    "d3": 0.436,
+    "d7": 0.393,
+    "m7": 0.35,
+    "d14": 0.396,
+    "m14": 0.373,
     "last": 0.35,
+    "v3": 3,
+    "v7": 9,
+    "s7": 5,
+    "v14": 14,
+    "s14": 9,
     "lts": 1798365600
    }
   },
@@ -5158,11 +5684,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Frost%20Edge%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.25,
-    "d14": 0.24,
-    "v7": 7,
-    "v14": 11,
+    "d3": 0.346,
+    "d7": 0.254,
+    "m7": 0.21,
+    "d14": 0.238,
+    "m14": 0.21,
     "last": 0.35,
+    "v3": 2,
+    "v7": 7,
+    "s7": 6,
+    "v14": 11,
+    "s14": 9,
     "lts": 1798275600
    }
   },
@@ -5241,11 +5773,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Illusion%20Break%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.53,
-    "d14": 0.48,
+    "d7": 0.534,
+    "m7": 0.28,
+    "d14": 0.475,
+    "m14": 0.35,
+    "last": 0.788,
+    "v3": 0,
     "v7": 2,
+    "s7": 2,
     "v14": 5,
-    "last": 0.79,
+    "s14": 5,
     "lts": 1797966000
    }
   },
@@ -5294,11 +5831,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Layer%202%20Page",
    "hist": {
+    "d3": 0.48,
     "d7": 0.49,
-    "d14": 0.47,
-    "v7": 6,
-    "v14": 13,
+    "m7": 0.48,
+    "d14": 0.469,
+    "m14": 0.48,
     "last": 0.48,
+    "v3": 2,
+    "v7": 6,
+    "s7": 5,
+    "v14": 13,
+    "s14": 8,
     "lts": 1798329600
    }
   },
@@ -5378,9 +5921,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Body%20Ward%20Art%20Layer%208%20Page",
    "hist": {
     "d14": 0.21,
-    "v7": 0,
-    "v14": 1,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 1,
+    "s14": 1,
     "lts": 1797577200
    }
   },
@@ -5400,10 +5947,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Star%20Art%20Layer%204%20Page",
    "hist": {
     "d7": 0.62,
-    "d14": 0.63,
-    "v7": 2,
-    "v14": 5,
+    "m7": 0.6,
+    "d14": 0.626,
+    "m14": 0.64,
     "last": 0.6,
+    "v3": 0,
+    "v7": 2,
+    "s7": 2,
+    "v14": 5,
+    "s14": 5,
     "lts": 1797944400
    }
   },
@@ -5423,10 +5975,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%205%20Page",
    "hist": {
     "d7": 0.5,
+    "m7": 0.5,
     "d14": 0.43,
-    "v7": 1,
-    "v14": 9,
+    "m14": 0.425,
     "last": 0.5,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 9,
+    "s14": 3,
     "lts": 1798117200
    }
   },
@@ -5445,11 +6002,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Siphon%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.36,
-    "d14": 0.34,
+    "d3": 0.491,
+    "d7": 0.364,
+    "m7": 0.3,
+    "d14": 0.341,
+    "m14": 0.3,
+    "last": 0.609,
+    "v3": 2,
     "v7": 10,
+    "s7": 6,
     "v14": 14,
-    "last": 0.61,
+    "s14": 9,
     "lts": 1798308000
    }
   },
@@ -5468,11 +6031,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Tempered%20Metal%20Art%20Layer%204%20Page",
    "hist": {
+    "d3": 0.35,
     "d7": 0.35,
-    "d14": 0.46,
-    "v7": 2,
-    "v14": 8,
+    "m7": 0.35,
+    "d14": 0.464,
+    "m14": 0.502,
     "last": 0.35,
+    "v3": 2,
+    "v7": 2,
+    "s7": 2,
+    "v14": 8,
+    "s14": 6,
     "lts": 1798243200
    }
   },
@@ -5491,11 +6060,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Blazing%20Earth%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.31,
-    "d14": 0.31,
-    "v7": 4,
-    "v14": 10,
+    "d7": 0.308,
+    "m7": 0.28,
+    "d14": 0.306,
+    "m14": 0.28,
     "last": 0.34,
+    "v3": 0,
+    "v7": 4,
+    "s7": 2,
+    "v14": 10,
+    "s14": 6,
     "lts": 1798095600
    }
   },
@@ -5515,10 +6089,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Cold%20Miasma%20Art%20Layer%205%20Page",
    "hist": {
     "d7": 0.61,
+    "m7": 0.61,
     "d14": 0.61,
-    "v7": 1,
-    "v14": 1,
+    "m14": 0.61,
     "last": 0.61,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 1,
+    "s14": 1,
     "lts": 1798041600
    }
   },
@@ -5567,11 +6146,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Ember%20Puppet%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.79,
+    "d3": 0.3,
+    "d7": 0.792,
+    "m7": 0.89,
     "d14": 0.62,
-    "v7": 6,
-    "v14": 10,
+    "m14": 0.4,
     "last": 0.3,
+    "v3": 1,
+    "v7": 6,
+    "s7": 2,
+    "v14": 10,
+    "s14": 4,
     "lts": 1798282800
    }
   },
@@ -5650,11 +6235,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Mastery%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.41,
-    "d14": 0.42,
-    "v7": 6,
-    "v14": 15,
+    "d3": 0.41,
+    "d7": 0.408,
+    "m7": 0.41,
+    "d14": 0.421,
+    "m14": 0.41,
     "last": 0.41,
+    "v3": 1,
+    "v7": 6,
+    "s7": 4,
+    "v14": 15,
+    "s14": 9,
     "lts": 1798192800
    }
   },
@@ -5673,11 +6264,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Origin%20Renewal%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.43,
-    "d14": 0.42,
-    "v7": 7,
-    "v14": 11,
+    "d3": 0.23,
+    "d7": 0.431,
+    "m7": 0.41,
+    "d14": 0.423,
+    "m14": 0.41,
     "last": 0.23,
+    "v3": 1,
+    "v7": 7,
+    "s7": 4,
+    "v14": 11,
+    "s14": 6,
     "lts": 1798293600
    }
   },
@@ -5696,11 +6293,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.27,
-    "d14": 0.27,
-    "v7": 7,
-    "v14": 13,
+    "d3": 0.277,
+    "d7": 0.274,
+    "m7": 0.274,
+    "d14": 0.274,
+    "m14": 0.28,
     "last": 0.28,
+    "v3": 2,
+    "v7": 7,
+    "s7": 4,
+    "v14": 13,
+    "s14": 7,
     "lts": 1798362000
    }
   },
@@ -5719,11 +6322,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.33,
-    "d14": 0.32,
+    "d3": 0.351,
+    "d7": 0.329,
+    "m7": 0.35,
+    "d14": 0.322,
+    "m14": 0.332,
+    "last": 0.351,
+    "v3": 1,
     "v7": 8,
+    "s7": 5,
     "v14": 13,
-    "last": 0.35,
+    "s14": 7,
     "lts": 1798185600
    }
   },
@@ -5772,11 +6381,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Body%20Ward%20Art%20Layer%206%20Page",
    "hist": {
+    "d3": 0.35,
     "d7": 0.35,
+    "m7": 0.35,
     "d14": 0.35,
-    "v7": 3,
-    "v14": 4,
+    "m14": 0.35,
     "last": 0.35,
+    "v3": 3,
+    "v7": 3,
+    "s7": 1,
+    "v14": 4,
+    "s14": 2,
     "lts": 1798264800
    }
   },
@@ -5810,11 +6425,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.29,
-    "d14": 0.34,
-    "v7": 7,
-    "v14": 15,
+    "d3": 0.28,
+    "d7": 0.294,
+    "m7": 0.28,
+    "d14": 0.343,
+    "m14": 0.33,
     "last": 0.28,
+    "v3": 1,
+    "v7": 7,
+    "s7": 4,
+    "v14": 15,
+    "s14": 9,
     "lts": 1798192800
    }
   },
@@ -5833,11 +6454,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Golden%20Renewal%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 0.4,
-    "d14": 0.34,
+    "d3": 0.491,
+    "d7": 0.403,
+    "m7": 0.35,
+    "d14": 0.342,
+    "m14": 0.35,
+    "last": 0.609,
+    "v3": 2,
     "v7": 4,
+    "s7": 4,
     "v14": 18,
-    "last": 0.61,
+    "s14": 7,
     "lts": 1798308000
    }
   },
@@ -5871,11 +6498,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Early%20Qi%20Stone%20Pack",
    "hist": {
-    "d7": 0.42,
-    "d14": 0.37,
-    "v7": 68,
-    "v14": 132,
+    "d3": 0.441,
+    "d7": 0.419,
+    "m7": 0.4,
+    "d14": 0.373,
+    "m14": 0.37,
     "last": 0.4,
+    "v3": 47,
+    "v7": 68,
+    "s7": 3,
+    "v14": 132,
+    "s14": 8,
     "lts": 1798322400
    }
   },
@@ -5894,11 +6527,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Tide%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 0.21,
-    "d14": 0.24,
-    "v7": 3,
-    "v14": 5,
+    "d3": 0.208,
+    "d7": 0.208,
+    "m7": 0.21,
+    "d14": 0.245,
+    "m14": 0.21,
     "last": 0.21,
+    "v3": 2,
+    "v7": 3,
+    "s7": 3,
+    "v14": 5,
+    "s14": 5,
     "lts": 1798275600
    }
   },
@@ -5917,11 +6556,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Ember%20Puppet%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 0.69,
-    "d14": 0.59,
-    "v7": 7,
-    "v14": 11,
+    "d3": 0.38,
+    "d7": 0.689,
+    "m7": 0.74,
+    "d14": 0.585,
+    "m14": 0.74,
     "last": 0.38,
+    "v3": 1,
+    "v7": 7,
+    "s7": 2,
+    "v14": 11,
+    "s14": 4,
     "lts": 1798200000
    }
   },
@@ -5940,11 +6585,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.41,
-    "d14": 0.46,
-    "v7": 4,
-    "v14": 7,
+    "d3": 0.41,
+    "d7": 0.405,
+    "m7": 0.41,
+    "d14": 0.464,
+    "m14": 0.41,
     "last": 0.41,
+    "v3": 2,
+    "v7": 4,
+    "s7": 3,
+    "v14": 7,
+    "s14": 6,
     "lts": 1798203600
    }
   },
@@ -5963,11 +6614,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Withering%20Bloom%20Art%20Layer%201%20Page",
    "hist": {
+    "d3": 0.25,
     "d7": 0.35,
+    "m7": 0.25,
     "d14": 0.4,
-    "v7": 2,
-    "v14": 3,
+    "m14": 0.45,
     "last": 0.25,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 3,
+    "s14": 3,
     "lts": 1798383600
    }
   },
@@ -6016,11 +6673,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Keen%20Strike%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.43,
-    "d14": 0.47,
-    "v7": 6,
-    "v14": 13,
+    "d3": 0.48,
+    "d7": 0.435,
+    "m7": 0.45,
+    "d14": 0.467,
+    "m14": 0.45,
     "last": 0.48,
+    "v3": 2,
+    "v7": 6,
+    "s7": 3,
+    "v14": 13,
+    "s14": 8,
     "lts": 1798192800
    }
   },
@@ -6039,11 +6702,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Frost%20Edge%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.34,
-    "d14": 0.29,
-    "v7": 7,
-    "v14": 14,
+    "d3": 0.419,
+    "d7": 0.336,
+    "m7": 0.41,
+    "d14": 0.295,
+    "m14": 0.21,
     "last": 0.41,
+    "v3": 2,
+    "v7": 7,
+    "s7": 4,
+    "v14": 14,
+    "s14": 8,
     "lts": 1798275600
    }
   },
@@ -6062,11 +6731,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mire%20Spike%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 0.7,
+    "d7": 0.705,
+    "m7": 0.68,
     "d14": 0.63,
-    "v7": 2,
-    "v14": 7,
+    "m14": 0.55,
     "last": 0.73,
+    "v3": 0,
+    "v7": 2,
+    "s7": 2,
+    "v14": 7,
+    "s14": 7,
     "lts": 1798081200
    }
   },
@@ -6116,10 +6790,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Sundering%20Art%20Layer%204%20Page",
    "hist": {
     "d7": 0.75,
+    "m7": 0.75,
     "d14": 0.75,
-    "v7": 1,
-    "v14": 1,
+    "m14": 0.75,
     "last": 0.75,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 1,
+    "s14": 1,
     "lts": 1798131600
    }
   },
@@ -6138,11 +6817,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%208%20Page",
    "hist": {
+    "d3": 0.41,
     "d7": 0.41,
+    "m7": 0.4,
     "d14": 0.44,
-    "v7": 2,
-    "v14": 3,
+    "m14": 0.42,
     "last": 0.42,
+    "v3": 2,
+    "v7": 2,
+    "s7": 2,
+    "v14": 3,
+    "s14": 3,
     "lts": 1798376400
    }
   },
@@ -6162,9 +6847,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Cold%20Miasma%20Art%20Layer%202%20Page",
    "hist": {
     "d14": 0.82,
-    "v7": 0,
-    "v14": 1,
+    "m14": 0.82,
     "last": 0.82,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 1,
+    "s14": 1,
     "lts": 1797786000
    }
   },
@@ -6198,12 +6887,18 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Edge%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.62,
-    "d14": 0.54,
-    "v7": 4,
-    "v14": 9,
+    "d7": 0.617,
+    "m7": 0.55,
+    "d14": 0.544,
+    "m14": 0.55,
     "last": 0.56,
-    "lts": 1798117200
+    "v3": 0,
+    "v7": 4,
+    "s7": 3,
+    "v14": 9,
+    "s14": 7,
+    "lts": 1798117200,
+    "fetched_at": "2026-12-28T01:24:30+08:00"
    }
   },
   {
@@ -6236,12 +6931,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Army%20Breaker%20Art%20Manual",
    "hist": {
-    "d7": 0.54,
-    "d14": 0.5,
-    "v7": 4,
-    "v14": 14,
+    "d3": 0.6,
+    "d7": 0.545,
+    "m7": 0.55,
+    "d14": 0.496,
+    "m14": 0.48,
     "last": 0.6,
-    "lts": 1798192800
+    "v3": 1,
+    "v7": 4,
+    "s7": 3,
+    "v14": 14,
+    "s14": 9,
+    "lts": 1798192800,
+    "fetched_at": "2026-12-28T01:23:57+08:00"
    }
   },
   {
@@ -6259,11 +6961,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Keen%20Strike%20Art%20Manual",
    "hist": {
-    "d7": 0.52,
-    "d14": 0.62,
-    "v7": 6,
-    "v14": 15,
+    "d3": 0.543,
+    "d7": 0.517,
+    "m7": 0.5,
+    "d14": 0.616,
+    "m14": 0.61,
     "last": 0.58,
+    "v3": 3,
+    "v7": 6,
+    "s7": 3,
+    "v14": 15,
+    "s14": 9,
     "lts": 1798207200
    }
   },
@@ -6297,11 +7005,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Still%20Mind%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.56,
-    "d14": 0.53,
-    "v7": 5,
-    "v14": 13,
+    "d3": 0.525,
+    "d7": 0.556,
+    "m7": 0.55,
+    "d14": 0.531,
+    "m14": 0.5,
     "last": 0.5,
+    "v3": 2,
+    "v7": 5,
+    "s7": 4,
+    "v14": 13,
+    "s14": 8,
     "lts": 1798344000
    }
   },
@@ -6335,11 +7049,16 @@
    "note": "重选本命法宝器型",
    "url": "https://steamcommunity.com/market/listings/3301840/Relic%20Reshaping%20Pearl",
    "hist": {
-    "d7": 0.65,
-    "d14": 0.57,
-    "v7": 8,
-    "v14": 15,
+    "d7": 0.646,
+    "m7": 0.545,
+    "d14": 0.569,
+    "m14": 0.5,
     "last": 0.65,
+    "v3": 0,
+    "v7": 8,
+    "s7": 5,
+    "v14": 15,
+    "s14": 8,
     "lts": 1798084800
    }
   },
@@ -6358,12 +7077,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Army%20Breaker%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.31,
-    "d14": 0.36,
-    "v7": 8,
-    "v14": 11,
+    "d3": 0.321,
+    "d7": 0.311,
+    "m7": 0.28,
+    "d14": 0.362,
+    "m14": 0.35,
     "last": 0.35,
-    "lts": 1798279200
+    "v3": 3,
+    "v7": 8,
+    "s7": 4,
+    "v14": 11,
+    "s14": 7,
+    "lts": 1798279200,
+    "fetched_at": "2026-12-28T01:18:24+08:00"
    }
   },
   {
@@ -6381,11 +7107,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Corrosive%20Root%20Art%20Layer%205%20Page",
    "hist": {
+    "d3": 0.28,
     "d7": 0.28,
-    "d14": 0.32,
-    "v7": 3,
-    "v14": 8,
+    "m7": 0.28,
+    "d14": 0.325,
+    "m14": 0.28,
     "last": 0.28,
+    "v3": 1,
+    "v7": 3,
+    "s7": 3,
+    "v14": 8,
+    "s14": 6,
     "lts": 1798243200
    }
   },
@@ -6434,11 +7166,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Boiling%20Sea%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 0.44,
-    "d14": 0.47,
-    "v7": 3,
-    "v14": 6,
+    "d3": 0.48,
+    "d7": 0.436,
+    "m7": 0.35,
+    "d14": 0.468,
+    "m14": 0.5,
     "last": 0.35,
+    "v3": 2,
+    "v7": 3,
+    "s7": 3,
+    "v14": 6,
+    "s14": 5,
     "lts": 1798354800
    }
   },
@@ -6517,11 +7255,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Sweet%20Rain%20Art%20Manual",
    "hist": {
-    "d7": 0.33,
-    "d14": 0.44,
-    "v7": 3,
-    "v14": 5,
+    "d3": 0.31,
+    "d7": 0.331,
+    "m7": 0.31,
+    "d14": 0.441,
+    "m14": 0.373,
     "last": 0.31,
+    "v3": 2,
+    "v7": 3,
+    "s7": 3,
+    "v14": 5,
+    "s14": 5,
     "lts": 1798326000
    }
   },
@@ -6540,11 +7284,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Sundering%20Art%20Manual",
    "hist": {
-    "d7": 0.96,
-    "d14": 0.96,
-    "v7": 2,
-    "v14": 2,
+    "d7": 0.964,
+    "m7": 0.927,
+    "d14": 0.964,
+    "m14": 0.927,
     "last": 1.0,
+    "v3": 0,
+    "v7": 2,
+    "s7": 2,
+    "v14": 2,
+    "s14": 2,
     "lts": 1798041600
    }
   },
@@ -6608,11 +7357,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.53,
-    "d14": 0.54,
+    "d3": 0.547,
+    "d7": 0.526,
+    "m7": 0.55,
+    "d14": 0.538,
+    "m14": 0.55,
+    "last": 0.547,
+    "v3": 1,
     "v7": 6,
+    "s7": 3,
     "v14": 13,
-    "last": 0.55,
+    "s14": 6,
     "lts": 1798185600
    }
   },
@@ -6631,12 +7386,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Army%20Breaker%20Art%20Layer%203%20Page",
    "hist": {
+    "d3": 0.656,
     "d7": 0.56,
+    "m7": 0.54,
     "d14": 0.51,
+    "m14": 0.54,
+    "last": 0.812,
+    "v3": 2,
     "v7": 5,
+    "s7": 3,
     "v14": 9,
-    "last": 0.81,
-    "lts": 1798318800
+    "s14": 6,
+    "lts": 1798318800,
+    "fetched_at": "2026-12-28T01:18:29+08:00"
    }
   },
   {
@@ -6669,11 +7431,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Tempered%20Metal%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.63,
-    "d14": 0.87,
-    "v7": 3,
-    "v14": 5,
+    "d3": 0.61,
+    "d7": 0.627,
+    "m7": 0.61,
+    "d14": 0.866,
+    "m14": 0.66,
     "last": 0.61,
+    "v3": 2,
+    "v7": 3,
+    "s7": 3,
+    "v14": 5,
+    "s14": 4,
     "lts": 1798243200
    }
   },
@@ -6707,11 +7475,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Qingyu%20Lian%20Pack",
    "hist": {
-    "d7": 0.97,
-    "d14": 1.04,
+    "d7": 0.967,
+    "m7": 1.012,
+    "d14": 1.037,
+    "m14": 1.014,
+    "last": 1.012,
+    "v3": 0,
     "v7": 11,
+    "s7": 3,
     "v14": 20,
-    "last": 1.01,
+    "s14": 5,
     "lts": 1798041600
    }
   },
@@ -6730,11 +7503,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Leiyin%20Zhu%20Pack",
    "hist": {
-    "d7": 1.35,
+    "d3": 1.016,
+    "d7": 1.353,
+    "m7": 1.417,
     "d14": 1.29,
+    "m14": 1.417,
+    "last": 1.016,
+    "v3": 1,
     "v7": 24,
+    "s7": 4,
     "v14": 33,
-    "last": 1.02,
+    "s14": 5,
     "lts": 1798369200
    }
   },
@@ -6814,10 +7593,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%208%20Page",
    "hist": {
     "d7": 0.61,
-    "d14": 0.77,
-    "v7": 1,
-    "v14": 5,
+    "m7": 0.61,
+    "d14": 0.774,
+    "m14": 0.8,
     "last": 0.61,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 5,
+    "s14": 4,
     "lts": 1798117200
    }
   },
@@ -6836,11 +7620,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Sweet%20Rain%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 0.53,
+    "d3": 0.3,
+    "d7": 0.533,
+    "m7": 0.5,
     "d14": 0.64,
-    "v7": 3,
-    "v14": 4,
+    "m14": 0.5,
     "last": 0.3,
+    "v3": 1,
+    "v7": 3,
+    "s7": 3,
+    "v14": 4,
+    "s14": 4,
     "lts": 1798340400
    }
   },
@@ -6859,11 +7649,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Sundering%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.77,
-    "d14": 0.77,
-    "v7": 2,
-    "v14": 2,
+    "d3": 0.61,
+    "d7": 0.769,
+    "m7": 0.61,
+    "d14": 0.769,
+    "m14": 0.61,
     "last": 0.61,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 2,
+    "s14": 2,
     "lts": 1798268400
    }
   },
@@ -6897,11 +7693,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Still%20Mind%20Art%20Manual",
    "hist": {
-    "d7": 0.71,
-    "d14": 0.81,
-    "v7": 6,
-    "v14": 15,
+    "d3": 0.6,
+    "d7": 0.706,
+    "m7": 0.75,
+    "d14": 0.808,
+    "m14": 0.82,
     "last": 0.5,
+    "v3": 2,
+    "v7": 6,
+    "s7": 4,
+    "v14": 15,
+    "s14": 9,
     "lts": 1798293600
    }
   },
@@ -6920,11 +7722,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Still%20Mind%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.69,
-    "d14": 0.7,
-    "v7": 5,
-    "v14": 17,
+    "d3": 0.75,
+    "d7": 0.694,
+    "m7": 0.68,
+    "d14": 0.702,
+    "m14": 0.68,
     "last": 0.75,
+    "v3": 1,
+    "v7": 5,
+    "s7": 3,
+    "v14": 17,
+    "s14": 9,
     "lts": 1798293600
    }
   },
@@ -6958,11 +7766,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Star%20Art%20Layer%205%20Page",
    "hist": {
+    "d3": 0.61,
     "d7": 0.68,
-    "d14": 0.81,
-    "v7": 3,
-    "v14": 5,
+    "m7": 0.68,
+    "d14": 0.806,
+    "m14": 0.75,
     "last": 0.61,
+    "v3": 1,
+    "v7": 3,
+    "s7": 3,
+    "v14": 5,
+    "s14": 5,
     "lts": 1798203600
    }
   },
@@ -6981,11 +7795,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Biluo%20Hua%20Pack",
    "hist": {
-    "d7": 0.48,
-    "d14": 0.47,
-    "v7": 18,
-    "v14": 31,
+    "d3": 0.4,
+    "d7": 0.484,
+    "m7": 0.4,
+    "d14": 0.471,
+    "m14": 0.4,
     "last": 0.4,
+    "v3": 7,
+    "v7": 18,
+    "s7": 6,
+    "v14": 31,
+    "s14": 10,
     "lts": 1798380000
    }
   },
@@ -7004,11 +7824,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.43,
-    "d14": 0.47,
-    "v7": 6,
-    "v14": 10,
+    "d3": 0.5,
+    "d7": 0.433,
+    "m7": 0.35,
+    "d14": 0.472,
+    "m14": 0.457,
     "last": 0.7,
+    "v3": 4,
+    "v7": 6,
+    "s7": 5,
+    "v14": 10,
+    "s14": 8,
     "lts": 1798354800
    }
   },
@@ -7028,10 +7854,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%208%20Page",
    "hist": {
     "d7": 1.03,
-    "d14": 1.02,
-    "v7": 1,
-    "v14": 4,
+    "m7": 1.03,
+    "d14": 1.017,
+    "m14": 1.01,
     "last": 1.03,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 4,
+    "s14": 4,
     "lts": 1798077600
    }
   },
@@ -7050,11 +7881,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Tempered%20Metal%20Art%20Layer%205%20Page",
    "hist": {
+    "d3": 0.673,
     "d7": 0.71,
-    "d14": 0.91,
-    "v7": 4,
-    "v14": 7,
+    "m7": 0.68,
+    "d14": 0.911,
+    "m14": 0.82,
     "last": 0.66,
+    "v3": 3,
+    "v7": 4,
+    "s7": 4,
+    "v14": 7,
+    "s14": 6,
     "lts": 1798376400
    }
   },
@@ -7073,11 +7910,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Golden%20Renewal%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.56,
-    "d14": 0.39,
+    "d3": 0.663,
+    "d7": 0.557,
+    "m7": 0.61,
+    "d14": 0.385,
+    "m14": 0.375,
+    "last": 0.663,
+    "v3": 1,
     "v7": 3,
+    "s7": 3,
     "v14": 14,
-    "last": 0.66,
+    "s14": 7,
     "lts": 1798210800
    }
   },
@@ -7096,10 +7939,14 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Ember%20Puppet%20Art%20Layer%209%20Page",
    "hist": {
-    "d14": 1.3,
+    "d14": 1.298,
+    "m14": 1.179,
+    "last": 1.417,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 2,
-    "last": 1.42,
+    "s14": 2,
     "lts": 1797732000
    }
   },
@@ -7133,11 +7980,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Siphon%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.49,
+    "d3": 0.839,
+    "d7": 0.489,
+    "m7": 0.35,
     "d14": 0.47,
+    "m14": 0.35,
+    "last": 1.016,
+    "v3": 2,
     "v7": 9,
+    "s7": 6,
     "v14": 10,
-    "last": 1.02,
+    "s14": 7,
     "lts": 1798308000
    }
   },
@@ -7186,11 +8039,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Tempered%20Metal%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 0.69,
-    "d14": 0.66,
-    "v7": 3,
-    "v14": 7,
+    "d3": 0.765,
+    "d7": 0.693,
+    "m7": 0.68,
+    "d14": 0.664,
+    "m14": 0.68,
     "last": 0.85,
+    "v3": 2,
+    "v7": 3,
+    "s7": 3,
+    "v14": 7,
+    "s14": 5,
     "lts": 1798243200
    }
   },
@@ -7224,11 +8083,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Boiling%20Sea%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 0.54,
-    "d14": 0.57,
-    "v7": 2,
-    "v14": 5,
+    "d3": 0.59,
+    "d7": 0.535,
+    "m7": 0.48,
+    "d14": 0.574,
+    "m14": 0.59,
     "last": 0.59,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 5,
+    "s14": 4,
     "lts": 1798354800
    }
   },
@@ -7247,11 +8112,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Mastery%20Art%20Manual",
    "hist": {
+    "d3": 0.88,
     "d7": 0.7,
-    "d14": 0.68,
-    "v7": 6,
-    "v14": 15,
+    "m7": 0.64,
+    "d14": 0.683,
+    "m14": 0.64,
     "last": 0.88,
+    "v3": 1,
+    "v7": 6,
+    "s7": 5,
+    "v14": 15,
+    "s14": 9,
     "lts": 1798164000
    }
   },
@@ -7271,10 +8142,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Body%20Ward%20Art%20Layer%209%20Page",
    "hist": {
     "d7": 0.68,
+    "m7": 0.68,
     "d14": 0.62,
-    "v7": 1,
-    "v14": 3,
+    "m14": 0.68,
     "last": 0.68,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 3,
+    "s14": 3,
     "lts": 1798081200
    }
   },
@@ -7293,11 +8169,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Sweet%20Rain%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.81,
-    "d14": 0.82,
-    "v7": 3,
-    "v14": 4,
+    "d7": 0.806,
+    "m7": 0.6,
+    "d14": 0.825,
+    "m14": 0.6,
     "last": 0.5,
+    "v3": 0,
+    "v7": 3,
+    "s7": 3,
+    "v14": 4,
+    "s14": 4,
     "lts": 1798106400
    }
   },
@@ -7317,10 +8198,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Chiyan%20Guo%20Pack",
    "hist": {
     "d7": 1.16,
-    "d14": 1.37,
-    "v7": 13,
-    "v14": 23,
+    "m7": 1.215,
+    "d14": 1.367,
+    "m14": 1.217,
     "last": 0.89,
+    "v3": 0,
+    "v7": 13,
+    "s7": 4,
+    "v14": 23,
+    "s14": 7,
     "lts": 1798113600
    }
   },
@@ -7339,11 +8225,17 @@
    "note": "洗练一个法宝被动槽",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Refining%20Stone",
    "hist": {
-    "d7": 0.46,
-    "d14": 0.46,
+    "d3": 0.516,
+    "d7": 0.457,
+    "m7": 0.37,
+    "d14": 0.456,
+    "m14": 0.37,
+    "last": 1.016,
+    "v3": 22,
     "v7": 37,
+    "s7": 6,
     "v14": 56,
-    "last": 1.02,
+    "s14": 12,
     "lts": 1798261200
    }
   },
@@ -7377,11 +8269,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Siphon%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 0.67,
-    "d14": 0.64,
+    "d3": 0.839,
+    "d7": 0.667,
+    "m7": 0.61,
+    "d14": 0.643,
+    "m14": 0.61,
+    "last": 1.016,
+    "v3": 2,
     "v7": 7,
+    "s7": 6,
     "v14": 10,
-    "last": 1.02,
+    "s14": 8,
     "lts": 1798308000
    }
   },
@@ -7401,10 +8299,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Blazing%20Earth%20Art%20Layer%204%20Page",
    "hist": {
     "d7": 0.89,
-    "d14": 0.89,
-    "v7": 3,
-    "v14": 9,
+    "m7": 0.82,
+    "d14": 0.891,
+    "m14": 0.82,
     "last": 0.82,
+    "v3": 0,
+    "v7": 3,
+    "s7": 1,
+    "v14": 9,
+    "s14": 5,
     "lts": 1798095600
    }
   },
@@ -7423,11 +8326,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Corrosive%20Root%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.4,
-    "d14": 0.41,
-    "v7": 3,
-    "v14": 8,
+    "d3": 0.41,
+    "d7": 0.398,
+    "m7": 0.41,
+    "d14": 0.405,
+    "m14": 0.41,
     "last": 0.41,
+    "v3": 1,
+    "v7": 3,
+    "s7": 3,
+    "v14": 8,
+    "s14": 7,
     "lts": 1798243200
    }
   },
@@ -7446,12 +8355,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Edge%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.87,
-    "d14": 0.89,
-    "v7": 7,
-    "v14": 13,
+    "d3": 0.85,
+    "d7": 0.871,
+    "m7": 0.88,
+    "d14": 0.894,
+    "m14": 0.88,
     "last": 0.82,
-    "lts": 1798383600
+    "v3": 2,
+    "v7": 7,
+    "s7": 5,
+    "v14": 13,
+    "s14": 9,
+    "lts": 1798383600,
+    "fetched_at": "2026-12-28T01:24:40+08:00"
    }
   },
   {
@@ -7469,11 +8385,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Yuelu%20Zhi%20Pack",
    "hist": {
-    "d7": 0.52,
-    "d14": 0.56,
-    "v7": 16,
-    "v14": 24,
+    "d3": 0.4,
+    "d7": 0.524,
+    "m7": 0.45,
+    "d14": 0.561,
+    "m14": 0.45,
     "last": 0.4,
+    "v3": 4,
+    "v7": 16,
+    "s7": 5,
+    "v14": 24,
+    "s14": 8,
     "lts": 1798300800
    }
   },
@@ -7492,11 +8414,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Mastery%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.57,
+    "d3": 0.75,
+    "d7": 0.567,
+    "m7": 0.55,
     "d14": 0.48,
-    "v7": 7,
-    "v14": 17,
+    "m14": 0.41,
     "last": 0.75,
+    "v3": 1,
+    "v7": 7,
+    "s7": 4,
+    "v14": 17,
+    "s14": 8,
     "lts": 1798261200
    }
   },
@@ -7515,11 +8443,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Tide%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 0.6,
-    "d14": 0.53,
+    "d3": 0.599,
+    "d7": 0.599,
+    "m7": 0.599,
+    "d14": 0.529,
+    "m14": 0.5,
+    "last": 0.599,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 3,
-    "last": 0.6,
+    "s14": 3,
     "lts": 1798185600
    }
   },
@@ -7538,11 +8472,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%207%20Page",
    "hist": {
+    "d3": 0.68,
     "d7": 0.67,
-    "d14": 0.51,
-    "v7": 2,
-    "v14": 5,
+    "m7": 0.66,
+    "d14": 0.514,
+    "m14": 0.41,
     "last": 0.68,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 5,
+    "s14": 5,
     "lts": 1798210800
    }
   },
@@ -7562,9 +8502,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Body%20Ward%20Art%20Layer%207%20Page",
    "hist": {
     "d14": 0.61,
-    "v7": 0,
-    "v14": 1,
+    "m14": 0.61,
     "last": 0.61,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 1,
+    "s14": 1,
     "lts": 1797264000
    }
   },
@@ -7583,11 +8527,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Tide%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 0.52,
+    "d3": 0.521,
+    "d7": 0.521,
+    "m7": 0.342,
     "d14": 0.56,
-    "v7": 2,
-    "v14": 4,
+    "m14": 0.5,
     "last": 0.7,
+    "v3": 2,
+    "v7": 2,
+    "s7": 2,
+    "v14": 4,
+    "s14": 4,
     "lts": 1798326000
    }
   },
@@ -7651,11 +8601,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Dixin%20Huolian%20Pack",
    "hist": {
-    "d7": 1.2,
-    "d14": 1.13,
-    "v7": 101,
-    "v14": 234,
+    "d3": 0.952,
+    "d7": 1.197,
+    "m7": 1.2,
+    "d14": 1.131,
+    "m14": 1.06,
     "last": 0.82,
+    "v3": 39,
+    "v7": 101,
+    "s7": 7,
+    "v14": 234,
+    "s14": 15,
     "lts": 1798376400
    }
   },
@@ -7674,11 +8630,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Manual",
    "hist": {
-    "d7": 0.56,
-    "d14": 0.52,
-    "v7": 7,
-    "v14": 15,
+    "d3": 0.58,
+    "d7": 0.558,
+    "m7": 0.55,
+    "d14": 0.521,
+    "m14": 0.53,
     "last": 0.55,
+    "v3": 2,
+    "v7": 7,
+    "s7": 5,
+    "v14": 15,
+    "s14": 11,
     "lts": 1798358400
    }
   },
@@ -7697,11 +8659,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Golden%20Renewal%20Art%20Layer%206%20Page",
    "hist": {
+    "d3": 1.059,
     "d7": 0.95,
-    "d14": 0.88,
+    "m7": 0.9,
+    "d14": 0.885,
+    "m14": 0.86,
+    "last": 1.219,
+    "v3": 2,
     "v7": 5,
+    "s7": 3,
     "v14": 10,
-    "last": 1.22,
+    "s14": 5,
     "lts": 1798308000
    }
   },
@@ -7720,11 +8688,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Tide%20Art%20Layer%208%20Page",
    "hist": {
-    "d7": 0.66,
-    "d14": 0.71,
-    "v7": 2,
-    "v14": 3,
+    "d3": 0.656,
+    "d7": 0.656,
+    "m7": 0.5,
+    "d14": 0.711,
+    "m14": 0.813,
     "last": 0.5,
+    "v3": 2,
+    "v7": 2,
+    "s7": 2,
+    "v14": 3,
+    "s14": 3,
     "lts": 1798282800
    }
   },
@@ -7743,11 +8717,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%205%20Page",
    "hist": {
+    "d3": 0.973,
     "d7": 0.97,
-    "d14": 1.28,
-    "v7": 4,
-    "v14": 8,
+    "m7": 0.85,
+    "d14": 1.276,
+    "m14": 1.219,
     "last": 0.85,
+    "v3": 3,
+    "v7": 4,
+    "s7": 3,
+    "v14": 8,
+    "s14": 6,
     "lts": 1798354800
    }
   },
@@ -7766,11 +8746,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Corrosive%20Root%20Art%20Layer%208%20Page",
    "hist": {
+    "d3": 0.85,
     "d7": 0.8,
-    "d14": 0.96,
-    "v7": 2,
-    "v14": 6,
+    "m7": 0.75,
+    "d14": 0.958,
+    "m14": 0.85,
     "last": 0.85,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 6,
+    "s14": 5,
     "lts": 1798243200
    }
   },
@@ -7789,11 +8775,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/HupoLiuguang",
    "hist": {
+    "d3": 0.75,
     "d7": 0.75,
+    "m7": 0.75,
     "d14": 2.65,
-    "v7": 1,
-    "v14": 3,
+    "m14": 3.0,
     "last": 0.75,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 3,
+    "s14": 3,
     "lts": 1798214400
    }
   },
@@ -7812,11 +8804,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Origin%20Renewal%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.72,
-    "d14": 0.63,
-    "v7": 6,
-    "v14": 9,
+    "d3": 0.95,
+    "d7": 0.723,
+    "m7": 0.67,
+    "d14": 0.625,
+    "m14": 0.61,
     "last": 0.95,
+    "v3": 1,
+    "v7": 6,
+    "s7": 5,
+    "v14": 9,
+    "s14": 6,
     "lts": 1798264800
    }
   },
@@ -7835,11 +8833,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Siphon%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 0.73,
-    "d14": 0.74,
+    "d3": 0.672,
+    "d7": 0.733,
+    "m7": 0.68,
+    "d14": 0.741,
+    "m14": 0.723,
+    "last": 0.621,
+    "v3": 2,
     "v7": 8,
+    "s7": 6,
     "v14": 11,
-    "last": 0.62,
+    "s14": 8,
     "lts": 1798333200
    }
   },
@@ -7858,11 +8862,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Frost%20Edge%20Art%20Layer%203%20Page",
    "hist": {
+    "d3": 0.96,
     "d7": 1.18,
-    "d14": 1.31,
-    "v7": 2,
-    "v14": 6,
+    "m7": 0.96,
+    "d14": 1.308,
+    "m14": 1.33,
     "last": 0.96,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 6,
+    "s14": 6,
     "lts": 1798275600
    }
   },
@@ -7881,11 +8891,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Ember%20Puppet%20Art%20Layer%2010%20Page",
    "hist": {
-    "d7": 1.13,
-    "d14": 1.16,
-    "v7": 2,
-    "v14": 4,
+    "d7": 1.131,
+    "m7": 1.1,
+    "d14": 1.157,
+    "m14": 1.149,
     "last": 1.1,
+    "v3": 0,
+    "v7": 2,
+    "s7": 2,
+    "v14": 4,
+    "s14": 4,
     "lts": 1798041600
    }
   },
@@ -7905,10 +8920,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Ember%20Puppet%20Art%20Layer%207%20Page",
    "hist": {
     "d7": 0.93,
+    "m7": 0.93,
     "d14": 0.91,
-    "v7": 1,
-    "v14": 4,
+    "m14": 0.912,
     "last": 0.93,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 4,
+    "s14": 3,
     "lts": 1797825600
    }
   },
@@ -7942,11 +8962,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Ziwu%20Hua%20Pack",
    "hist": {
-    "d7": 1.01,
-    "d14": 0.98,
+    "d7": 1.013,
+    "m7": 1.012,
+    "d14": 0.985,
+    "m14": 1.012,
+    "last": 1.012,
+    "v3": 0,
     "v7": 14,
+    "s7": 3,
     "v14": 20,
-    "last": 1.01,
+    "s14": 4,
     "lts": 1798034400
    }
   },
@@ -7966,10 +8991,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%206%20Page",
    "hist": {
     "d7": 0.21,
-    "d14": 0.54,
-    "v7": 1,
-    "v14": 5,
+    "m7": 0.21,
+    "d14": 0.538,
+    "m14": 0.7,
     "last": 0.21,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 5,
+    "s14": 5,
     "lts": 1798117200
    }
   },
@@ -7988,11 +9018,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Withering%20Bloom%20Art%20Manual",
    "hist": {
-    "d7": 0.57,
-    "d14": 0.57,
-    "v7": 3,
-    "v14": 3,
+    "d3": 0.567,
+    "d7": 0.567,
+    "m7": 0.55,
+    "d14": 0.567,
+    "m14": 0.55,
     "last": 0.6,
+    "v3": 3,
+    "v7": 3,
+    "s7": 3,
+    "v14": 3,
+    "s14": 3,
     "lts": 1798376400
    }
   },
@@ -8056,11 +9092,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%203%20Page",
    "hist": {
+    "d3": 0.273,
     "d7": 0.27,
-    "d14": 0.32,
-    "v7": 6,
-    "v14": 8,
+    "m7": 0.28,
+    "d14": 0.323,
+    "m14": 0.28,
     "last": 0.28,
+    "v3": 3,
+    "v7": 6,
+    "s7": 6,
+    "v14": 8,
+    "s14": 8,
     "lts": 1798354800
    }
   },
@@ -8079,11 +9121,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Late%20Qi%20Elixir%20Pack",
    "hist": {
+    "d3": 0.91,
     "d7": 0.91,
+    "m7": 0.91,
     "d14": 0.91,
-    "v7": 1,
-    "v14": 1,
+    "m14": 0.91,
     "last": 0.91,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 1,
+    "s14": 1,
     "lts": 1798218000
    }
   },
@@ -8102,11 +9150,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Keen%20Strike%20Art%20Layer%202%20Page",
    "hist": {
+    "d3": 1.03,
     "d7": 0.85,
-    "d14": 0.84,
-    "v7": 5,
-    "v14": 12,
+    "m7": 1.0,
+    "d14": 0.844,
+    "m14": 0.889,
     "last": 1.03,
+    "v3": 1,
+    "v7": 5,
+    "s7": 3,
+    "v14": 12,
+    "s14": 7,
     "lts": 1798174800
    }
   },
@@ -8125,11 +9179,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Mastery%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 0.89,
-    "d14": 0.75,
+    "d3": 0.846,
+    "d7": 0.886,
+    "m7": 0.88,
+    "d14": 0.749,
+    "m14": 0.68,
+    "last": 0.812,
+    "v3": 2,
     "v7": 5,
+    "s7": 4,
     "v14": 12,
-    "last": 0.81,
+    "s14": 8,
     "lts": 1798200000
    }
   },
@@ -8148,11 +9208,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.56,
+    "d3": 0.75,
+    "d7": 0.561,
+    "m7": 0.5,
     "d14": 0.64,
-    "v7": 7,
-    "v14": 16,
+    "m14": 0.62,
     "last": 0.75,
+    "v3": 1,
+    "v7": 7,
+    "s7": 4,
+    "v14": 16,
+    "s14": 10,
     "lts": 1798329600
    }
   },
@@ -8171,11 +9237,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Golden%20Renewal%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 0.99,
-    "d14": 0.49,
-    "v7": 2,
-    "v14": 14,
+    "d7": 0.995,
+    "m7": 0.99,
+    "d14": 0.488,
+    "m14": 0.465,
     "last": 1.0,
+    "v3": 0,
+    "v7": 2,
+    "s7": 2,
+    "v14": 14,
+    "s14": 6,
     "lts": 1797991200
    }
   },
@@ -8194,11 +9265,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Origin%20Renewal%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.48,
-    "d14": 0.52,
-    "v7": 5,
-    "v14": 9,
+    "d3": 0.49,
+    "d7": 0.479,
+    "m7": 0.48,
+    "d14": 0.523,
+    "m14": 0.48,
     "last": 0.5,
+    "v3": 2,
+    "v7": 5,
+    "s7": 5,
+    "v14": 9,
+    "s14": 7,
     "lts": 1798275600
    }
   },
@@ -8217,11 +9294,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mire%20Spike%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 0.48,
-    "d14": 0.56,
-    "v7": 3,
-    "v14": 6,
+    "d3": 0.21,
+    "d7": 0.476,
+    "m7": 0.61,
+    "d14": 0.563,
+    "m14": 0.61,
     "last": 0.21,
+    "v3": 1,
+    "v7": 3,
+    "s7": 3,
+    "v14": 6,
+    "s14": 6,
     "lts": 1798293600
    }
   },
@@ -8240,12 +9323,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Army%20Breaker%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 0.93,
-    "d14": 0.99,
-    "v7": 8,
-    "v14": 11,
+    "d3": 1.045,
+    "d7": 0.934,
+    "m7": 0.96,
+    "d14": 0.986,
+    "m14": 0.97,
     "last": 1.09,
-    "lts": 1798362000
+    "v3": 2,
+    "v7": 8,
+    "s7": 5,
+    "v14": 11,
+    "s14": 8,
+    "lts": 1798362000,
+    "fetched_at": "2026-12-28T01:18:41+08:00"
    }
   },
   {
@@ -8263,11 +9353,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Necklace%20Superior%20Spirit%20Core%20Pack",
    "hist": {
-    "d7": 1.42,
-    "d14": 1.42,
+    "d7": 1.417,
+    "m7": 1.417,
+    "d14": 1.417,
+    "m14": 1.417,
+    "last": 1.417,
+    "v3": 0,
     "v7": 4,
+    "s7": 1,
     "v14": 4,
-    "last": 1.42,
+    "s14": 1,
     "lts": 1797861600
    }
   },
@@ -8286,11 +9381,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 0.86,
-    "d14": 0.75,
-    "v7": 4,
-    "v14": 8,
+    "d3": 1.005,
+    "d7": 0.857,
+    "m7": 0.81,
+    "d14": 0.751,
+    "m14": 0.61,
     "last": 1.0,
+    "v3": 2,
+    "v7": 4,
+    "s7": 3,
+    "v14": 8,
+    "s14": 7,
     "lts": 1798203600
    }
   },
@@ -8310,9 +9411,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Chenlu%20Sha%20Pack",
    "hist": {
     "d14": 0.35,
-    "v7": 0,
-    "v14": 3,
+    "m14": 0.35,
     "last": 0.35,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 3,
+    "s14": 2,
     "lts": 1797739200
    }
   },
@@ -8331,11 +9436,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%2010%20Page",
    "hist": {
+    "d3": 0.74,
     "d7": 0.74,
-    "d14": 0.86,
-    "v7": 1,
-    "v14": 2,
+    "m7": 0.74,
+    "d14": 0.865,
+    "m14": 0.74,
     "last": 0.74,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 2,
+    "s14": 2,
     "lts": 1798225200
    }
   },
@@ -8354,11 +9465,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 1.21,
-    "d14": 1.25,
+    "d3": 0.958,
+    "d7": 1.214,
+    "m7": 1.1,
+    "d14": 1.248,
+    "m14": 1.3,
+    "last": 0.958,
+    "v3": 1,
     "v7": 4,
+    "s7": 4,
     "v14": 7,
-    "last": 0.96,
+    "s14": 6,
     "lts": 1798185600
    }
   },
@@ -8377,10 +9494,14 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Early%20Core%20Crystal%20Pack",
    "hist": {
-    "d14": 1.13,
+    "d14": 1.135,
+    "m14": 1.135,
+    "last": 1.135,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 2,
-    "last": 1.13,
+    "s14": 1,
     "lts": 1797512400
    }
   },
@@ -8400,10 +9521,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Water%20Spirit%20Pill",
    "hist": {
     "d7": 0.95,
-    "d14": 1.13,
-    "v7": 2,
-    "v14": 4,
+    "m7": 0.5,
+    "d14": 1.129,
+    "m14": 1.119,
     "last": 0.5,
+    "v3": 0,
+    "v7": 2,
+    "s7": 2,
+    "v14": 4,
+    "s14": 3,
     "lts": 1798038000
    }
   },
@@ -8422,11 +9548,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 0.51,
-    "d14": 0.68,
-    "v7": 2,
-    "v14": 3,
+    "d3": 0.6,
+    "d7": 0.505,
+    "m7": 0.41,
+    "d14": 0.676,
+    "m14": 0.6,
     "last": 0.6,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 3,
+    "s14": 3,
     "lts": 1798225200
    }
   },
@@ -8445,11 +9577,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Belt%20Superior%20Spirit%20Core%20Pack",
    "hist": {
-    "d7": 1.32,
-    "d14": 1.32,
+    "d7": 1.316,
+    "m7": 1.316,
+    "d14": 1.316,
+    "m14": 1.316,
+    "last": 1.316,
+    "v3": 0,
     "v7": 2,
+    "s7": 1,
     "v14": 2,
-    "last": 1.32,
+    "s14": 1,
     "lts": 1797861600
    }
   },
@@ -8528,11 +9665,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Star%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 1.99,
+    "d7": 1.989,
+    "m7": 1.989,
     "d14": 1.57,
+    "m14": 1.92,
+    "last": 1.989,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 3,
-    "last": 1.99,
+    "s14": 2,
     "lts": 1797944400
    }
   },
@@ -8551,9 +9693,12 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Bracers%20Advanced%20Spirit%20Core%20Pack",
    "hist": {
-    "v7": 0,
-    "v14": 0,
     "last": 0.27,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 0,
+    "s14": 0,
     "lts": 1796284800
    }
   },
@@ -8587,11 +9732,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Sweet%20Rain%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 1.01,
-    "d14": 1.01,
-    "v7": 2,
-    "v14": 2,
+    "d3": 1.03,
+    "d7": 1.015,
+    "m7": 1.0,
+    "d14": 1.015,
+    "m14": 1.0,
     "last": 1.03,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 2,
+    "s14": 2,
     "lts": 1798304400
    }
   },
@@ -8640,11 +9791,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Sweet%20Rain%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.99,
-    "d14": 0.99,
-    "v7": 2,
-    "v14": 2,
+    "d7": 0.995,
+    "m7": 0.96,
+    "d14": 0.995,
+    "m14": 0.96,
     "last": 1.03,
+    "v3": 0,
+    "v7": 2,
+    "s7": 2,
+    "v14": 2,
+    "s14": 2,
     "lts": 1798131600
    }
   },
@@ -8753,11 +9909,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Tempered%20Metal%20Art%20Layer%207%20Page",
    "hist": {
+    "d3": 0.48,
     "d7": 0.48,
-    "d14": 0.75,
-    "v7": 2,
-    "v14": 5,
+    "m7": 0.48,
+    "d14": 0.754,
+    "m14": 0.9,
     "last": 0.48,
+    "v3": 2,
+    "v7": 2,
+    "s7": 2,
+    "v14": 5,
+    "s14": 4,
     "lts": 1798243200
    }
   },
@@ -8791,11 +9953,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Orb%20Superior%20Spirit%20Core%20Pack",
    "hist": {
+    "d3": 1.103,
     "d7": 1.11,
-    "d14": 1.01,
+    "m7": 1.114,
+    "d14": 1.005,
+    "m14": 1.103,
+    "last": 1.103,
+    "v3": 1,
     "v7": 3,
+    "s7": 2,
     "v14": 5,
-    "last": 1.1,
+    "s14": 3,
     "lts": 1798185600
    }
   },
@@ -8859,11 +10027,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Corrosive%20Root%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 0.89,
-    "d14": 0.71,
-    "v7": 2,
-    "v14": 5,
+    "d7": 0.891,
+    "m7": 0.882,
+    "d14": 0.708,
+    "m14": 0.882,
     "last": 0.9,
+    "v3": 0,
+    "v7": 2,
+    "s7": 2,
+    "v14": 5,
+    "s14": 4,
     "lts": 1798099200
    }
   },
@@ -8912,11 +10085,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Keen%20Strike%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.61,
-    "d14": 0.58,
-    "v7": 7,
-    "v14": 17,
+    "d3": 0.61,
+    "d7": 0.606,
+    "m7": 0.61,
+    "d14": 0.582,
+    "m14": 0.6,
     "last": 0.61,
+    "v3": 2,
+    "v7": 7,
+    "s7": 3,
+    "v14": 17,
+    "s14": 7,
     "lts": 1798174800
    }
   },
@@ -8935,11 +10114,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Origin%20Renewal%20Art%20Layer%207%20Page",
    "hist": {
+    "d3": 1.0,
     "d7": 1.09,
-    "d14": 0.87,
-    "v7": 2,
-    "v14": 9,
+    "m7": 1.0,
+    "d14": 0.868,
+    "m14": 0.96,
     "last": 1.0,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 9,
+    "s14": 6,
     "lts": 1798207200
    }
   },
@@ -8958,11 +10143,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Blazing%20Earth%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 1.2,
-    "d14": 1.32,
+    "d3": 1.016,
+    "d7": 1.203,
+    "m7": 1.099,
+    "d14": 1.321,
+    "m14": 1.25,
+    "last": 1.016,
+    "v3": 1,
     "v7": 5,
+    "s7": 3,
     "v14": 10,
-    "last": 1.02,
+    "s14": 7,
     "lts": 1798333200
    }
   },
@@ -8981,11 +10172,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Still%20Mind%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.85,
+    "d3": 1.0,
+    "d7": 0.854,
+    "m7": 0.82,
     "d14": 0.89,
-    "v7": 5,
-    "v14": 15,
+    "m14": 0.96,
     "last": 1.0,
+    "v3": 1,
+    "v7": 5,
+    "s7": 3,
+    "v14": 15,
+    "s14": 10,
     "lts": 1798293600
    }
   },
@@ -9004,10 +10201,14 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/HoutuShanhe",
    "hist": {
-    "d14": 1.77,
-    "v7": 0,
-    "v14": 4,
+    "d14": 1.768,
+    "m14": 1.855,
     "last": 1.86,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 4,
+    "s14": 3,
     "lts": 1797739200
    }
   },
@@ -9026,11 +10227,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Frost%20Edge%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 1.2,
-    "d14": 1.15,
-    "v7": 6,
-    "v14": 9,
+    "d3": 1.48,
+    "d7": 1.198,
+    "m7": 1.099,
+    "d14": 1.152,
+    "m14": 1.22,
     "last": 1.48,
+    "v3": 1,
+    "v7": 6,
+    "s7": 4,
+    "v14": 9,
+    "s14": 6,
     "lts": 1798185600
    }
   },
@@ -9049,11 +10256,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Cuixin%20Ye%20Pack",
    "hist": {
+    "d3": 0.4,
     "d7": 0.4,
-    "d14": 0.39,
-    "v7": 11,
-    "v14": 21,
+    "m7": 0.35,
+    "d14": 0.387,
+    "m14": 0.39,
     "last": 0.4,
+    "v3": 3,
+    "v7": 11,
+    "s7": 4,
+    "v14": 21,
+    "s14": 7,
     "lts": 1798372800
    }
   },
@@ -9073,10 +10286,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Ember%20Puppet%20Art%20Layer%206%20Page",
    "hist": {
     "d7": 1.68,
+    "m7": 1.66,
     "d14": 1.68,
-    "v7": 2,
-    "v14": 2,
+    "m14": 1.66,
     "last": 1.7,
+    "v3": 0,
+    "v7": 2,
+    "s7": 1,
+    "v14": 2,
+    "s14": 1,
     "lts": 1797840000
    }
   },
@@ -9095,11 +10313,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Withering%20Bloom%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 0.6,
-    "d14": 0.6,
-    "v7": 2,
-    "v14": 2,
+    "d3": 0.61,
+    "d7": 0.605,
+    "m7": 0.6,
+    "d14": 0.605,
+    "m14": 0.6,
     "last": 0.61,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 2,
+    "s14": 2,
     "lts": 1798268400
    }
   },
@@ -9118,11 +10342,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mire%20Spike%20Art%20Layer%208%20Page",
    "hist": {
-    "d7": 1.41,
-    "d14": 1.29,
+    "d3": 1.422,
+    "d7": 1.411,
+    "m7": 1.399,
+    "d14": 1.287,
+    "m14": 1.25,
+    "last": 1.422,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 8,
-    "last": 1.42,
+    "s14": 7,
     "lts": 1798318800
    }
   },
@@ -9141,9 +10371,12 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Weapon%20Advanced%20Spirit%20Core%20Pack",
    "hist": {
+    "last": 0.999,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 0,
-    "last": 1.0,
+    "s14": 0,
     "lts": 1795478400
    }
   },
@@ -9162,11 +10395,17 @@
    "note": "生命 +12 / 占 1 丹元",
    "url": "https://steamcommunity.com/market/listings/3301840/Blood%20Soul%20Demon%20Pill%20-%20Low",
    "hist": {
-    "d7": 2.04,
+    "d3": 2.606,
+    "d7": 2.044,
+    "m7": 2.0,
     "d14": 1.71,
-    "v7": 49,
-    "v14": 89,
+    "m14": 1.399,
     "last": 1.21,
+    "v3": 18,
+    "v7": 49,
+    "s7": 5,
+    "v14": 89,
+    "s14": 11,
     "lts": 1798376400
    }
   },
@@ -9185,11 +10424,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Siphon%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 0.99,
-    "d14": 0.95,
-    "v7": 2,
-    "v14": 4,
+    "d3": 1.18,
+    "d7": 0.991,
+    "m7": 0.802,
+    "d14": 0.951,
+    "m14": 0.82,
     "last": 1.18,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 4,
+    "s14": 3,
     "lts": 1798279200
    }
   },
@@ -9208,11 +10453,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Tempered%20Metal%20Art%20Layer%208%20Page",
    "hist": {
-    "d7": 0.83,
-    "d14": 0.85,
-    "v7": 3,
-    "v14": 7,
+    "d3": 0.965,
+    "d7": 0.827,
+    "m7": 0.74,
+    "d14": 0.849,
+    "m14": 0.879,
     "last": 1.19,
+    "v3": 2,
+    "v7": 3,
+    "s7": 3,
+    "v14": 7,
+    "s14": 6,
     "lts": 1798243200
    }
   },
@@ -9231,11 +10482,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Layer%204%20Page",
    "hist": {
+    "d3": 0.599,
     "d7": 0.75,
-    "d14": 0.86,
+    "m7": 0.85,
+    "d14": 0.856,
+    "m14": 0.88,
+    "last": 0.599,
+    "v3": 1,
     "v7": 7,
+    "s7": 5,
     "v14": 11,
-    "last": 0.6,
+    "s14": 8,
     "lts": 1798185600
    }
   },
@@ -9254,11 +10511,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Withering%20Bloom%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 0.92,
-    "d14": 0.92,
-    "v7": 2,
-    "v14": 2,
+    "d3": 1.18,
+    "d7": 0.915,
+    "m7": 0.65,
+    "d14": 0.915,
+    "m14": 0.65,
     "last": 1.18,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 2,
+    "s14": 2,
     "lts": 1798279200
    }
   },
@@ -9277,11 +10540,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Layer%204%20Page",
    "hist": {
+    "d3": 0.538,
     "d7": 0.92,
-    "d14": 0.99,
-    "v7": 8,
-    "v14": 13,
+    "m7": 0.98,
+    "d14": 0.988,
+    "m14": 1.044,
     "last": 0.33,
+    "v3": 2,
+    "v7": 8,
+    "s7": 5,
+    "v14": 13,
+    "s14": 9,
     "lts": 1798383600
    }
   },
@@ -9300,11 +10569,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/SuyinTianhua",
    "hist": {
+    "d3": 1.41,
     "d7": 1.75,
-    "d14": 2.23,
-    "v7": 2,
-    "v14": 4,
+    "m7": 1.41,
+    "d14": 2.227,
+    "m14": 2.09,
     "last": 1.41,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 4,
+    "s14": 4,
     "lts": 1798354800
    }
   },
@@ -9323,11 +10598,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Tianqing%20Hua%20Pack",
    "hist": {
-    "d7": 1.38,
-    "d14": 1.33,
-    "v7": 98,
-    "v14": 179,
+    "d3": 0.905,
+    "d7": 1.385,
+    "m7": 1.417,
+    "d14": 1.332,
+    "m14": 1.217,
     "last": 0.6,
+    "v3": 38,
+    "v7": 98,
+    "s7": 7,
+    "v14": 179,
+    "s14": 14,
     "lts": 1798347600
    }
   },
@@ -9346,11 +10627,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Illusion%20Break%20Art%20Layer%208%20Page",
    "hist": {
-    "d7": 0.7,
-    "d14": 0.83,
+    "d3": 0.609,
+    "d7": 0.703,
+    "m7": 0.68,
+    "d14": 0.828,
+    "m14": 0.82,
+    "last": 0.609,
+    "v3": 1,
     "v7": 3,
+    "s7": 3,
     "v14": 5,
-    "last": 0.61,
+    "s14": 5,
     "lts": 1798362000
    }
   },
@@ -9369,11 +10656,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Illusion%20Break%20Art%20Layer%205%20Page",
    "hist": {
+    "d3": 1.17,
     "d7": 0.73,
-    "d14": 0.82,
-    "v7": 3,
-    "v14": 6,
+    "m7": 0.75,
+    "d14": 0.819,
+    "m14": 0.85,
     "last": 1.17,
+    "v3": 1,
+    "v7": 3,
+    "s7": 3,
+    "v14": 6,
+    "s14": 5,
     "lts": 1798279200
    }
   },
@@ -9392,11 +10685,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 0.92,
-    "d14": 1.12,
-    "v7": 2,
-    "v14": 6,
+    "d3": 0.918,
+    "d7": 0.918,
+    "m7": 0.82,
+    "d14": 1.121,
+    "m14": 1.016,
     "last": 0.82,
+    "v3": 2,
+    "v7": 2,
+    "s7": 2,
+    "v14": 6,
+    "s14": 6,
     "lts": 1798354800
    }
   },
@@ -9415,12 +10714,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Army%20Breaker%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.78,
-    "d14": 0.88,
-    "v7": 6,
-    "v14": 11,
+    "d3": 0.844,
+    "d7": 0.785,
+    "m7": 0.8,
+    "d14": 0.878,
+    "m14": 0.85,
     "last": 0.88,
-    "lts": 1798347600
+    "v3": 3,
+    "v7": 6,
+    "s7": 4,
+    "v14": 11,
+    "s14": 8,
+    "lts": 1798347600,
+    "fetched_at": "2026-12-28T01:18:35+08:00"
    }
   },
   {
@@ -9438,11 +10744,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Origin%20Renewal%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 0.91,
-    "d14": 0.97,
+    "d7": 0.913,
+    "m7": 0.82,
+    "d14": 0.971,
+    "m14": 1.0,
+    "last": 1.169,
+    "v3": 0,
     "v7": 3,
+    "s7": 2,
     "v14": 7,
-    "last": 1.17,
+    "s14": 6,
     "lts": 1798117200
    }
   },
@@ -9461,11 +10772,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Still%20Mind%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 0.72,
-    "d14": 0.64,
-    "v7": 7,
-    "v14": 15,
+    "d3": 0.815,
+    "d7": 0.721,
+    "m7": 0.68,
+    "d14": 0.641,
+    "m14": 0.65,
     "last": 0.75,
+    "v3": 3,
+    "v7": 7,
+    "s7": 6,
+    "v14": 15,
+    "s14": 12,
     "lts": 1798257600
    }
   },
@@ -9484,11 +10801,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/XingheYuyi",
    "hist": {
+    "d3": 1.4,
     "d7": 1.4,
+    "m7": 1.4,
     "d14": 1.71,
-    "v7": 1,
-    "v14": 2,
+    "m14": 1.4,
     "last": 1.4,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 2,
+    "s14": 2,
     "lts": 1798354800
    }
   },
@@ -9507,9 +10830,12 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/BiluoFanghua",
    "hist": {
+    "last": 1.999,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 0,
-    "last": 2.0,
+    "s14": 0,
     "lts": 1797073200
    }
   },
@@ -9528,11 +10854,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Ring%20Superior%20Spirit%20Core%20Pack",
    "hist": {
-    "d7": 1.42,
-    "d14": 1.42,
+    "d7": 1.417,
+    "m7": 1.417,
+    "d14": 1.417,
+    "m14": 1.417,
+    "last": 1.417,
+    "v3": 0,
     "v7": 3,
+    "s7": 1,
     "v14": 3,
-    "last": 1.42,
+    "s14": 1,
     "lts": 1797861600
    }
   },
@@ -9567,10 +10898,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/QingdiChangsheng",
    "hist": {
     "d7": 0.82,
-    "d14": 1.12,
-    "v7": 1,
-    "v14": 4,
+    "m7": 0.82,
+    "d14": 1.117,
+    "m14": 0.899,
     "last": 0.82,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 4,
+    "s14": 4,
     "lts": 1798095600
    }
   },
@@ -9589,11 +10925,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Mastery%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 1.38,
-    "d14": 0.9,
+    "d7": 1.377,
+    "m7": 1.469,
+    "d14": 0.904,
+    "m14": 1.01,
+    "last": 1.469,
+    "v3": 0,
     "v7": 4,
+    "s7": 3,
     "v14": 12,
-    "last": 1.47,
+    "s14": 7,
     "lts": 1798113600
    }
   },
@@ -9612,12 +10953,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Edge%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 1.1,
-    "d14": 1.13,
-    "v7": 7,
-    "v14": 12,
+    "d3": 0.89,
+    "d7": 1.095,
+    "m7": 1.0,
+    "d14": 1.131,
+    "m14": 1.1,
     "last": 0.9,
-    "lts": 1798383600
+    "v3": 2,
+    "v7": 7,
+    "s7": 5,
+    "v14": 12,
+    "s14": 10,
+    "lts": 1798383600,
+    "fetched_at": "2026-12-28T01:24:35+08:00"
    }
   },
   {
@@ -9636,10 +10984,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Illusion%20Break%20Art%20Layer%207%20Page",
    "hist": {
     "d7": 2.22,
-    "d14": 1.84,
-    "v7": 1,
-    "v14": 2,
+    "m7": 2.22,
+    "d14": 1.845,
+    "m14": 1.47,
     "last": 2.22,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 2,
+    "s14": 2,
     "lts": 1798030800
    }
   },
@@ -9658,11 +11011,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Keen%20Strike%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.81,
-    "d14": 0.9,
-    "v7": 5,
-    "v14": 8,
+    "d7": 0.814,
+    "m7": 0.75,
+    "d14": 0.904,
+    "m14": 0.912,
     "last": 0.75,
+    "v3": 0,
+    "v7": 5,
+    "s7": 4,
+    "v14": 8,
+    "s14": 6,
     "lts": 1798088400
    }
   },
@@ -9681,11 +11039,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Golden%20Renewal%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.61,
-    "d14": 0.57,
+    "d3": 0.663,
+    "d7": 0.607,
+    "m7": 0.61,
+    "d14": 0.566,
+    "m14": 0.61,
+    "last": 0.663,
+    "v3": 1,
     "v7": 3,
+    "s7": 3,
     "v14": 12,
-    "last": 0.66,
+    "s14": 7,
     "lts": 1798210800
    }
   },
@@ -9704,11 +11068,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Tempered%20Metal%20Art%20Layer%2012%20Page",
    "hist": {
-    "d7": 1.81,
-    "d14": 2.0,
+    "d3": 1.625,
+    "d7": 1.812,
+    "m7": 1.625,
+    "d14": 1.998,
+    "m14": 2.0,
+    "last": 1.625,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 3,
-    "last": 1.62,
+    "s14": 3,
     "lts": 1798264800
    }
   },
@@ -9727,11 +11097,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 0.91,
-    "d14": 0.84,
-    "v7": 5,
-    "v14": 7,
+    "d3": 1.028,
+    "d7": 0.911,
+    "m7": 1.0,
+    "d14": 0.839,
+    "m14": 1.0,
     "last": 1.03,
+    "v3": 2,
+    "v7": 5,
+    "s7": 4,
+    "v14": 7,
+    "s14": 6,
     "lts": 1798203600
    }
   },
@@ -9750,11 +11126,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Still%20Mind%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 1.73,
-    "d14": 1.65,
-    "v7": 5,
-    "v14": 12,
+    "d3": 1.77,
+    "d7": 1.726,
+    "m7": 1.769,
+    "d14": 1.649,
+    "m14": 1.55,
     "last": 1.77,
+    "v3": 2,
+    "v7": 5,
+    "s7": 4,
+    "v14": 12,
+    "s14": 9,
     "lts": 1798257600
    }
   },
@@ -9773,11 +11155,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Moonlight%20Tempering%20Sand%20Pack",
    "hist": {
-    "d7": 1.68,
-    "d14": 1.34,
-    "v7": 38,
-    "v14": 64,
+    "d3": 1.558,
+    "d7": 1.679,
+    "m7": 1.5,
+    "d14": 1.343,
+    "m14": 1.417,
     "last": 1.5,
+    "v3": 29,
+    "v7": 38,
+    "s7": 7,
+    "v14": 64,
+    "s14": 13,
     "lts": 1798354800
    }
   },
@@ -9796,11 +11184,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Boiling%20Sea%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 1.48,
-    "d14": 1.3,
-    "v7": 3,
-    "v14": 6,
+    "d3": 1.46,
+    "d7": 1.476,
+    "m7": 1.469,
+    "d14": 1.296,
+    "m14": 1.417,
     "last": 1.46,
+    "v3": 1,
+    "v7": 3,
+    "s7": 2,
+    "v14": 6,
+    "s14": 4,
     "lts": 1798192800
    }
   },
@@ -9819,11 +11213,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Corrosive%20Root%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 0.69,
+    "d3": 0.8,
+    "d7": 0.693,
+    "m7": 0.8,
     "d14": 0.71,
-    "v7": 3,
-    "v14": 9,
+    "m14": 0.75,
     "last": 0.8,
+    "v3": 1,
+    "v7": 3,
+    "s7": 3,
+    "v14": 9,
+    "s14": 7,
     "lts": 1798243200
    }
   },
@@ -9843,10 +11243,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Illusion%20Break%20Art%20Layer%206%20Page",
    "hist": {
     "d7": 1.33,
+    "m7": 1.33,
     "d14": 1.35,
-    "v7": 1,
-    "v14": 3,
+    "m14": 1.33,
     "last": 1.33,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 3,
+    "s14": 3,
     "lts": 1798023600
    }
   },
@@ -9865,11 +11270,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Qianxing%20Teng%20Pack",
    "hist": {
-    "d7": 1.11,
-    "d14": 1.06,
-    "v7": 25,
-    "v14": 27,
+    "d3": 1.127,
+    "d7": 1.113,
+    "m7": 1.0,
+    "d14": 1.065,
+    "m14": 1.0,
     "last": 1.0,
+    "v3": 12,
+    "v7": 25,
+    "s7": 7,
+    "v14": 27,
+    "s14": 9,
     "lts": 1798369200
    }
   },
@@ -9903,11 +11314,17 @@
    "note": "防御 +3 / 占 1 丹元",
    "url": "https://steamcommunity.com/market/listings/3301840/Stone%20Soul%20Demon%20Pill%20-%20Low",
    "hist": {
+    "d3": 1.134,
     "d7": 2.2,
-    "d14": 2.61,
-    "v7": 25,
-    "v14": 47,
+    "m7": 2.389,
+    "d14": 2.607,
+    "m14": 2.769,
     "last": 1.0,
+    "v3": 3,
+    "v7": 25,
+    "s7": 6,
+    "v14": 47,
+    "s14": 11,
     "lts": 1798304400
    }
   },
@@ -9926,11 +11343,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 1.24,
-    "d14": 1.26,
+    "d3": 1.326,
+    "d7": 1.241,
+    "m7": 1.25,
+    "d14": 1.262,
+    "m14": 1.25,
+    "last": 1.326,
+    "v3": 1,
     "v7": 6,
+    "s7": 4,
     "v14": 8,
-    "last": 1.33,
+    "s14": 6,
     "lts": 1798185600
    }
   },
@@ -9949,11 +11372,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/ZhuqueLiuxia",
    "hist": {
+    "d3": 1.62,
     "d7": 1.62,
-    "d14": 1.74,
-    "v7": 1,
-    "v14": 3,
+    "m7": 1.62,
+    "d14": 1.743,
+    "m14": 1.62,
     "last": 1.62,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 3,
+    "s14": 3,
     "lts": 1798354800
    }
   },
@@ -9973,10 +11402,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Layer%206%20Page",
    "hist": {
     "d7": 0.85,
-    "d14": 0.96,
-    "v7": 2,
-    "v14": 8,
+    "m7": 0.82,
+    "d14": 0.962,
+    "m14": 0.88,
     "last": 0.88,
+    "v3": 0,
+    "v7": 2,
+    "s7": 1,
+    "v14": 8,
+    "s14": 4,
     "lts": 1798081200
    }
   },
@@ -9995,11 +11429,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 1.66,
-    "d14": 1.54,
+    "d3": 1.685,
+    "d7": 1.661,
+    "m7": 1.679,
+    "d14": 1.535,
+    "m14": 1.62,
+    "last": 1.685,
+    "v3": 1,
     "v7": 3,
+    "s7": 3,
     "v14": 6,
-    "last": 1.69,
+    "s14": 5,
     "lts": 1798185600
    }
   },
@@ -10018,11 +11458,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%208%20Page",
    "hist": {
-    "d7": 0.81,
-    "d14": 1.11,
+    "d3": 0.812,
+    "d7": 0.812,
+    "m7": 0.812,
+    "d14": 1.112,
+    "m14": 0.812,
+    "last": 0.812,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 5,
-    "last": 0.81,
+    "s14": 5,
     "lts": 1798293600
    }
   },
@@ -10042,9 +11488,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/ZifuYunzhang",
    "hist": {
     "d14": 1.86,
-    "v7": 0,
-    "v14": 2,
+    "m14": 1.86,
     "last": 1.86,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 2,
+    "s14": 2,
     "lts": 1797739200
    }
   },
@@ -10063,11 +11513,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Body%20Ward%20Art%20Layer%2010%20Page",
    "hist": {
+    "d3": 1.93,
     "d7": 1.93,
-    "d14": 1.67,
-    "v7": 1,
-    "v14": 3,
+    "m7": 1.93,
+    "d14": 1.667,
+    "m14": 1.93,
     "last": 1.93,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 3,
+    "s14": 3,
     "lts": 1798207200
    }
   },
@@ -10086,11 +11542,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Boiling%20Sea%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 1.78,
-    "d14": 1.17,
+    "d7": 1.784,
+    "m7": 1.769,
+    "d14": 1.173,
+    "m14": 1.0,
+    "last": 1.799,
+    "v3": 0,
     "v7": 2,
+    "s7": 1,
     "v14": 7,
-    "last": 1.8,
+    "s14": 5,
     "lts": 1798095600
    }
   },
@@ -10109,11 +11570,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 0.74,
+    "d3": 1.035,
+    "d7": 0.737,
+    "m7": 0.61,
     "d14": 0.68,
+    "m14": 0.61,
+    "last": 1.035,
+    "v3": 1,
     "v7": 6,
+    "s7": 5,
     "v14": 13,
-    "last": 1.03,
+    "s14": 9,
     "lts": 1798185600
    }
   },
@@ -10132,11 +11599,17 @@
    "note": "攻击 +1 / 占 1 丹元",
    "url": "https://steamcommunity.com/market/listings/3301840/Edge%20Soul%20Demon%20Pill%20-%20Low",
    "hist": {
-    "d7": 2.25,
-    "d14": 2.6,
-    "v7": 119,
-    "v14": 204,
+    "d3": 1.478,
+    "d7": 2.245,
+    "m7": 2.21,
+    "d14": 2.596,
+    "m14": 2.999,
     "last": 1.38,
+    "v3": 39,
+    "v7": 119,
+    "s7": 7,
+    "v14": 204,
+    "s14": 14,
     "lts": 1798372800
    }
   },
@@ -10155,9 +11628,12 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Starlight%20Tempering%20Sand%20Pack",
    "hist": {
+    "last": 0.814,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 0,
-    "last": 0.81,
+    "s14": 0,
     "lts": 1796076000
    }
   },
@@ -10176,11 +11652,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Sunfire%20Tempering%20Sand%20Pack",
    "hist": {
-    "d7": 2.68,
-    "d14": 2.82,
-    "v7": 46,
-    "v14": 53,
+    "d3": 1.797,
+    "d7": 2.679,
+    "m7": 3.0,
+    "d14": 2.823,
+    "m14": 3.036,
     "last": 1.5,
+    "v3": 16,
+    "v7": 46,
+    "s7": 6,
+    "v14": 53,
+    "s14": 9,
     "lts": 1798354800
    }
   },
@@ -10199,11 +11681,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Frost%20Edge%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 2.22,
-    "d14": 1.58,
+    "d3": 2.207,
+    "d7": 2.218,
+    "m7": 2.207,
+    "d14": 1.584,
+    "m14": 1.0,
+    "last": 2.207,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 10,
-    "last": 2.21,
+    "s14": 5,
     "lts": 1798185600
    }
   },
@@ -10222,11 +11710,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Keen%20Strike%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 1.71,
-    "d14": 1.67,
+    "d7": 1.714,
+    "m7": 1.619,
+    "d14": 1.666,
+    "m14": 1.619,
+    "last": 1.999,
+    "v3": 0,
     "v7": 4,
+    "s7": 3,
     "v14": 9,
-    "last": 2.0,
+    "s14": 5,
     "lts": 1798081200
    }
   },
@@ -10245,11 +11738,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Frost%20Edge%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 2.96,
-    "d14": 3.49,
+    "d3": 2.309,
+    "d7": 2.964,
+    "m7": 2.309,
+    "d14": 3.492,
+    "m14": 3.618,
+    "last": 2.309,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 3,
-    "last": 2.31,
+    "s14": 3,
     "lts": 1798185600
    }
   },
@@ -10268,11 +11767,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Star%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 3.05,
-    "d14": 3.18,
+    "d7": 3.049,
+    "m7": 3.049,
+    "d14": 3.176,
+    "m14": 3.01,
+    "last": 3.049,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 4,
-    "last": 3.05,
+    "s14": 4,
     "lts": 1797944400
    }
   },
@@ -10292,9 +11796,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Siphon%20Art%20Layer%2010%20Page",
    "hist": {
     "d14": 1.9,
-    "v7": 0,
-    "v14": 1,
+    "m14": 1.9,
     "last": 1.9,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 1,
+    "s14": 1,
     "lts": 1797426000
    }
   },
@@ -10313,12 +11821,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Edge%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 1.59,
-    "d14": 1.54,
-    "v7": 5,
-    "v14": 11,
+    "d3": 1.86,
+    "d7": 1.588,
+    "m7": 1.72,
+    "d14": 1.541,
+    "m14": 1.59,
     "last": 1.86,
-    "lts": 1798279200
+    "v3": 1,
+    "v7": 5,
+    "s7": 4,
+    "v14": 11,
+    "s14": 7,
+    "lts": 1798279200,
+    "fetched_at": "2026-12-28T01:24:45+08:00"
    }
   },
   {
@@ -10336,11 +11851,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 1.14,
-    "d14": 1.09,
+    "d3": 1.506,
+    "d7": 1.139,
+    "m7": 1.099,
+    "d14": 1.093,
+    "m14": 1.099,
+    "last": 1.506,
+    "v3": 1,
     "v7": 6,
+    "s7": 4,
     "v14": 10,
-    "last": 1.51,
+    "s14": 6,
     "lts": 1798185600
    }
   },
@@ -10374,11 +11895,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Primordial%20Tempering%20Sand%20Pack",
    "hist": {
-    "d7": 2.2,
-    "d14": 2.2,
+    "d3": 2.031,
+    "d7": 2.199,
+    "m7": 2.1,
+    "d14": 2.199,
+    "m14": 2.1,
+    "last": 2.031,
+    "v3": 8,
     "v7": 18,
+    "s7": 5,
     "v14": 18,
-    "last": 2.03,
+    "s14": 5,
     "lts": 1798279200
    }
   },
@@ -10397,11 +11924,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 1.27,
-    "d14": 1.27,
-    "v7": 7,
-    "v14": 7,
+    "d3": 1.492,
+    "d7": 1.268,
+    "m7": 1.33,
+    "d14": 1.268,
+    "m14": 1.33,
     "last": 1.59,
+    "v3": 2,
+    "v7": 7,
+    "s7": 4,
+    "v14": 7,
+    "s14": 4,
     "lts": 1798203600
    }
   },
@@ -10420,11 +11953,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 1.67,
-    "d14": 1.75,
+    "d3": 1.422,
+    "d7": 1.671,
+    "m7": 1.422,
+    "d14": 1.754,
+    "m14": 1.919,
+    "last": 1.422,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 3,
-    "last": 1.42,
+    "s14": 3,
     "lts": 1798164000
    }
   },
@@ -10443,11 +11982,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Golden%20Renewal%20Art%20Layer%2012%20Page",
    "hist": {
+    "d3": 1.98,
     "d7": 1.69,
-    "d14": 1.65,
-    "v7": 4,
-    "v14": 5,
+    "m7": 1.619,
+    "d14": 1.652,
+    "m14": 1.619,
     "last": 1.98,
+    "v3": 1,
+    "v7": 4,
+    "s7": 3,
+    "v14": 5,
+    "s14": 4,
     "lts": 1798336800
    }
   },
@@ -10467,9 +12012,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Siphon%20Art%20Layer%208%20Page",
    "hist": {
     "d14": 1.09,
-    "v7": 0,
-    "v14": 2,
+    "m14": 1.0,
     "last": 1.18,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 2,
+    "s14": 1,
     "lts": 1797426000
    }
   },
@@ -10488,11 +12037,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Mastery%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 1.41,
-    "d14": 1.39,
+    "d3": 1.286,
+    "d7": 1.412,
+    "m7": 1.33,
+    "d14": 1.395,
+    "m14": 1.399,
+    "last": 1.422,
+    "v3": 2,
     "v7": 6,
+    "s7": 5,
     "v14": 12,
-    "last": 1.42,
+    "s14": 8,
     "lts": 1798214400
    }
   },
@@ -10511,11 +12066,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Tempered%20Metal%20Art%20Layer%209%20Page",
    "hist": {
+    "d3": 1.0,
     "d7": 1.49,
-    "d14": 1.83,
-    "v7": 2,
-    "v14": 5,
+    "m7": 1.0,
+    "d14": 1.834,
+    "m14": 1.92,
     "last": 1.0,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 5,
+    "s14": 5,
     "lts": 1798383600
    }
   },
@@ -10534,11 +12095,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Star%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 2.05,
+    "d7": 2.046,
+    "m7": 2.0,
     "d14": 2.64,
+    "m14": 2.0,
+    "last": 2.549,
+    "v3": 0,
     "v7": 3,
+    "s7": 2,
     "v14": 5,
-    "last": 2.55,
+    "s14": 3,
     "lts": 1798095600
    }
   },
@@ -10557,11 +12123,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Frost%20Edge%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 1.36,
-    "d14": 1.33,
+    "d3": 2.395,
+    "d7": 1.356,
+    "m7": 1.233,
+    "d14": 1.334,
+    "m14": 1.233,
+    "last": 2.395,
+    "v3": 1,
     "v7": 7,
+    "s7": 5,
     "v14": 9,
-    "last": 2.4,
+    "s14": 7,
     "lts": 1798185600
    }
   },
@@ -10580,11 +12152,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Origin%20Renewal%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 1.09,
-    "d14": 0.95,
+    "d7": 1.087,
+    "m7": 1.299,
+    "d14": 0.948,
+    "m14": 1.03,
+    "last": 1.619,
+    "v3": 0,
     "v7": 3,
+    "s7": 2,
     "v14": 7,
-    "last": 1.62,
+    "s14": 5,
     "lts": 1798117200
    }
   },
@@ -10634,10 +12211,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Body%20Ward%20Art%20Layer%2012%20Page",
    "hist": {
     "d7": 0.96,
-    "d14": 1.03,
-    "v7": 1,
-    "v14": 3,
+    "m7": 0.96,
+    "d14": 1.031,
+    "m14": 0.96,
     "last": 0.96,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 3,
+    "s14": 3,
     "lts": 1797998400
    }
   },
@@ -10656,11 +12238,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 1.71,
-    "d14": 1.58,
+    "d3": 1.632,
+    "d7": 1.714,
+    "m7": 1.959,
+    "d14": 1.583,
+    "m14": 1.5,
+    "last": 2.234,
+    "v3": 3,
     "v7": 4,
+    "s7": 3,
     "v14": 8,
-    "last": 2.23,
+    "s14": 6,
     "lts": 1798387200
    }
   },
@@ -10694,11 +12282,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/ChixiaoFentian",
    "hist": {
-    "d7": 2.08,
-    "d14": 2.21,
+    "d3": 2.079,
+    "d7": 2.079,
+    "m7": 2.079,
+    "d14": 2.214,
+    "m14": 2.079,
+    "last": 2.079,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 2,
-    "last": 2.08,
+    "s14": 2,
     "lts": 1798178400
    }
   },
@@ -10733,9 +12327,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/CanghaiYuehua",
    "hist": {
     "d14": 1.33,
-    "v7": 0,
-    "v14": 2,
+    "m14": 1.0,
     "last": 1.66,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 2,
+    "s14": 2,
     "lts": 1797739200
    }
   },
@@ -10754,11 +12352,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Mastery%20Art%20Layer%2010%20Page",
    "hist": {
-    "d7": 1.8,
+    "d7": 1.799,
+    "m7": 1.799,
     "d14": 1.78,
+    "m14": 1.799,
+    "last": 1.799,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 4,
-    "last": 1.8,
+    "s14": 4,
     "lts": 1797933600
    }
   },
@@ -10777,11 +12380,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Ember%20Puppet%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 2.03,
-    "d14": 2.03,
+    "d7": 2.028,
+    "m7": 2.028,
+    "d14": 2.028,
+    "m14": 2.028,
+    "last": 2.028,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 1,
-    "last": 2.03,
+    "s14": 1,
     "lts": 1797908400
    }
   },
@@ -10800,11 +12408,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Blazing%20Earth%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 1.64,
-    "d14": 1.36,
+    "d7": 1.642,
+    "m7": 1.21,
+    "d14": 1.363,
+    "m14": 1.1,
+    "last": 3.009,
+    "v3": 0,
     "v7": 4,
+    "s7": 2,
     "v14": 8,
-    "last": 3.01,
+    "s14": 6,
     "lts": 1798095600
    }
   },
@@ -10824,10 +12437,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Blazing%20Earth%20Art%20Layer%209%20Page",
    "hist": {
     "d7": 3.0,
-    "d14": 2.45,
-    "v7": 1,
-    "v14": 5,
+    "m7": 3.0,
+    "d14": 2.453,
+    "m14": 2.929,
     "last": 3.0,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 5,
+    "s14": 4,
     "lts": 1798023600
    }
   },
@@ -10862,10 +12480,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Mire%20Spike%20Art%20Layer%2010%20Page",
    "hist": {
     "d7": 3.54,
-    "d14": 5.27,
-    "v7": 1,
-    "v14": 2,
+    "m7": 3.54,
+    "d14": 5.271,
+    "m14": 3.54,
     "last": 3.54,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 2,
+    "s14": 2,
     "lts": 1798038000
    }
   },
@@ -10884,11 +12507,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Mastery%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 2.44,
-    "d14": 2.07,
+    "d3": 2.437,
+    "d7": 2.437,
+    "m7": 2.437,
+    "d14": 2.071,
+    "m14": 1.77,
+    "last": 2.437,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 4,
-    "last": 2.44,
+    "s14": 3,
     "lts": 1798387200
    }
   },
@@ -10907,11 +12536,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Edge%20Art%20Layer%208%20Page",
    "hist": {
+    "d3": 2.64,
     "d7": 2.76,
-    "d14": 2.57,
-    "v7": 2,
-    "v14": 5,
+    "m7": 2.64,
+    "d14": 2.574,
+    "m14": 2.64,
     "last": 2.64,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 5,
+    "s14": 5,
     "lts": 1798387200
    }
   },
@@ -10930,11 +12565,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Still%20Mind%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 1.83,
-    "d14": 1.49,
+    "d3": 2.294,
+    "d7": 1.832,
+    "m7": 1.859,
+    "d14": 1.485,
+    "m14": 1.55,
+    "last": 2.437,
+    "v3": 2,
     "v7": 4,
+    "s7": 3,
     "v14": 9,
-    "last": 2.44,
+    "s14": 7,
     "lts": 1798387200
    }
   },
@@ -10953,11 +12594,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 1.13,
-    "d14": 0.89,
-    "v7": 5,
-    "v14": 11,
+    "d3": 1.509,
+    "d7": 1.125,
+    "m7": 0.87,
+    "d14": 0.886,
+    "m14": 0.87,
     "last": 1.17,
+    "v3": 2,
+    "v7": 5,
+    "s7": 4,
+    "v14": 11,
+    "s14": 7,
     "lts": 1798340400
    }
   },
@@ -10976,11 +12623,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Keen%20Strike%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 1.61,
+    "d7": 1.608,
+    "m7": 1.597,
     "d14": 1.88,
+    "m14": 1.597,
+    "last": 1.597,
+    "v3": 0,
     "v7": 2,
+    "s7": 2,
     "v14": 4,
-    "last": 1.6,
+    "s14": 4,
     "lts": 1797969600
    }
   },
@@ -10999,11 +12651,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Golden%20Renewal%20Art%20Layer%2010%20Page",
    "hist": {
-    "d7": 0.8,
-    "d14": 0.98,
-    "v7": 2,
-    "v14": 3,
+    "d7": 0.804,
+    "m7": 0.788,
+    "d14": 0.979,
+    "m14": 0.82,
     "last": 0.82,
+    "v3": 0,
+    "v7": 2,
+    "s7": 1,
+    "v14": 3,
+    "s14": 2,
     "lts": 1798034400
    }
   },
@@ -11022,11 +12679,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%2010%20Page",
    "hist": {
-    "d7": 1.41,
-    "d14": 1.31,
+    "d7": 1.409,
+    "m7": 1.409,
+    "d14": 1.309,
+    "m14": 1.39,
+    "last": 1.409,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 4,
-    "last": 1.41,
+    "s14": 3,
     "lts": 1798095600
    }
   },
@@ -11045,10 +12707,14 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/XuanlanDiyi",
    "hist": {
-    "d14": 2.51,
-    "v7": 0,
-    "v14": 2,
+    "d14": 2.515,
+    "m14": 2.499,
     "last": 2.53,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 2,
+    "s14": 2,
     "lts": 1797739200
    }
   },
@@ -11067,12 +12733,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Army%20Breaker%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 2.47,
-    "d14": 2.04,
-    "v7": 3,
-    "v14": 7,
+    "d3": 2.595,
+    "d7": 2.473,
+    "m7": 2.55,
+    "d14": 2.039,
+    "m14": 2.247,
     "last": 2.64,
-    "lts": 1798387200
+    "v3": 2,
+    "v7": 3,
+    "s7": 2,
+    "v14": 7,
+    "s14": 6,
+    "lts": 1798387200,
+    "fetched_at": "2026-12-28T01:18:47+08:00"
    }
   },
   {
@@ -11090,12 +12763,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Army%20Breaker%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 2.59,
-    "d14": 2.57,
-    "v7": 4,
-    "v14": 8,
+    "d3": 2.606,
+    "d7": 2.586,
+    "m7": 2.571,
+    "d14": 2.573,
+    "m14": 2.569,
     "last": 2.64,
-    "lts": 1798387200
+    "v3": 2,
+    "v7": 4,
+    "s7": 3,
+    "v14": 7,
+    "s14": 4,
+    "lts": 1798387200,
+    "fetched_at": "2026-12-28T01:23:53+08:00"
    }
   },
   {
@@ -11113,11 +12793,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Boiling%20Sea%20Art%20Layer%208%20Page",
    "hist": {
-    "d7": 2.28,
-    "d14": 1.49,
+    "d7": 2.279,
+    "m7": 1.879,
+    "d14": 1.485,
+    "m14": 1.03,
+    "last": 2.679,
+    "v3": 0,
     "v7": 2,
+    "s7": 2,
     "v14": 7,
-    "last": 2.68,
+    "s14": 5,
     "lts": 1798088400
    }
   },
@@ -11136,11 +12821,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Cold%20Miasma%20Art%20Manual",
    "hist": {
-    "d7": 4.89,
-    "d14": 4.89,
+    "d7": 4.893,
+    "m7": 4.893,
+    "d14": 4.893,
+    "m14": 4.893,
+    "last": 4.893,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 1,
-    "last": 4.89,
+    "s14": 1,
     "lts": 1798110000
    }
   },
@@ -11159,11 +12849,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Illusion%20Break%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 2.22,
-    "d14": 1.92,
+    "d3": 2.844,
+    "d7": 2.216,
+    "m7": 1.589,
+    "d14": 1.921,
+    "m14": 1.589,
+    "last": 2.844,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 3,
-    "last": 2.84,
+    "s14": 3,
     "lts": 1798387200
    }
   },
@@ -11182,10 +12878,14 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Body%20Ward%20Art%20Layer%2011%20Page",
    "hist": {
-    "d14": 0.35,
-    "v7": 0,
-    "v14": 5,
+    "d14": 0.346,
+    "m14": 0.35,
     "last": 0.35,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 5,
+    "s14": 4,
     "lts": 1797577200
    }
   },
@@ -11204,11 +12904,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Corrosive%20Root%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 3.04,
-    "d14": 2.74,
+    "d7": 3.036,
+    "m7": 3.036,
+    "d14": 2.741,
+    "m14": 2.88,
+    "last": 3.036,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 5,
-    "last": 3.04,
+    "s14": 4,
     "lts": 1798034400
    }
   },
@@ -11227,11 +12932,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Edge%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 1.75,
-    "d14": 1.31,
+    "d3": 2.844,
+    "d7": 1.748,
+    "m7": 1.549,
+    "d14": 1.313,
+    "m14": 1.399,
+    "last": 2.844,
+    "v3": 1,
     "v7": 5,
+    "s7": 5,
     "v14": 13,
-    "last": 2.84,
+    "s14": 9,
     "lts": 1798387200
    }
   },
@@ -11251,10 +12962,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Blazing%20Earth%20Art%20Layer%2012%20Page",
    "hist": {
     "d7": 1.88,
-    "d14": 2.63,
-    "v7": 1,
-    "v14": 5,
+    "m7": 1.88,
+    "d14": 2.635,
+    "m14": 2.989,
     "last": 1.88,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 5,
+    "s14": 4,
     "lts": 1797994800
    }
   },
@@ -11273,11 +12989,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 1.49,
-    "d14": 0.78,
+    "d7": 1.494,
+    "m7": 1.494,
+    "d14": 0.784,
+    "m14": 0.61,
+    "last": 1.494,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 5,
-    "last": 1.49,
+    "s14": 4,
     "lts": 1797969600
    }
   },
@@ -11296,11 +13017,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%2010%20Page",
    "hist": {
+    "d3": 2.891,
     "d7": 2.89,
-    "d14": 2.27,
+    "m7": 2.889,
+    "d14": 2.289,
+    "m14": 2.397,
+    "last": 2.891,
+    "v3": 1,
     "v7": 2,
-    "v14": 5,
-    "last": 2.89,
+    "s7": 2,
+    "v14": 4,
+    "s14": 4,
     "lts": 1798185600
    }
   },
@@ -11319,11 +13046,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Keen%20Strike%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 1.56,
-    "d14": 1.58,
+    "d3": 2.199,
+    "d7": 1.557,
+    "m7": 1.329,
+    "d14": 1.577,
+    "m14": 1.329,
+    "last": 3.047,
+    "v3": 2,
     "v7": 5,
+    "s7": 5,
     "v14": 8,
-    "last": 3.05,
+    "s14": 7,
     "lts": 1798387200
    }
   },
@@ -11342,11 +13075,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%2012%20Page",
    "hist": {
-    "d7": 3.03,
-    "d14": 3.03,
-    "v7": 2,
-    "v14": 2,
+    "d7": 3.029,
+    "m7": 2.099,
+    "d14": 3.029,
+    "m14": 2.099,
     "last": 3.96,
+    "v3": 0,
+    "v7": 2,
+    "s7": 2,
+    "v14": 2,
+    "s14": 2,
     "lts": 1798005600
    }
   },
@@ -11365,11 +13103,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Blazing%20Earth%20Art%20Layer%2010%20Page",
    "hist": {
+    "d3": 2.0,
     "d7": 2.5,
-    "d14": 4.24,
-    "v7": 2,
-    "v14": 4,
+    "m7": 2.0,
+    "d14": 4.237,
+    "m14": 3.0,
     "last": 2.0,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 4,
+    "s14": 4,
     "lts": 1798167600
    }
   },
@@ -11388,11 +13132,17 @@
    "note": "本命法宝升级材料",
    "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Void%20Spirit%20Dust%20Pack",
    "hist": {
+    "d3": 0.99,
     "d7": 0.99,
+    "m7": 0.99,
     "d14": 0.99,
-    "v7": 1,
-    "v14": 1,
+    "m14": 0.99,
     "last": 0.99,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 1,
+    "s14": 1,
     "lts": 1798380000
    }
   },
@@ -11441,11 +13191,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Medium%20Hanbing%20Zhi%20Pack",
    "hist": {
-    "d7": 1.56,
-    "d14": 1.39,
-    "v7": 6,
-    "v14": 8,
+    "d3": 1.934,
+    "d7": 1.562,
+    "m7": 1.289,
+    "d14": 1.386,
+    "m14": 1.28,
     "last": 1.9,
+    "v3": 3,
+    "v7": 6,
+    "s7": 5,
+    "v14": 8,
+    "s14": 7,
     "lts": 1798279200
    }
   },
@@ -11464,11 +13220,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Blazing%20Earth%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 1.8,
-    "d14": 1.65,
+    "d7": 1.799,
+    "m7": 1.62,
+    "d14": 1.645,
+    "m14": 1.58,
+    "last": 2.929,
+    "v3": 0,
     "v7": 5,
+    "s7": 2,
     "v14": 9,
-    "last": 2.93,
+    "s14": 5,
     "lts": 1798095600
    }
   },
@@ -11487,11 +13248,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/XuanjinZhenyue",
    "hist": {
-    "d7": 3.28,
-    "d14": 3.18,
+    "d7": 3.279,
+    "m7": 3.279,
+    "d14": 3.176,
+    "m14": 3.189,
+    "last": 3.279,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 4,
-    "last": 3.28,
+    "s14": 4,
     "lts": 1798113600
    }
   },
@@ -11510,11 +13276,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Still%20Mind%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 2.12,
-    "d14": 2.03,
+    "d3": 2.117,
+    "d7": 2.117,
+    "m7": 2.0,
+    "d14": 2.032,
+    "m14": 2.0,
+    "last": 2.234,
+    "v3": 2,
     "v7": 2,
+    "s7": 2,
     "v14": 5,
-    "last": 2.23,
+    "s14": 5,
     "lts": 1798387200
    }
   },
@@ -11534,10 +13306,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Origin%20Renewal%20Art%20Layer%208%20Page",
    "hist": {
     "d7": 1.0,
-    "d14": 1.03,
-    "v7": 1,
-    "v14": 10,
+    "m7": 1.0,
+    "d14": 1.033,
+    "m14": 0.68,
     "last": 1.0,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 10,
+    "s14": 4,
     "lts": 1797908400
    }
   },
@@ -11556,11 +13333,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Frost%20Edge%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 3.11,
-    "d14": 3.08,
+    "d3": 3.216,
+    "d7": 3.107,
+    "m7": 2.999,
+    "d14": 3.084,
+    "m14": 3.037,
+    "last": 3.216,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 3,
-    "last": 3.22,
+    "s14": 3,
     "lts": 1798185600
    }
   },
@@ -11594,11 +13377,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Exquisite%20Fashion%20Chest",
    "hist": {
-    "d7": 5.77,
-    "d14": 4.73,
-    "v7": 100,
-    "v14": 174,
+    "d3": 4.034,
+    "d7": 5.767,
+    "m7": 5.877,
+    "d14": 4.732,
+    "m14": 4.481,
     "last": 2.7,
+    "v3": 9,
+    "v7": 100,
+    "s7": 8,
+    "v14": 174,
+    "s14": 14,
     "lts": 1798380000
    }
   },
@@ -11617,11 +13406,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Star%20Art%20Layer%208%20Page",
    "hist": {
-    "d7": 3.45,
-    "d14": 1.86,
+    "d7": 3.449,
+    "m7": 3.449,
+    "d14": 1.861,
+    "m14": 1.33,
+    "last": 3.449,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 4,
-    "last": 3.45,
+    "s14": 3,
     "lts": 1797944400
    }
   },
@@ -11640,11 +13434,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 2.98,
-    "d14": 2.33,
+    "d3": 3.656,
+    "d7": 2.978,
+    "m7": 2.8,
+    "d14": 2.325,
+    "m14": 2.5,
+    "last": 3.656,
+    "v3": 1,
     "v7": 4,
+    "s7": 4,
     "v14": 9,
-    "last": 3.66,
+    "s14": 7,
     "lts": 1798387200
    }
   },
@@ -11664,10 +13464,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Illusion%20Break%20Art%20Layer%2010%20Page",
    "hist": {
     "d7": 1.77,
-    "d14": 2.11,
-    "v7": 2,
-    "v14": 5,
+    "m7": 1.769,
+    "d14": 1.821,
+    "m14": 1.769,
     "last": 1.77,
+    "v3": 0,
+    "v7": 2,
+    "s7": 2,
+    "v14": 4,
+    "s14": 4,
     "lts": 1798030800
    }
   },
@@ -11686,11 +13491,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Mastery%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 1.43,
-    "d14": 1.66,
+    "d3": 1.422,
+    "d7": 1.428,
+    "m7": 1.47,
+    "d14": 1.663,
+    "m14": 1.69,
+    "last": 1.422,
+    "v3": 1,
     "v7": 5,
+    "s7": 4,
     "v14": 10,
-    "last": 1.42,
+    "s14": 7,
     "lts": 1798300800
    }
   },
@@ -11709,11 +13520,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Origin%20Renewal%20Art%20Layer%209%20Page",
    "hist": {
+    "d3": 1.0,
     "d7": 1.0,
-    "d14": 1.41,
-    "v7": 1,
-    "v14": 5,
+    "m7": 1.0,
+    "d14": 1.412,
+    "m14": 1.03,
     "last": 1.0,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 5,
+    "s14": 3,
     "lts": 1798383600
    }
   },
@@ -11732,11 +13549,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Origin%20Renewal%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 2.23,
-    "d14": 1.79,
+    "d3": 2.232,
+    "d7": 2.232,
+    "m7": 2.232,
+    "d14": 1.794,
+    "m14": 1.86,
+    "last": 2.232,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 5,
-    "last": 2.23,
+    "s14": 4,
     "lts": 1798210800
    }
   },
@@ -11755,11 +13578,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Keen%20Strike%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 1.93,
-    "d14": 1.03,
+    "d3": 2.232,
+    "d7": 1.928,
+    "m7": 1.62,
+    "d14": 1.026,
+    "m14": 0.96,
+    "last": 2.844,
+    "v3": 2,
     "v7": 3,
+    "s7": 3,
     "v14": 12,
-    "last": 2.84,
+    "s14": 7,
     "lts": 1798387200
    }
   },
@@ -11778,11 +13607,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Edge%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 3.1,
-    "d14": 2.77,
+    "d3": 3.656,
+    "d7": 3.103,
+    "m7": 2.55,
+    "d14": 2.771,
+    "m14": 2.55,
+    "last": 3.656,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 5,
-    "last": 3.66,
+    "s14": 5,
     "lts": 1798387200
    }
   },
@@ -11801,11 +13636,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%2010%20Page",
    "hist": {
-    "d7": 0.89,
-    "d14": 0.89,
-    "v7": 4,
-    "v14": 4,
+    "d7": 0.895,
+    "m7": 0.6,
+    "d14": 0.895,
+    "m14": 0.6,
     "last": 1.5,
+    "v3": 0,
+    "v7": 4,
+    "s7": 2,
+    "v14": 4,
+    "s14": 2,
     "lts": 1798005600
    }
   },
@@ -11824,11 +13664,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Still%20Mind%20Art%20Layer%208%20Page",
    "hist": {
-    "d7": 4.06,
-    "d14": 1.64,
+    "d3": 4.062,
+    "d7": 4.062,
+    "m7": 4.062,
+    "d14": 1.639,
+    "m14": 1.0,
+    "last": 4.062,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 8,
-    "last": 4.06,
+    "s14": 6,
     "lts": 1798387200
    }
   },
@@ -11847,11 +13693,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Golden%20Renewal%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 0.95,
-    "d14": 0.99,
-    "v7": 2,
-    "v14": 4,
+    "d7": 0.955,
+    "m7": 0.91,
+    "d14": 0.987,
+    "m14": 1.0,
     "last": 0.91,
+    "v3": 0,
+    "v7": 2,
+    "s7": 2,
+    "v14": 4,
+    "s14": 4,
     "lts": 1798034400
    }
   },
@@ -11870,11 +13721,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Siphon%20Art%20Layer%2011%20Page",
    "hist": {
+    "d3": 1.5,
     "d7": 1.5,
+    "m7": 1.5,
     "d14": 1.5,
-    "v7": 1,
-    "v14": 1,
+    "m14": 1.5,
     "last": 1.5,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 1,
+    "s14": 1,
     "lts": 1798214400
    }
   },
@@ -11893,11 +13750,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Still%20Mind%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 2.44,
-    "d14": 2.22,
+    "d3": 2.437,
+    "d7": 2.437,
+    "m7": 2.437,
+    "d14": 2.219,
+    "m14": 2.22,
+    "last": 2.437,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 4,
-    "last": 2.44,
+    "s14": 4,
     "lts": 1798387200
    }
   },
@@ -11916,11 +13779,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 3.6,
-    "d14": 5.29,
+    "d3": 3.656,
+    "d7": 3.597,
+    "m7": 3.538,
+    "d14": 5.292,
+    "m14": 4.08,
+    "last": 3.656,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 7,
-    "last": 3.66,
+    "s14": 5,
     "lts": 1798387200
    }
   },
@@ -11939,11 +13808,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Frost%20Edge%20Art%20Layer%208%20Page",
    "hist": {
-    "d7": 3.4,
-    "d14": 3.8,
+    "d3": 2.857,
+    "d7": 3.398,
+    "m7": 2.857,
+    "d14": 3.795,
+    "m14": 3.079,
+    "last": 2.857,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 6,
-    "last": 2.86,
+    "s14": 5,
     "lts": 1798185600
    }
   },
@@ -11977,9 +13852,12 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Origin%20Renewal%20Art%20Layer%2010%20Page",
    "hist": {
+    "last": 2.619,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 0,
-    "last": 2.62,
+    "s14": 0,
     "lts": 1797087600
    }
   },
@@ -11998,11 +13876,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Tide%20Art%20Layer%2012%20Page",
    "hist": {
-    "d7": 3.99,
-    "d14": 3.96,
+    "d3": 3.986,
+    "d7": 3.986,
+    "m7": 3.986,
+    "d14": 3.965,
+    "m14": 3.968,
+    "last": 3.986,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 3,
-    "last": 3.99,
+    "s14": 3,
     "lts": 1798185600
    }
   },
@@ -12021,12 +13905,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Army%20Breaker%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 2.29,
-    "d14": 1.63,
-    "v7": 3,
-    "v14": 7,
+    "d3": 2.64,
+    "d7": 2.295,
+    "m7": 2.64,
+    "d14": 1.631,
+    "m14": 1.18,
     "last": 2.64,
-    "lts": 1798387200
+    "v3": 1,
+    "v7": 3,
+    "s7": 3,
+    "v14": 7,
+    "s14": 7,
+    "lts": 1798387200,
+    "fetched_at": "2026-12-28T01:23:48+08:00"
    }
   },
   {
@@ -12044,11 +13935,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Illusion%20Break%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 1.85,
-    "d14": 1.76,
+    "d7": 1.852,
+    "m7": 1.957,
+    "d14": 1.759,
+    "m14": 1.62,
+    "last": 1.957,
+    "v3": 0,
     "v7": 3,
+    "s7": 2,
     "v14": 4,
-    "last": 1.96,
+    "s14": 3,
     "lts": 1798110000
    }
   },
@@ -12067,11 +13963,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Corrosive%20Root%20Art%20Layer%2010%20Page",
    "hist": {
-    "d7": 3.8,
-    "d14": 3.08,
+    "d7": 3.798,
+    "m7": 3.798,
+    "d14": 3.084,
+    "m14": 2.929,
+    "last": 3.798,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 4,
-    "last": 3.8,
+    "s14": 4,
     "lts": 1798066800
    }
   },
@@ -12106,10 +14007,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Blazing%20Earth%20Art%20Layer%208%20Page",
    "hist": {
     "d7": 5.0,
-    "d14": 3.92,
-    "v7": 1,
-    "v14": 4,
+    "m7": 5.0,
+    "d14": 3.919,
+    "m14": 3.078,
     "last": 5.0,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 4,
+    "s14": 3,
     "lts": 1798038000
    }
   },
@@ -12128,11 +14034,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Siphon%20Art%20Layer%207%20Page",
    "hist": {
+    "d3": 1.33,
     "d7": 1.43,
-    "d14": 1.24,
-    "v7": 2,
-    "v14": 5,
+    "m7": 1.33,
+    "d14": 1.242,
+    "m14": 1.2,
     "last": 1.33,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 5,
+    "s14": 5,
     "lts": 1798297200
    }
   },
@@ -12151,12 +14063,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Edge%20Art%20Layer%2012%20Page",
    "hist": {
-    "d7": 3.06,
-    "d14": 2.69,
+    "d3": 3.485,
+    "d7": 3.056,
+    "m7": 2.501,
+    "d14": 2.687,
+    "m14": 2.2,
+    "last": 4.468,
+    "v3": 2,
     "v7": 3,
+    "s7": 3,
     "v14": 6,
-    "last": 4.47,
-    "lts": 1798387200
+    "s14": 5,
+    "lts": 1798387200,
+    "fetched_at": "2026-12-28T01:24:24+08:00"
    }
   },
   {
@@ -12174,11 +14093,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Edge%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 2.13,
-    "d14": 2.09,
+    "d3": 2.437,
+    "d7": 2.129,
+    "m7": 2.15,
+    "d14": 2.092,
+    "m14": 2.149,
+    "last": 2.437,
+    "v3": 1,
     "v7": 3,
+    "s7": 2,
     "v14": 7,
-    "last": 2.44,
+    "s14": 5,
     "lts": 1798387200
    }
   },
@@ -12197,11 +14122,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Boiling%20Sea%20Art%20Layer%2010%20Page",
    "hist": {
-    "d7": 4.27,
+    "d3": 4.265,
+    "d7": 4.265,
+    "m7": 4.265,
     "d14": 6.88,
+    "m14": 4.265,
+    "last": 4.265,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 2,
-    "last": 4.27,
+    "s14": 2,
     "lts": 1798340400
    }
   },
@@ -12220,11 +14151,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 4.67,
-    "d14": 3.34,
+    "d3": 4.672,
+    "d7": 4.672,
+    "m7": 4.672,
+    "d14": 3.336,
+    "m14": 2.0,
+    "last": 4.672,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 2,
-    "last": 4.67,
+    "s14": 2,
     "lts": 1798387200
    }
   },
@@ -12243,11 +14180,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%2012%20Page",
    "hist": {
-    "d7": 3.68,
-    "d14": 2.97,
+    "d3": 4.585,
+    "d7": 3.677,
+    "m7": 4.499,
+    "d14": 2.968,
+    "m14": 2.0,
+    "last": 4.672,
+    "v3": 2,
     "v7": 3,
+    "s7": 3,
     "v14": 5,
-    "last": 4.67,
+    "s14": 5,
     "lts": 1798387200
    }
   },
@@ -12266,11 +14209,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Keen%20Strike%20Art%20Layer%2010%20Page",
    "hist": {
-    "d7": 3.22,
-    "d14": 3.26,
+    "d3": 3.859,
+    "d7": 3.216,
+    "m7": 3.4,
+    "d14": 3.262,
+    "m14": 3.398,
+    "last": 3.859,
+    "v3": 1,
     "v7": 3,
+    "s7": 3,
     "v14": 4,
-    "last": 3.86,
+    "s14": 4,
     "lts": 1798387200
    }
   },
@@ -12289,11 +14238,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Armor%20Art%20Layer%201%20Page",
    "hist": {
-    "d7": 6.45,
-    "d14": 6.45,
+    "d3": 5.945,
+    "d7": 6.446,
+    "m7": 5.945,
+    "d14": 6.446,
+    "m14": 5.945,
+    "last": 5.945,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 2,
-    "last": 5.94,
+    "s14": 2,
     "lts": 1798178400
    }
   },
@@ -12312,11 +14267,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Armor%20Art%20Layer%202%20Page",
    "hist": {
-    "d7": 5.01,
-    "d14": 5.01,
+    "d3": 5.013,
+    "d7": 5.013,
+    "m7": 5.013,
+    "d14": 5.013,
+    "m14": 5.013,
+    "last": 5.013,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 1,
-    "last": 5.01,
+    "s14": 1,
     "lts": 1798178400
    }
   },
@@ -12336,10 +14297,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Trade%20Cooldown%20Card",
    "hist": {
     "d7": 0.44,
+    "m7": 0.44,
     "d14": 0.44,
-    "v7": 1,
-    "v14": 2,
+    "m14": 0.44,
     "last": 0.44,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 2,
+    "s14": 2,
     "lts": 1797955200
    }
   },
@@ -12358,11 +14324,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Star%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 2.0,
-    "d14": 2.98,
+    "d7": 1.999,
+    "m7": 1.999,
+    "d14": 2.983,
+    "m14": 2.09,
+    "last": 1.999,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 3,
-    "last": 2.0,
+    "s14": 2,
     "lts": 1797948000
    }
   },
@@ -12381,12 +14352,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Army%20Breaker%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 3.51,
-    "d14": 2.91,
+    "d3": 4.875,
+    "d7": 3.507,
+    "m7": 2.14,
+    "d14": 2.912,
+    "m14": 2.689,
+    "last": 4.875,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 5,
-    "last": 4.87,
-    "lts": 1798387200
+    "s14": 4,
+    "lts": 1798387200,
+    "fetched_at": "2026-12-28T01:18:12+08:00"
    }
   },
   {
@@ -12404,11 +14382,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Nine-Aperture%20Nascent%20Lotus",
    "hist": {
-    "d7": 5.35,
-    "d14": 3.89,
+    "d3": 4.498,
+    "d7": 5.349,
+    "m7": 5.435,
+    "d14": 3.895,
+    "m14": 4.676,
+    "last": 4.981,
+    "v3": 14,
     "v7": 31,
+    "s7": 8,
     "v14": 53,
-    "last": 4.98,
+    "s14": 14,
     "lts": 1798372800
    }
   },
@@ -12427,11 +14411,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Golden%20Renewal%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 4.05,
-    "d14": 3.4,
+    "d3": 4.054,
+    "d7": 4.054,
+    "m7": 3.031,
+    "d14": 3.399,
+    "m14": 3.031,
+    "last": 5.078,
+    "v3": 2,
     "v7": 2,
+    "s7": 1,
     "v14": 3,
-    "last": 5.08,
+    "s14": 2,
     "lts": 1798387200
    }
   },
@@ -12450,11 +14440,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Rename%20Card",
    "hist": {
-    "d7": 3.6,
+    "d3": 4.996,
+    "d7": 3.599,
+    "m7": 4.965,
     "d14": 4.32,
+    "m14": 5.027,
+    "last": 4.965,
+    "v3": 2,
     "v7": 3,
+    "s7": 3,
     "v14": 5,
-    "last": 4.97,
+    "s14": 5,
     "lts": 1798354800
    }
   },
@@ -12473,10 +14469,14 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Tempered%20Metal%20Art%20Layer%2010%20Page",
    "hist": {
-    "d14": 2.52,
-    "v7": 0,
-    "v14": 2,
+    "d14": 2.522,
+    "m14": 2.473,
     "last": 2.57,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 2,
+    "s14": 2,
     "lts": 1797771600
    }
   },
@@ -12555,12 +14555,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Edge%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 5.28,
-    "d14": 3.41,
+    "d3": 5.281,
+    "d7": 5.281,
+    "m7": 5.281,
+    "d14": 3.413,
+    "m14": 3.034,
+    "last": 5.281,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 4,
-    "last": 5.28,
-    "lts": 1798387200
+    "s14": 4,
+    "lts": 1798387200,
+    "fetched_at": "2026-12-28T01:24:19+08:00"
    }
   },
   {
@@ -12578,11 +14585,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Entangling%20Vine%20Art%20Layer%2012%20Page",
    "hist": {
-    "d7": 1.5,
+    "d7": 1.499,
+    "m7": 1.499,
     "d14": 0.99,
+    "m14": 0.48,
+    "last": 1.499,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 2,
-    "last": 1.5,
+    "s14": 2,
     "lts": 1798077600
    }
   },
@@ -12601,11 +14613,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Tide%20Art%20Layer%2010%20Page",
    "hist": {
-    "d7": 3.68,
-    "d14": 2.82,
+    "d3": 3.685,
+    "d7": 3.685,
+    "m7": 2.079,
+    "d14": 2.823,
+    "m14": 2.079,
+    "last": 5.291,
+    "v3": 2,
     "v7": 2,
+    "s7": 2,
     "v14": 3,
-    "last": 5.29,
+    "s14": 3,
     "lts": 1798372800
    }
   },
@@ -12624,11 +14642,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 2.72,
-    "d14": 3.35,
+    "d3": 3.35,
+    "d7": 2.724,
+    "m7": 2.232,
+    "d14": 3.353,
+    "m14": 2.232,
+    "last": 4.468,
+    "v3": 2,
     "v7": 3,
+    "s7": 3,
     "v14": 4,
-    "last": 4.47,
+    "s14": 4,
     "lts": 1798387200
    }
   },
@@ -12647,11 +14671,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Harmonized%20Elements%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 3.07,
-    "d14": 2.53,
+    "d3": 3.877,
+    "d7": 3.074,
+    "m7": 2.472,
+    "d14": 2.557,
+    "m14": 2.472,
+    "last": 5.281,
+    "v3": 2,
     "v7": 3,
-    "v14": 6,
-    "last": 5.28,
+    "s7": 3,
+    "v14": 5,
+    "s14": 5,
     "lts": 1798387200
    }
   },
@@ -12685,11 +14715,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Withering%20Bloom%20Art%20Layer%2010%20Page",
    "hist": {
-    "d7": 1.01,
-    "d14": 1.01,
-    "v7": 2,
-    "v14": 2,
+    "d3": 1.03,
+    "d7": 1.015,
+    "m7": 1.0,
+    "d14": 1.015,
+    "m14": 1.0,
     "last": 1.03,
+    "v3": 1,
+    "v7": 2,
+    "s7": 2,
+    "v14": 2,
+    "s14": 2,
     "lts": 1798268400
    }
   },
@@ -12708,11 +14744,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Armor%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 6.95,
-    "d14": 6.95,
+    "d7": 6.947,
+    "m7": 6.947,
+    "d14": 6.947,
+    "m14": 6.947,
+    "last": 6.947,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 1,
-    "last": 6.95,
+    "s14": 1,
     "lts": 1798066800
    }
   },
@@ -12731,11 +14772,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 3.0,
-    "d14": 3.0,
+    "d7": 2.999,
+    "m7": 2.999,
+    "d14": 2.999,
+    "m14": 2.999,
+    "last": 2.999,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 1,
-    "last": 3.0,
+    "s14": 1,
     "lts": 1797901200
    }
   },
@@ -12754,11 +14800,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Lord%20of%20Starlight",
    "hist": {
-    "d7": 5.77,
-    "d14": 5.66,
+    "d7": 5.768,
+    "m7": 5.768,
+    "d14": 5.659,
+    "m14": 5.549,
+    "last": 5.768,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 2,
-    "last": 5.77,
+    "s14": 2,
     "lts": 1798113600
    }
   },
@@ -12777,10 +14828,14 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Frost%20Edge%20Art%20Layer%2010%20Page",
    "hist": {
-    "d14": 9.86,
+    "d14": 9.857,
+    "m14": 9.719,
+    "last": 9.719,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 2,
-    "last": 9.72,
+    "s14": 2,
     "lts": 1797768000
    }
   },
@@ -12799,11 +14854,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%208%20Page",
    "hist": {
-    "d7": 1.25,
-    "d14": 0.87,
-    "v7": 4,
-    "v14": 7,
+    "d3": 1.332,
+    "d7": 1.251,
+    "m7": 1.169,
+    "d14": 0.866,
+    "m14": 1.163,
     "last": 1.5,
+    "v3": 2,
+    "v7": 4,
+    "s7": 3,
+    "v14": 7,
+    "s14": 5,
     "lts": 1798203600
    }
   },
@@ -12822,11 +14883,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Layer%207%20Page",
    "hist": {
-    "d7": 2.51,
-    "d14": 1.93,
+    "d3": 3.047,
+    "d7": 2.513,
+    "m7": 1.999,
+    "d14": 1.926,
+    "m14": 1.979,
+    "last": 3.047,
+    "v3": 1,
     "v7": 4,
+    "s7": 3,
     "v14": 9,
-    "last": 3.05,
+    "s14": 7,
     "lts": 1798387200
    }
   },
@@ -12845,11 +14912,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Golden%20Renewal%20Art%20Layer%208%20Page",
    "hist": {
-    "d7": 1.33,
-    "d14": 1.06,
+    "d3": 1.329,
+    "d7": 1.329,
+    "m7": 1.329,
+    "d14": 1.058,
+    "m14": 1.0,
+    "last": 1.329,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 5,
-    "last": 1.33,
+    "s14": 4,
     "lts": 1798142400
    }
   },
@@ -12868,11 +14941,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Still%20Mind%20Art%20Layer%2010%20Page",
    "hist": {
-    "d7": 4.85,
-    "d14": 4.25,
+    "d3": 4.852,
+    "d7": 4.852,
+    "m7": 3.001,
+    "d14": 4.249,
+    "m14": 3.001,
+    "last": 6.703,
+    "v3": 2,
     "v7": 2,
+    "s7": 2,
     "v14": 4,
-    "last": 6.7,
+    "s14": 4,
     "lts": 1798387200
    }
   },
@@ -12891,11 +14970,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Armor%20Art%20Layer%204%20Page",
    "hist": {
-    "d7": 0.47,
-    "d14": 0.47,
-    "v7": 3,
-    "v14": 3,
+    "d7": 0.467,
+    "m7": 0.5,
+    "d14": 0.467,
+    "m14": 0.5,
     "last": 0.5,
+    "v3": 0,
+    "v7": 3,
+    "s7": 1,
+    "v14": 3,
+    "s14": 1,
     "lts": 1798066800
    }
   },
@@ -12929,11 +15013,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Mastery%20Art%20Layer%208%20Page",
    "hist": {
-    "d7": 5.7,
-    "d14": 4.53,
+    "d3": 7.109,
+    "d7": 5.704,
+    "m7": 4.3,
+    "d14": 4.526,
+    "m14": 4.078,
+    "last": 7.109,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 6,
-    "last": 7.11,
+    "s14": 5,
     "lts": 1798387200
    }
   },
@@ -12952,11 +15042,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Corrosive%20Root%20Art%20Layer%2012%20Page",
    "hist": {
-    "d7": 3.64,
-    "d14": 3.48,
+    "d7": 3.644,
+    "m7": 3.644,
+    "d14": 3.476,
+    "m14": 3.308,
+    "last": 3.644,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 2,
-    "last": 3.64,
+    "s14": 2,
     "lts": 1798034400
    }
   },
@@ -13005,11 +15100,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Mastery%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 5.04,
-    "d14": 4.38,
+    "d3": 5.078,
+    "d7": 5.037,
+    "m7": 4.996,
+    "d14": 4.385,
+    "m14": 4.996,
+    "last": 5.078,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 3,
-    "last": 5.08,
+    "s14": 3,
     "lts": 1798387200
    }
   },
@@ -13028,10 +15129,14 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%2012%20Page",
    "hist": {
-    "d14": 2.21,
+    "d14": 2.207,
+    "m14": 1.48,
+    "last": 3.879,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 4,
-    "last": 3.88,
+    "s14": 2,
     "lts": 1797426000
    }
   },
@@ -13051,10 +15156,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Boiling%20Sea%20Art%20Layer%2012%20Page",
    "hist": {
     "d7": 3.24,
+    "m7": 3.24,
     "d14": 4.12,
-    "v7": 1,
-    "v14": 2,
+    "m14": 3.24,
     "last": 3.24,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 2,
+    "s14": 2,
     "lts": 1797872400
    }
   },
@@ -13073,11 +15183,17 @@
    "note": "生命 +60 / 占 5 丹元",
    "url": "https://steamcommunity.com/market/listings/3301840/Blood%20Soul%20Demon%20Pill%20-%20High",
    "hist": {
-    "d7": 7.74,
-    "d14": 6.69,
+    "d3": 6.061,
+    "d7": 7.737,
+    "m7": 8.016,
+    "d14": 6.694,
+    "m14": 6.989,
+    "last": 6.061,
+    "v3": 1,
     "v7": 7,
+    "s7": 2,
     "v14": 16,
-    "last": 6.06,
+    "s14": 4,
     "lts": 1798383600
    }
   },
@@ -13096,11 +15212,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Nascent%20Formation%20Dew",
    "hist": {
+    "d3": 5.924,
     "d7": 5.99,
-    "d14": 4.0,
+    "m7": 6.296,
+    "d14": 4.002,
+    "m14": 3.011,
+    "last": 7.164,
+    "v3": 12,
     "v7": 25,
+    "s7": 7,
     "v14": 46,
-    "last": 7.16,
+    "s14": 13,
     "lts": 1798369200
    }
   },
@@ -13120,10 +15242,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Myriad%20Forms%20Art%20Layer%2011%20Page",
    "hist": {
     "d7": 4.71,
+    "m7": 4.71,
     "d14": 4.71,
-    "v7": 1,
-    "v14": 1,
+    "m14": 4.71,
     "last": 4.71,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 1,
+    "s14": 1,
     "lts": 1798005600
    }
   },
@@ -13143,9 +15270,13 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Star%20Art%20Layer%2010%20Page",
    "hist": {
     "d14": 3.24,
+    "m14": 2.229,
+    "last": 4.252,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 2,
-    "last": 4.25,
+    "s14": 2,
     "lts": 1797768000
    }
   },
@@ -13164,11 +15295,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Layer%206%20Page",
    "hist": {
-    "d7": 1.86,
-    "d14": 1.51,
+    "d3": 2.335,
+    "d7": 1.861,
+    "m7": 1.469,
+    "d14": 1.509,
+    "m14": 1.4,
+    "last": 2.437,
+    "v3": 2,
     "v7": 6,
+    "s7": 4,
     "v14": 10,
-    "last": 2.44,
+    "s14": 8,
     "lts": 1798387200
    }
   },
@@ -13187,12 +15324,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Army%20Breaker%20Art%20Layer%2012%20Page",
    "hist": {
-    "d7": 8.33,
-    "d14": 7.9,
+    "d3": 8.328,
+    "d7": 8.328,
+    "m7": 8.328,
+    "d14": 7.897,
+    "m14": 7.971,
+    "last": 8.328,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 5,
-    "last": 8.33,
-    "lts": 1798387200
+    "s14": 3,
+    "lts": 1798387200,
+    "fetched_at": "2026-12-28T01:18:18+08:00"
    }
   },
   {
@@ -13210,11 +15354,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Mastery%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 3.63,
-    "d14": 5.24,
+    "d3": 3.633,
+    "d7": 3.633,
+    "m7": 3.001,
+    "d14": 5.242,
+    "m14": 4.265,
+    "last": 4.265,
+    "v3": 2,
     "v7": 2,
+    "s7": 1,
     "v14": 5,
-    "last": 4.27,
+    "s14": 3,
     "lts": 1798387200
    }
   },
@@ -13233,11 +15383,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Layer%2010%20Page",
    "hist": {
-    "d7": 3.11,
-    "d14": 3.25,
+    "d3": 3.107,
+    "d7": 3.107,
+    "m7": 2.851,
+    "d14": 3.254,
+    "m14": 2.851,
+    "last": 4.468,
+    "v3": 3,
     "v7": 3,
+    "s7": 2,
     "v14": 4,
-    "last": 4.47,
+    "s14": 3,
     "lts": 1798387200
    }
   },
@@ -13256,11 +15412,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Siphon%20Art%20Layer%2012%20Page",
    "hist": {
-    "d7": 3.62,
-    "d14": 3.62,
+    "d3": 3.621,
+    "d7": 3.621,
+    "m7": 3.621,
+    "d14": 3.621,
+    "m14": 3.621,
+    "last": 3.621,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 1,
-    "last": 3.62,
+    "s14": 1,
     "lts": 1798336800
    }
   },
@@ -13279,12 +15441,19 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Edge%20Art%20Layer%2010%20Page",
    "hist": {
-    "d7": 5.31,
-    "d14": 3.83,
+    "d3": 8.328,
+    "d7": 5.314,
+    "m7": 2.3,
+    "d14": 3.832,
+    "m14": 2.3,
+    "last": 8.328,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 4,
-    "last": 8.33,
-    "lts": 1798387200
+    "s14": 4,
+    "lts": 1798387200,
+    "fetched_at": "2026-12-28T01:24:14+08:00"
    }
   },
   {
@@ -13302,9 +15471,12 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mire%20Spike%20Art%20Layer%2011%20Page",
    "hist": {
+    "last": 3.079,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 0,
-    "last": 3.08,
+    "s14": 0,
     "lts": 1796706000
    }
   },
@@ -13323,11 +15495,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Layer%2011%20Page",
    "hist": {
+    "d3": 9.14,
     "d7": 9.14,
-    "d14": 6.65,
-    "v7": 1,
-    "v14": 3,
+    "m7": 9.14,
+    "d14": 6.647,
+    "m14": 9.131,
     "last": 9.14,
+    "v3": 1,
+    "v7": 1,
+    "s7": 1,
+    "v14": 3,
+    "s14": 3,
     "lts": 1798387200
    }
   },
@@ -13346,11 +15524,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mire%20Spike%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 2.62,
-    "d14": 3.28,
+    "d7": 2.619,
+    "m7": 2.619,
+    "d14": 3.285,
+    "m14": 2.619,
+    "last": 2.619,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 5,
-    "last": 2.62,
+    "s14": 4,
     "lts": 1797908400
    }
   },
@@ -13369,10 +15552,14 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mire%20Spike%20Art%20Layer%2012%20Page",
    "hist": {
-    "d14": 5.36,
+    "d14": 5.362,
+    "m14": 4.997,
+    "last": 7.989,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 3,
-    "last": 7.99,
+    "s14": 3,
     "lts": 1797757200
    }
   },
@@ -13391,10 +15578,14 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Moonlit%20Starweave",
    "hist": {
-    "d14": 9.0,
+    "d14": 8.998,
+    "m14": 8.998,
+    "last": 8.998,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 1,
-    "last": 9.0,
+    "s14": 1,
     "lts": 1797415200
    }
   },
@@ -13413,11 +15604,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Armor%20Art%20Layer%205%20Page",
    "hist": {
-    "d7": 29.98,
-    "d14": 29.98,
+    "d7": 29.977,
+    "m7": 29.977,
+    "d14": 29.977,
+    "m14": 29.977,
+    "last": 29.977,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 1,
-    "last": 29.98,
+    "s14": 1,
     "lts": 1798066800
    }
   },
@@ -13436,11 +15632,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Tempered%20Metal%20Art%20Layer%2011%20Page",
    "hist": {
-    "d7": 9.8,
+    "d3": 9.802,
+    "d7": 9.802,
+    "m7": 9.802,
     "d14": 5.79,
+    "m14": 5.34,
+    "last": 9.802,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 3,
-    "last": 9.8,
+    "s14": 3,
     "lts": 1798376400
    }
   },
@@ -13519,11 +15721,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Azure%20Tide%20Art%20Layer%209%20Page",
    "hist": {
+    "d3": 0.97,
     "d7": 0.97,
-    "d14": 0.98,
-    "v7": 3,
-    "v14": 4,
+    "m7": 1.009,
+    "d14": 0.977,
+    "m14": 1.0,
     "last": 1.02,
+    "v3": 3,
+    "v7": 3,
+    "s7": 2,
+    "v14": 4,
+    "s14": 3,
     "lts": 1798286400
    }
   },
@@ -13542,11 +15750,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Armor%20Art%20Layer%203%20Page",
    "hist": {
-    "d7": 9.0,
-    "d14": 9.0,
+    "d3": 15.003,
+    "d7": 9.001,
+    "m7": 2.999,
+    "d14": 9.001,
+    "m14": 2.999,
+    "last": 15.003,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 2,
-    "last": 15.0,
+    "s14": 2,
     "lts": 1798178400
    }
   },
@@ -13565,10 +15779,14 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%209%20Page",
    "hist": {
-    "d14": 1.85,
-    "v7": 0,
-    "v14": 8,
+    "d14": 1.855,
+    "m14": 2.0,
     "last": 2.0,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 8,
+    "s14": 3,
     "lts": 1797771600
    }
   },
@@ -13587,11 +15805,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Spirit%20Mastery%20Art%20Layer%2012%20Page",
    "hist": {
-    "d7": 4.82,
-    "d14": 5.69,
+    "d3": 5.281,
+    "d7": 4.824,
+    "m7": 4.368,
+    "d14": 5.686,
+    "m14": 4.368,
+    "last": 5.281,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 4,
-    "last": 5.28,
+    "s14": 4,
     "lts": 1798387200
    }
   },
@@ -13610,11 +15834,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Layer%208%20Page",
    "hist": {
-    "d7": 4.13,
-    "d14": 3.05,
+    "d3": 5.147,
+    "d7": 4.128,
+    "m7": 5.013,
+    "d14": 3.109,
+    "m14": 2.09,
+    "last": 5.281,
+    "v3": 2,
     "v7": 3,
-    "v14": 7,
-    "last": 5.28,
+    "s7": 3,
+    "v14": 6,
+    "s14": 6,
     "lts": 1798387200
    }
   },
@@ -13633,9 +15863,12 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Keen%20Strike%20Art%20Layer%2012%20Page",
    "hist": {
+    "last": 2.549,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 0,
-    "last": 2.55,
+    "s14": 0,
     "lts": 1795924800
    }
   },
@@ -13654,11 +15887,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Keen%20Strike%20Art%20Layer%208%20Page",
    "hist": {
-    "d7": 5.82,
-    "d14": 6.1,
+    "d3": 5.817,
+    "d7": 5.817,
+    "m7": 5.817,
+    "d14": 6.098,
+    "m14": 5.817,
+    "last": 5.817,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 3,
-    "last": 5.82,
+    "s14": 3,
     "lts": 1798326000
    }
   },
@@ -13692,11 +15931,16 @@
    "note": "防御 +15 / 占 5 丹元",
    "url": "https://steamcommunity.com/market/listings/3301840/Stone%20Soul%20Demon%20Pill%20-%20High",
    "hist": {
-    "d7": 15.88,
-    "d14": 16.51,
+    "d7": 15.876,
+    "m7": 15.993,
+    "d14": 16.506,
+    "m14": 15.993,
+    "last": 15.673,
+    "v3": 0,
     "v7": 5,
+    "s7": 3,
     "v14": 13,
-    "last": 15.67,
+    "s14": 6,
     "lts": 1798117200
    }
   },
@@ -13715,11 +15959,17 @@
    "note": "攻击 +5 / 占 5 丹元",
    "url": "https://steamcommunity.com/market/listings/3301840/Edge%20Soul%20Demon%20Pill%20-%20High",
    "hist": {
-    "d7": 14.65,
-    "d14": 15.83,
+    "d3": 7.011,
+    "d7": 14.648,
+    "m7": 14.998,
+    "d14": 15.831,
+    "m14": 14.998,
+    "last": 7.011,
+    "v3": 1,
     "v7": 10,
+    "s7": 4,
     "v14": 12,
-    "last": 7.01,
+    "s14": 5,
     "lts": 1798300800
    }
   },
@@ -13738,11 +15988,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Steadfast%20Heart%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 6.29,
-    "d14": 3.64,
+    "d3": 8.328,
+    "d7": 6.291,
+    "m7": 4.255,
+    "d14": 3.643,
+    "m14": 1.0,
+    "last": 8.328,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 4,
-    "last": 8.33,
+    "s14": 4,
     "lts": 1798387200
    }
   },
@@ -13762,10 +16018,15 @@
    "url": "https://steamcommunity.com/market/listings/3301840/Blazing%20Earth%20Art%20Layer%2011%20Page",
    "hist": {
     "d7": 5.17,
+    "m7": 5.17,
     "d14": 5.17,
-    "v7": 1,
-    "v14": 1,
+    "m14": 5.17,
     "last": 5.17,
+    "v3": 0,
+    "v7": 1,
+    "s7": 1,
+    "v14": 1,
+    "s14": 1,
     "lts": 1798038000
    }
   },
@@ -13784,11 +16045,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Mountain%20Ward%20Art%20Layer%2010%20Page",
    "hist": {
-    "d7": 0.38,
-    "d14": 0.88,
-    "v7": 2,
-    "v14": 9,
+    "d7": 0.385,
+    "m7": 0.22,
+    "d14": 0.882,
+    "m14": 1.03,
     "last": 0.55,
+    "v3": 0,
+    "v7": 2,
+    "s7": 1,
+    "v14": 9,
+    "s14": 6,
     "lts": 1798117200
    }
   },
@@ -13822,9 +16088,12 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Illusion%20Break%20Art%20Layer%2012%20Page",
    "hist": {
+    "last": 2.199,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 0,
-    "last": 2.2,
+    "s14": 0,
     "lts": 1796713200
    }
   },
@@ -13843,9 +16112,12 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Layer%2012%20Page",
    "hist": {
-    "v7": 0,
-    "v14": 0,
     "last": 2.39,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 0,
+    "s14": 0,
     "lts": 1796659200
    }
   },
@@ -13864,11 +16136,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Still%20Mind%20Art%20Layer%209%20Page",
    "hist": {
-    "d7": 3.86,
-    "d14": 3.23,
+    "d3": 3.859,
+    "d7": 3.859,
+    "m7": 3.859,
+    "d14": 3.226,
+    "m14": 2.91,
+    "last": 3.859,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 3,
-    "last": 3.86,
+    "s14": 3,
     "lts": 1798387200
    }
   },
@@ -13917,10 +16195,14 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Solar%20Dragon%20Lord",
    "hist": {
-    "d14": 19.0,
+    "d14": 18.998,
+    "m14": 14.998,
+    "last": 22.997,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 2,
-    "last": 23.0,
+    "s14": 1,
     "lts": 1797498000
    }
   },
@@ -13939,11 +16221,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/JiuxiaoXuanyi",
    "hist": {
-    "d7": 34.98,
-    "d14": 25.98,
+    "d7": 34.984,
+    "m7": 34.984,
+    "d14": 25.984,
+    "m14": 22.998,
+    "last": 34.984,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 3,
-    "last": 34.98,
+    "s14": 3,
     "lts": 1797908400
    }
   },
@@ -13977,11 +16264,17 @@
    "note": "本命法宝升级材料",
    "url": "https://steamcommunity.com/market/listings/3301840/Void%20Spirit%20Crystal",
    "hist": {
-    "d7": 43.54,
-    "d14": 48.61,
+    "d3": 37.208,
+    "d7": 43.536,
+    "m7": 42.696,
+    "d14": 48.608,
+    "m14": 49.974,
+    "last": 33.987,
+    "v3": 7,
     "v7": 18,
+    "s7": 6,
     "v14": 38,
-    "last": 33.99,
+    "s14": 11,
     "lts": 1798376400
    }
   },
@@ -14000,11 +16293,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/TaichuHuanshang",
    "hist": {
-    "d7": 21.5,
-    "d14": 21.5,
+    "d3": 27.005,
+    "d7": 21.499,
+    "m7": 15.993,
+    "d14": 21.499,
+    "m14": 15.993,
+    "last": 27.005,
+    "v3": 1,
     "v7": 2,
+    "s7": 2,
     "v14": 2,
-    "last": 27.01,
+    "s14": 2,
     "lts": 1798243200
    }
   },
@@ -14023,10 +16322,14 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Molten%20Star%20Art%20Layer%2012%20Page",
    "hist": {
-    "d14": 4.97,
+    "d14": 4.974,
+    "m14": 6.24,
+    "last": 6.249,
+    "v3": 0,
     "v7": 0,
+    "s7": 0,
     "v14": 3,
-    "last": 6.25,
+    "s14": 2,
     "lts": 1797760800
    }
   },
@@ -14045,11 +16348,17 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Luminous%20Dragon%20Maiden",
    "hist": {
-    "d7": 21.4,
-    "d14": 22.79,
+    "d3": 21.404,
+    "d7": 21.404,
+    "m7": 21.404,
+    "d14": 22.793,
+    "m14": 21.404,
+    "last": 21.404,
+    "v3": 1,
     "v7": 1,
+    "s7": 1,
     "v14": 3,
-    "last": 21.4,
+    "s14": 3,
     "lts": 1798362000
    }
   },
@@ -14098,11 +16407,16 @@
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Gale%20Art%20Layer%2012%20Page",
    "hist": {
-    "d7": 6.64,
-    "d14": 9.21,
+    "d7": 6.637,
+    "m7": 6.637,
+    "d14": 9.209,
+    "m14": 9.849,
+    "last": 6.637,
+    "v3": 0,
     "v7": 1,
+    "s7": 1,
     "v14": 5,
-    "last": 6.64,
+    "s14": 3,
     "lts": 1798084800
    }
   }

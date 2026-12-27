@@ -279,10 +279,17 @@ def attach_history(rows, summary):
         if not isinstance(hs, dict):
             continue
         compact = {}
-        for src, dst in (("d7", "d7"), ("d14", "d14"), ("v7", "v7"), ("v14", "v14"), ("last", "last"), ("lts", "lts")):
+        price_keys = ("d3", "d7", "m7", "d14", "m14", "last")
+        for src in price_keys:
             val = hs.get(src)
             if val is not None:
-                compact[dst] = round(val, 2) if src in ("d7", "d14", "last") else int(val)
+                compact[src] = round(float(val), 3)
+        for src in ("v3", "v7", "s7", "v14", "s14", "lts"):
+            val = hs.get(src)
+            if val is not None:
+                compact[src] = int(val)
+        if hs.get("fetched_at"):
+            compact["fetched_at"] = str(hs["fetched_at"])
         if compact:
             row["hist"] = compact
             attached += 1
