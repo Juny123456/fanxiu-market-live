@@ -1,0 +1,29 @@
+name: sync-market-robust
+on:
+  push:
+    paths:
+      - .github/workflows/sync-market-robust.yml
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download updated files
+        run: |
+          curl -fsSL "https://aka.doubaocdn.com/s/kXRyIXoLt9" -o history.py
+          curl -fsSL "https://aka.doubaocdn.com/s/EWVhVrS1yy" -o scan.py
+          curl -fsSL "https://aka.doubaocdn.com/s/2krIJUcPvR" -o template.html
+          curl -fsSL "https://aka.doubaocdn.com/s/ip08wgNjzK" -o README.md
+          curl -fsSL "https://aka.doubaocdn.com/s/d7gWWFd0dM" -o data.json
+          curl -fsSL "https://aka.doubaocdn.com/s/JwUmhmdLOA" -o history_summary.json
+          curl -fsSL "https://aka.doubaocdn.com/s/0NWTPX5OJx" -o index.html
+          python3 -m py_compile history.py scan.py
+      - name: Commit files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history.py scan.py template.html README.md data.json history_summary.json index.html
+          git commit -m "fix: robust market history median and sample thresholds"
+          git push
