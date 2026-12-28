@@ -148,7 +148,7 @@ def fetch_all_items(client, max_pages=30, page_size=100):
             desc = r.get("asset_description") or {}
             h = str(r.get("strHash") or desc.get("market_hash_name") or "").strip()
             usd = parse_money(r.get("strMinSellSubtotal"))
-            if not h or usd is None:
+            if not h or usd is None or usd <= 0:
                 continue
             prev = items.get(h)
             if prev is None or usd < prev["price_usd"]:
@@ -279,15 +279,18 @@ def attach_history(rows, summary):
         if not isinstance(hs, dict):
             continue
         compact = {}
-        price_keys = ("d3", "d7", "m7", "d14", "m14", "last")
+        price_keys = ("d3", "d7", "m7", "d14", "m14", "d30", "m30", "lo30", "hi30", "last")
         for src in price_keys:
             val = hs.get(src)
             if val is not None:
                 compact[src] = round(float(val), 3)
-        for src in ("v3", "v7", "s7", "v14", "s14", "lts"):
+        for src in ("v3", "v7", "s7", "v14", "s14", "v30", "s30", "lts"):
             val = hs.get(src)
             if val is not None:
                 compact[src] = int(val)
+        series = hs.get("series30")
+        if isinstance(series, list) and series:
+            compact["series30"] = [[int(p[0]), round(float(p[1]), 3)] for p in series if isinstance(p, list) and len(p) >= 2]
         if hs.get("fetched_at"):
             compact["fetched_at"] = str(hs["fetched_at"])
         if compact:
@@ -318,7 +321,26 @@ def main():
     ap.add_argument("--retries", type=int, default=int(os.environ.get("STEAM_RETRIES", "4")))
     ap.add_argument("--retry-base", type=int, default=int(os.environ.get("STEAM_RETRY_BASE", "15")))
     ap.add_argument("--history-summary", default=str(HERE / "history_summary.json"))
+    ap.add_argument("--html-only", action="store_true",
+                    help="不请求 Steam，读取现有 data.json 并按当前模板/历史摘要重新渲染 index.html（离线重建用）")
     args = ap.parse_args()
+
+    out_path = Path(args.out)
+    if args.html_only:
+        # 离线重建：不访问 Steam；沿用现有挂单快照，只把最新历史摘要并入并重渲染页面。
+        data = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else {"items": []}
+        rows = [r for r in (data.get("items") or []) if isinstance(r, dict) and (r.get("price") or 0) > 0]
+        history_summary = load_history_summary(args.history_summary)
+        attach_history(rows, history_summary)
+        data["items"] = rows
+        data["history_generated_at"] = history_summary.get("generated_at", data.get("history_generated_at", ""))
+        atomic_write(out_path, json.dumps(data, ensure_ascii=False, indent=1))
+        template_path = Path(args.template)
+        if template_path.exists():
+            html_text = render_html(template_path.read_text(encoding="utf-8"), data)
+            atomic_write(args.html, html_text)
+        print(f"[离线重建] 共 {len(rows)} 件，已重渲染 {args.html}", flush=True)
+        return 0
 
     t0 = time.time()
     client = SteamClient(retries=args.retries, retry_base=args.retry_base)
@@ -343,7 +365,6 @@ def main():
         "history_covered": hist_count,
         "items": rows,
     }
-    out_path = Path(args.out)
     # 先完成全部抓取和渲染，再原子替换；抓取失败时不会留下半截或空的数据。
     atomic_write(out_path, json.dumps(data, ensure_ascii=False, indent=1))
 
