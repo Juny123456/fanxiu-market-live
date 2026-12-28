@@ -30,6 +30,11 @@ jobs:
       - name: Checkout main
         uses: actions/checkout@v4
 
+      - name: Echo run context
+        run: |
+          echo "[watchdog] event=${{ github.event_name }} ref=${{ github.ref }} sha=${{ github.sha }}"
+          echo "[watchdog] time=$(TZ=Asia/Shanghai date -Iseconds)"
+
       - name: Check freshness and dispatch stale workflows
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -40,7 +45,7 @@ jobs:
           HISTORY_STALE_MIN: "120"
           # 冷却：补发后一段时间内不再重复触发，避免同一过期快照在 watchdog 每 20 分钟一轮时反复堆叠排队。
           SCAN_COOLDOWN_MIN: "60"
-          HISTORY_COOLDOWN_MIN: "90"
+          HIST_COOLDOWN_MIN: "90"
         run: |
           echo "[watchdog] repo=${REPO:-<unset>} token=${{ secrets.GITHUB_TOKEN != '' && 'present' || 'missing' }}"
           python3 watchdog_check.py
@@ -56,17 +61,25 @@ jobs:
           git add watchdog_state.json
           if git diff --cached --quiet; then
             echo "No watchdog state changes"
-            exit 0
+          else
+            cat watchdog_state.json
+            git commit -m "watchdog: state $(TZ=Asia/Shanghai date +'%F %H:%M')"
+            pushed=0
+            for i in 1 2 3 4 5; do
+              git pull --rebase origin main || { git rebase --abort 2>/dev/null || true; sleep 2; continue; }
+              if git push; then pushed=1; break; fi
+              sleep 2
+            done
+            if [ "$pushed" != "1" ]; then
+              echo "push failed after retries" >&2
+              exit 1
+            fi
           fi
-          cat watchdog_state.json
-          git commit -m "watchdog: state $(TZ=Asia/Shanghai date +'%F %H:%M')"
-          pushed=0
-          for i in 1 2 3 4 5; do
-            git pull --rebase origin main || { git rebase --abort 2>/dev/null || true; sleep 2; continue; }
-            if git push; then pushed=1; break; fi
-            sleep 2
-          done
-          if [ "$pushed" != "1" ]; then
-            echo "push failed after retries" >&2
-            exit 1
-          fi
+
+      - name: Upload watchdog state backup
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: watchdog-state
+          path: watchdog_state.json
+          if-no-files-found: ignore
