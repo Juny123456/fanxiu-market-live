@@ -113,6 +113,13 @@
   .tag.low { color: var(--green); border-color: rgba(111,211,155,.45); background: rgba(111,211,155,.08); }
   .tag.high { color: var(--red); border-color: rgba(255,138,138,.4); }
   .tag.warn { color: var(--gold); border-color: rgba(232,185,106,.35); }
+  .tag.cheap { color: var(--green); border-color: rgba(111,211,155,.4); }
+  .tag.pricey { color: var(--red); border-color: rgba(255,138,138,.3); }
+  .tag.freshlow { color: var(--gold); border-color: rgba(232,185,106,.55); background: rgba(232,185,106,.1); }
+  .spark { display: block; margin-top: 3px; }
+  .liq { display: block; color: var(--muted); font-size: 11px; }
+  .liq.live { color: var(--green); }
+  .liq.stale-liq { color: var(--red); }
   td.note { color: var(--muted); font-size: 12px; }
   .empty { padding: 30px; text-align: center; color: var(--muted); }
   footer { color: var(--muted); font-size: 12px; margin-top: 14px; line-height: 1.7; }
@@ -192,8 +199,8 @@
             <th>物品</th>
             <th class="cat">分类</th>
             <th>最低价</th>
-            <th>近7日成交价</th>
-            <th>在售</th>
+            <th>成交价 / 30日走势</th>
+            <th>在售 / 流动性</th>
             <th>性价比 / 备注</th>
           </tr>
         </thead>
@@ -204,10 +211,11 @@
   </div>
 
   <footer>
-    数据来自 Steam 社区市场公开挂单（appid 3301840），挂单每 30 分钟自动扫描一次；同一物品可能有多个卖家，按最低挂单价计。历史成交每日分批自动刷新；表中“稳健价”取近 7 日成交量加权中位价（不足 2 笔时回退 14 日中位价），排除单笔异常成交干扰；只有 14 日成交 ≥5 笔且 7 日 ≥2 个成交日才标折价/溢价，样本不足统一标“样本少”。<br>
+    数据来自 Steam 社区市场公开挂单（appid 3301840），挂单每 30 分钟自动扫描一次；同一物品可能有多个卖家，按最低挂单价计。历史成交每小时小批轮换刷新；表中“稳健价”取近 7 日成交量加权中位价（不足 2 笔时回退 14 日中位价），排除单笔异常成交干扰；只有 14 日成交 ≥5 笔且 7 日 ≥2 个成交日才标折价/溢价，样本不足统一标“样本少”。<br>
     未登录的 Steam 接口以美元计价，页面按 $1 ≈ ¥6.71 折算人民币，实际人民币结算价可能有几分钱差异。
     妖丹折算：锋魄低阶 +1 攻击、高阶 +5 攻击；岩魄低阶 +3 防御、高阶 +15 防御；血魄低阶 +12 生命、高阶 +60 生命。<br>
     <b>新功能：</b>☆ 可把物品加入本机关注清单并设目标价，现价 ≤ 目标价时在清单和表格中高亮；关注面板可开启“桌面通知”（需授权，页面保持打开时可后台提醒，同一物品同一目标价每天只提醒一次，关闭页面后不会推送；行情每 5 分钟尝试从 GitHub 拉一次最新快照）。“转卖净利”只做数学参考：按 7 日稳健价 ×（1 − 转卖费率）− 当前最低价，未计成交等待、税率差异与价格下跌风险，自用只看“稳健折价”即可。所有关注数据只存在本浏览器 localStorage，不会上传。<br>
+    <b>30 日信号：</b>“30日低位/高位”分位按近 30 日成交日均价估算当前价相对位置（≥75% 为低位、≤25% 为高位）；“30日新低”表示现价 ≤ 近 30 日成交日均价低点；“流动性”按在售挂单数 ÷ 7 日成交量判断（≤0.5 成交活跃、≥3 有价无市）。以上信号需 30 日成交 ≥5 笔且 ≥3 个成交日（流动性另需 7 日成交 ≥5 笔），样本不足则不显示；迷你折线为近 30 日成交日均价走势。<br>
     <a id="steamlink" href="https://steamcommunity.com/market/search?appid=3301840&l=schinese&sort_column=price&sort_dir=asc" target="_blank" rel="noopener">在 Steam 市场打开凡修</a>
   </footer>
 </div>
@@ -244,6 +252,11 @@
     }
     return null;
   }
+  // 精确名优先；找不到时再按关键词包含匹配，避免 parts 为空时误取列表第一项。
+  function findByName(parts, exact) {
+    for (var i = 0; i < items.length; i++) if (exact && items[i].name === exact) return items[i];
+    return itemByName(parts, null);
+  }
   function card(title, it, fallbackNote) {
     var price = it ? yuan(it) : '—';
     var stock = it ? ('在售 <b>' + it.listings + '</b>') : '当前未上架';
@@ -255,7 +268,7 @@
   function renderCards() {
     var low = itemByName(['锋魄妖丹', '低阶']);
     var high = itemByName(['锋魄妖丹', '高阶']);
-    var crystal = itemByName([], '虚天灵晶') || itemByName(['虚天灵晶']);
+    var crystal = findByName(['虚天灵晶'], '虚天灵晶');
     document.getElementById('cards').innerHTML =
       card('锋魄妖丹·低阶', low, '攻击 +1 / 1 丹元') +
       card('锋魄妖丹·高阶', high, '攻击 +5 / 5 丹元') +
@@ -312,6 +325,71 @@
     var net = a.fair * (1 - state.fee / 100);
     var profit = net - Number(it.price);
     return { net: net, profit: profit, pct: net > 0 ? profit / net : null };
+  }
+
+  // —— 近 30 日成交信号：样本不足一律返回 null，页面显示“—”，不做误导判断 ——
+  function series30(it) {
+    var h = it && it.hist;
+    var s = h && h.series30;
+    return Array.isArray(s) ? s.filter(function (p) { return Array.isArray(p) && p.length >= 2 && Number(p[1]) > 0; }) : [];
+  }
+  // 分位：当前价低于近 30 日多少比例的成交日均价；0=最贵，100=最便宜。
+  function pct30(it) {
+    var h = it && it.hist, s = series30(it);
+    if (!h || s.length < 5 || (h.v30 || 0) < 5) return null;
+    var cur = Number(it.price);
+    if (!(cur > 0)) return null;
+    var above = 0;
+    s.forEach(function (p) { if (Number(p[1]) >= cur) above++; });
+    return Math.round(above / s.length * 100);
+  }
+  function seriesMin(it) {
+    var s = series30(it);
+    if (!s.length) return null;
+    return Math.min.apply(null, s.map(function (p) { return Number(p[1]); }));
+  }
+  function seriesMax(it) {
+    var s = series30(it);
+    if (!s.length) return null;
+    return Math.max.apply(null, s.map(function (p) { return Number(p[1]); }));
+  }
+  // 30 日新低：当前价 ≤ 近 30 日成交日均价的最低值（与分位同一口径，避免标签自相矛盾）。
+  function newLow30(it) {
+    var h = it && it.hist;
+    var cur = Number(it.price);
+    var lo = seriesMin(it);
+    if (!h || !(cur > 0) || lo == null || (h.v30 || 0) < 5 || (h.s30 || 0) < 3) return false;
+    return cur <= lo;
+  }
+  // 流动性：7 日成交量 vs 当前在售挂单数；v7<5 视为样本不足。
+  function liquidity(it) {
+    var h = it && it.hist;
+    var v7 = h ? (h.v7 || 0) : 0;
+    var listings = Number(it.listings || 0);
+    if (v7 < 5) return null;
+    if (listings <= 0) return { label: '无挂单', cls: '', tip: '7日成交 ' + v7 + ' 笔，但当前无在售挂单' };
+    var ratio = listings / v7;
+    if (ratio <= 0.5) return { label: '成交活跃', cls: 'live', ratio: ratio, tip: '在售 ' + listings + ' 件 / 7日成交 ' + v7 + ' 笔（比值 ' + ratio.toFixed(2) + '）' };
+    if (ratio >= 3) return { label: '有价无市', cls: 'stale-liq', ratio: ratio, tip: '在售 ' + listings + ' 件 / 7日成交 ' + v7 + ' 笔（比值 ' + ratio.toFixed(2) + '），挂单相对成交偏多' };
+    return { label: '一般', cls: '', ratio: ratio, tip: '在售 ' + listings + ' 件 / 7日成交 ' + v7 + ' 笔（比值 ' + ratio.toFixed(2) + '）' };
+  }
+  function sparklineSVG(s) {
+    if (!s || s.length < 3) return '';
+    var w = 64, hgt = 18, pad = 2;
+    var vals = s.map(function (p) { return Number(p[1]); });
+    var min = Math.min.apply(null, vals), max = Math.max.apply(null, vals);
+    var span = max - min || 1;
+    var step = (w - pad * 2) / (s.length - 1);
+    var pts = s.map(function (p, i) {
+      var x = pad + i * step;
+      var y = pad + (hgt - pad * 2) * (1 - (Number(p[1]) - min) / span);
+      return x.toFixed(1) + ',' + y.toFixed(1);
+    });
+    var last = pts[pts.length - 1].split(',');
+    var color = vals[vals.length - 1] >= vals[0] ? '#6fd39b' : '#ff8a8a';
+    return '<svg class="spark" width="' + w + '" height="' + hgt + '" viewBox="0 0 ' + w + ' ' + hgt + '" aria-hidden="true">' +
+      '<polyline fill="none" stroke="#9c7a41" stroke-width="1.2" points="' + pts.join(' ') + '"/>' +
+      '<circle cx="' + last[0] + '" cy="' + last[1] + '" r="1.6" fill="' + color + '"/></svg>';
   }
   function isWatched(it) { return !!(it && state.watch && state.watch[it.name]); }
   function watchHit(it) {
@@ -410,6 +488,22 @@
     var tip = '按稳健价 ¥' + histFair(it).fair.toFixed(2) + ' × (1−' + state.fee + '%) = 到手 ¥' + n.net.toFixed(2) + '，减当前最低价 ¥' + Number(it.price).toFixed(2) + '；未计成交等待与波动';
     return '<span class="tag ' + cls + '" title="' + esc(tip) + '">转卖 ' + (n.profit >= 0 ? '+' : '−') + '¥' + Math.abs(n.profit).toFixed(2) + pct + '</span>';
   }
+  function signalBadges(it) {
+    var out = [];
+    var p = pct30(it);
+    if (p != null) {
+      // pct 越高 = 比越多成交日便宜 → 低位；pct 越低 = 偏贵 → 高位。
+      var cls = p >= 75 ? 'cheap' : (p <= 25 ? 'pricey' : '');
+      var label = p >= 75 ? '30日低位' : (p <= 25 ? '30日高位' : '30日中位');
+      var tip = '当前价比近30日 ' + p + '% 的成交日均价还低（比 ' + (100 - p) + '% 的成交日便宜）；样本：30日成交 ' + (it.hist.v30 || 0) + ' 笔';
+      out.push('<span class="tag ' + cls + '" title="' + esc(tip) + '">' + label + ' ' + p + '%</span>');
+    }
+    if (newLow30(it)) {
+      var lo = seriesMin(it);
+      out.push('<span class="tag freshlow" title="当前最低价 ≤ 近30日成交日均价低点 ¥' + Number(lo).toFixed(2) + '；30日成交 ' + (it.hist.v30 || 0) + ' 笔 / ' + (it.hist.s30 || 0) + ' 天">30日新低</span>');
+    }
+    return out.join('');
+  }
   function histCell(it) {
     var h = it.hist;
     if (!h || (h.m7 == null && h.d7 == null)) return '<td class="hist">—</td>';
@@ -420,7 +514,15 @@
       '；7日成交 ' + (h.v7 || 0) + ' 笔/' + (h.s7 || 0) + '天；14日成交 ' + (h.v14 || 0) + ' 笔' +
       (dt ? '；末笔 ' + dt : '');
     return '<td class="hist" title="' + esc(tip) + '"><span class="hv">¥' + Number(main).toFixed(2) + '</span>' +
-      '<span class="sub">均' + avg + ' · 7日' + (h.v7 || 0) + '笔 / 14日' + (h.v14 || 0) + '笔</span></td>';
+      '<span class="sub">均' + avg + ' · 7日' + (h.v7 || 0) + '笔 / 14日' + (h.v14 || 0) + '笔</span>' +
+      sparklineSVG(series30(it)) + '</td>';
+  }
+  function liqCell(it) {
+    var listings = it.listings == null ? '—' : it.listings;
+    var lq = liquidity(it);
+    if (!lq) return '<td class="num">' + listings + '</td>';
+    return '<td class="num" title="' + esc(lq.tip) + '">' + listings +
+      '<span class="liq ' + lq.cls + '">' + esc(lq.label) + '</span></td>';
   }
   var LS_NOTIFY = 'fanxiu_notify_v1', LS_NOTIFY_SEEN = 'fanxiu_notify_seen_v1';
   function notifySupported() { return typeof window.Notification === 'function'; }
@@ -555,11 +657,11 @@
         '<a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.name) + '</a>' +
         (it.unit && it.unit !== '—' ? '<span class="tag">' + esc(it.unit) + '</span>' : '') +
         (hit ? '<span class="tag hit" title="当前最低价 ≤ 关注目标价 ¥' + w.target + '">目标价命中</span>' : '') +
-        histBadge(it) + '</td>' +
+        histBadge(it) + signalBadges(it) + '</td>' +
         '<td class="cat">' + esc(it.category) + '</td>' +
         '<td class="price">' + yuan(it) + '</td>' +
         histCell(it) +
-        '<td class="num">' + (it.listings == null ? '—' : it.listings) + '</td>' +
+        liqCell(it) +
         '<td class="note">' + esc(note.join(' · ') || '—') + netBadge(it) + '</td>' +
         '</tr>';
     }).join('');
@@ -635,12 +737,14 @@
   $('csv').addEventListener('click', function () {
     var rows = filtered();
     var quote = function (v) { return '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"'; };
-    var lines = ['物品,分类,最低价(元),7日均价(元),7日加权中位(元),稳健价(元),稳健折价(%),转卖费率(%),转卖到手(元),转卖净利(元),转卖净利(%),7日成交量(笔),7日成交天数,14日均价(元),14日成交量(笔),末笔成交(元),末笔日期,样本充足,在售数量,折算,关注目标价,目标价状态,备注,市场链接'];
+    var lines = ['物品,分类,最低价(元),7日均价(元),7日加权中位(元),稳健价(元),稳健折价(%),转卖费率(%),转卖到手(元),转卖净利(元),转卖净利(%),7日成交量(笔),7日成交天数,14日均价(元),14日成交量(笔),末笔成交(元),末笔日期,样本充足,在售数量,30日分位(%),30日新低,流动性,30日最低(元),30日最高(元),折算,关注目标价,目标价状态,备注,市场链接'];
     rows.forEach(function (it) {
       var h = it.hist || {}, a = histFair(it), n = netInfo(it), w = state.watch[it.name];
       var pct = a.reliable ? (a.discount * 100).toFixed(1) + '%' : '';
       var dt = h.lts ? new Date(h.lts * 1000).toLocaleDateString('zh-CN') : '';
       var wState = !w ? '' : (w.target == null ? '已关注/未设目标' : (watchHit(it) ? '命中' : '未命中'));
+      var p30 = pct30(it);
+      var lq = liquidity(it);
       lines.push([it.name, it.category, Number(it.price).toFixed(2),
         h.d7 != null ? Number(h.d7).toFixed(2) : '', h.m7 != null ? Number(h.m7).toFixed(2) : '',
         a.fair != null ? Number(a.fair).toFixed(2) : '', pct,
@@ -648,7 +752,9 @@
         h.v7 != null ? h.v7 : '', h.s7 != null ? h.s7 : '',
         h.d14 != null ? Number(h.d14).toFixed(2) : '', h.v14 != null ? h.v14 : '',
         h.last != null ? Number(h.last).toFixed(2) : '', dt, a.reliable ? '是' : '否',
-        it.listings, it.unit, w && w.target != null ? w.target.toFixed(2) : '', wState, it.note, it.url].map(quote).join(','));
+        it.listings, p30 != null ? p30 + '%' : '', newLow30(it) ? '是' : '', lq ? lq.label : '',
+        seriesMin(it) != null ? Number(seriesMin(it)).toFixed(2) : '', seriesMax(it) != null ? Number(seriesMax(it)).toFixed(2) : '',
+        it.unit, w && w.target != null ? w.target.toFixed(2) : '', wState, it.note, it.url].map(quote).join(','));
     });
     var blob = new Blob(['\ufeff' + lines.join('\n')], { type: 'text/csv;charset=utf-8' });
     var a = document.createElement('a');
