@@ -8,13 +8,13 @@ on:
       - "history.py"
       - ".github/workflows/history.yml"
   schedule:
-    # 北京时间每天 03:23 / 05:23 / 08:23 / 12:23 各刷 12 项。
-    # Steam 历史接口连续请求容易 429，所以小批量、4.5 秒间隔分时跑；
-    # 不在同一任务里再扫全市场，页面由随后的 scan.yml 自动并入新历史摘要。
+    # 调度均为 UTC（GitHub Actions cron 不支持时区）。
+    # 优先批次（北京时间 03:23 / 05:23 = UTC 19:23 / 21:23）：刷主号在练功法/被动。
     - cron: "23 19 * * *"
     - cron: "23 21 * * *"
-    - cron: "23 0 * * *"
-    - cron: "23 4 * * *"
+    # 轮换批次：每小时第 43 分（UTC）跑一小批，--exclude-priority 按最久未刷新轮换其余条目。
+    # 小批量 + 4.5s 间隔防 Steam 429；并发组保证同一时间只有一批历史刷新在跑。
+    - cron: "43 * * * *"
 
 permissions:
   contents: write
@@ -45,11 +45,11 @@ jobs:
           set -o pipefail
           hour=$(TZ=Asia/Shanghai date +%H)
           case "$hour" in
-            03|05) mode="--priority" ;;
-            *) mode="--exclude-priority" ;;
+            03|05) mode="--priority"; limit=16 ;;
+            *) mode="--exclude-priority"; limit=10 ;;
           esac
-          echo "history batch mode=$mode (Beijing hour=$hour)"
-          python3 history.py $mode --stale-first --limit 12 --delay 4.5 --retries 1 2>&1 | tee history_run.log
+          echo "history batch mode=$mode limit=$limit (Beijing hour=$hour)"
+          python3 history.py $mode --stale-first --limit $limit --delay 4.5 --retries 1 2>&1 | tee history_run.log
 
       - name: Upload history log
         if: always()

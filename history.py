@@ -194,6 +194,21 @@ def summarize(unified: dict, rate: float, data: dict) -> dict:
         avg7, vol7, med7, days7 = window(7)
         avg14, vol14, med14, days14 = window(14)
         avg30, vol30, med30, days30 = window(30)
+
+        # 近 30 日按成交日聚合的成交量加权均价序列（人民币），供页面画迷你折线与分位；
+        # 只保留有成交的日子，最多 30 个点。序列为空时页面不展示对应信号。
+        cut30 = ref_ts - 30 * DAY
+        chosen30 = [(ts, usd, p) for ts, usd, p in prices if ts >= cut30 and p > 0]
+        by_day = {}
+        for ts, usd, purchases in chosen30:
+            bucket = by_day.setdefault(ts // DAY, [0.0, 0])
+            bucket[0] += usd * purchases
+            bucket[1] += purchases
+        series30 = [[day, round(wv / vol * rate, 4)] for day, (wv, vol) in sorted(by_day.items()) if vol > 0]
+        series30 = series30[-30:]
+        lo30 = round(min(u for _, u, _ in chosen30) * rate, 4) if chosen30 else None
+        hi30 = round(max(u for _, u, _ in chosen30) * rate, 4) if chosen30 else None
+
         last_ts, last_usd, _ = prices[-1]
         cur = by_hash.get(h)
         rows[h] = {
@@ -202,6 +217,8 @@ def summarize(unified: dict, rate: float, data: dict) -> dict:
             "d7": avg7, "v7": vol7, "m7": med7, "s7": days7,
             "d14": avg14, "v14": vol14, "m14": med14, "s14": days14,
             "d30": avg30, "v30": vol30, "m30": med30, "s30": days30,
+            "series30": series30,
+            "lo30": lo30, "hi30": hi30,
             "last": round(last_usd * rate, 4),
             "lts": last_ts,
             "days": len({ts // DAY for ts, _, _ in prices}),
@@ -210,7 +227,7 @@ def summarize(unified: dict, rate: float, data: dict) -> dict:
     return {
         "generated_at": now_bj(),
         "rate": rate,
-        "window_note": "窗口以生成时间为终点；d=成交量加权均价，m=成交量加权中位价，s=有成交天数；v=成交量（笔数）",
+        "window_note": "窗口以生成时间为终点；d=成交量加权均价，m=成交量加权中位价，s=有成交天数；v=成交量（笔数）；series30=近30日成交日加权均价序列，lo30/hi30=30日成交中位价最低/最高",
         "items": rows,
     }
 
