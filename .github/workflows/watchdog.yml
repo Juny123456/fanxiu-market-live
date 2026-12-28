@@ -1,0 +1,67 @@
+name: market-data-watchdog
+
+# 兜底看门狗：免费仓库的 schedule cron 本身可能漏排或排队延迟，watchdog 不按“整点 tick”
+# 而是按“数据新鲜度”判断——data.json / 历史摘要超过阈值没更新，就用内置 GITHUB_TOKEN
+# workflow_dispatch 补发触发 scan.yml / history.yml。
+#
+# 生效前提：本文件被推送到 main 分支后才会被 Actions 调度；手动 “Run workflow” 也可自测。
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 每 20 分钟自查一次（UTC；Actions cron 不支持时区）。
+    - cron: "*/20 * * * *"
+
+permissions:
+  # actions: write：允许内置 GITHUB_TOKEN 调 workflow_dispatch 补发其它工作流；
+  # contents: write：写入 watchdog_state.json（补发冷却记录，避免重复堆叠触发）。
+  actions: write
+  contents: write
+
+concurrency:
+  group: fanxiu-market-watchdog
+  cancel-in-progress: false
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Check freshness and dispatch stale workflows
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          # 挂单：正常 30 分钟一轮，超过 75 分钟（约漏 2 班）视为过期。
+          SCAN_STALE_MIN: "75"
+          # 历史摘要：正常每小时一批，超过 120 分钟（约漏 2 批）视为过期。
+          HISTORY_STALE_MIN: "120"
+          # 冷却：补发后一段时间内不再重复触发，避免同一过期快照在 watchdog 每 20 分钟一轮时反复堆叠排队。
+          SCAN_COOLDOWN_MIN: "60"
+          HISTORY_COOLDOWN_MIN: "90"
+        run: python3 watchdog_check.py
+
+      - name: Commit watchdog state
+        if: always()
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add watchdog_state.json
+          if git diff --cached --quiet; then
+            echo "No watchdog state changes"
+            exit 0
+          fi
+          git commit -m "watchdog: state $(TZ=Asia/Shanghai date +'%F %H:%M')"
+          pushed=0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || { git rebase --abort 2>/dev/null || true; sleep 2; continue; }
+            if git push; then pushed=1; break; fi
+            sleep 2
+          done
+          if [ "$pushed" != "1" ]; then
+            echo "push failed after retries" >&2
+            exit 1
+          fi
