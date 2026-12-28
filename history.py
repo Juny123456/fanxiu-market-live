@@ -206,8 +206,10 @@ def summarize(unified: dict, rate: float, data: dict) -> dict:
             bucket[1] += purchases
         series30 = [[day, round(wv / vol * rate, 4)] for day, (wv, vol) in sorted(by_day.items()) if vol > 0]
         series30 = series30[-30:]
-        lo30 = round(min(u for _, u, _ in chosen30) * rate, 4) if chosen30 else None
-        hi30 = round(max(u for _, u, _ in chosen30) * rate, 4) if chosen30 else None
+        # lo30/hi30 与页面 seriesMin/seriesMax 同一口径：近 30 日成交日加权均价的最低/最高，
+        # 不再取逐笔成交价极值（单笔异常低价会把低点压得过低，与「新低」标签自相矛盾）。
+        lo30 = round(min(u for _, u in series30), 4) if series30 else None
+        hi30 = round(max(u for _, u in series30), 4) if series30 else None
 
         last_ts, last_usd, _ = prices[-1]
         cur = by_hash.get(h)
@@ -227,7 +229,7 @@ def summarize(unified: dict, rate: float, data: dict) -> dict:
     return {
         "generated_at": now_bj(),
         "rate": rate,
-        "window_note": "窗口以生成时间为终点；d=成交量加权均价，m=成交量加权中位价，s=有成交天数；v=成交量（笔数）；series30=近30日成交日加权均价序列，lo30/hi30=30日成交中位价最低/最高",
+        "window_note": "窗口以生成时间为终点；d=成交量加权均价，m=成交量加权中位价，s=有成交天数；v=成交量（笔数）；series30=近30日成交日加权均价序列，lo30/hi30=30日成交日加权均价最低/最高（与页面 seriesMin/seriesMax 同口径）",
         "items": rows,
     }
 
