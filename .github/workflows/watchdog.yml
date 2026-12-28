@@ -41,12 +41,16 @@ jobs:
           # 冷却：补发后一段时间内不再重复触发，避免同一过期快照在 watchdog 每 20 分钟一轮时反复堆叠排队。
           SCAN_COOLDOWN_MIN: "60"
           HISTORY_COOLDOWN_MIN: "90"
-        run: python3 watchdog_check.py
+        run: |
+          echo "[watchdog] repo=${REPO:-<unset>} token=${{ secrets.GITHUB_TOKEN != '' && 'present' || 'missing' }}"
+          python3 watchdog_check.py
 
       - name: Commit watchdog state
         if: always()
         run: |
           set -e
+          # 状态文件可能在首次运行前不存在；先确保文件存在，避免 git add 未跟踪文件报错中断。
+          touch watchdog_state.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add watchdog_state.json
@@ -54,6 +58,7 @@ jobs:
             echo "No watchdog state changes"
             exit 0
           fi
+          cat watchdog_state.json
           git commit -m "watchdog: state $(TZ=Asia/Shanghai date +'%F %H:%M')"
           pushed=0
           for i in 1 2 3 4 5; do
