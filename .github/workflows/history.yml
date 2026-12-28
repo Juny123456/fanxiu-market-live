@@ -59,14 +59,32 @@ jobs:
           path: history_run.log
           if-no-files-found: ignore
 
-      - name: Commit history data
+      - name: Rebuild live snapshot from latest history summary
+        # 历史摘要更新后，离线把最新摘要并入 data.json 并重渲染 index.html，
+        # 避免页面嵌入的成交统计落后于 history_summary（旧版只提交历史三件套，页面仍显示陈旧成交）。
+        if: always()
+        env:
+          USD_CNY_RATE: "6.71"
+        run: |
+          set -o pipefail
+          python3 scan.py --html-only 2>&1 | tee rebuild_run.log
+
+      - name: Upload rebuild log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: history-rebuild-log
+          path: rebuild_run.log
+          if-no-files-found: ignore
+
+      - name: Commit history data and rebuilt snapshot
         if: always()
         run: |
           set -e
           git checkout -B main origin/main
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add history_data.json history_summary.json history_status.json
+          git add history_data.json history_summary.json history_status.json data.json index.html
           if git diff --cached --quiet; then
             echo "No history changes"
             exit 0
