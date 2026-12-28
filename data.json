@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T16:55:28+08:00",
- "generated_ts": 1798448128,
- "scan_seconds": 11.7,
+ "generated_at": "2026-12-28T16:56:58+08:00",
+ "generated_ts": 1798448218,
+ "scan_seconds": 12.3,
  "requests": 8,
  "appid": 3301840,
  "currency": "CNY",
@@ -3082,7 +3082,7 @@
    "price": 0.27,
    "price_cents": 27,
    "price_usd": 0.04,
-   "listings": 222,
+   "listings": 227,
    "unit": "—",
    "unit_num": null,
    "note": "本命法宝升级材料",
@@ -4562,6 +4562,21 @@
    }
   },
   {
+   "name": "腰带高芯微包",
+   "hash_name": "Micro Belt Superior Spirit Core Pack",
+   "market_hash_name": "Micro Belt Superior Spirit Core Pack",
+   "type": "装备养成资源包",
+   "category": "箱子/道具",
+   "price": 0.27,
+   "price_cents": 27,
+   "price_usd": 0.04,
+   "listings": 25,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Belt%20Superior%20Spirit%20Core%20Pack"
+  },
+  {
    "name": "项链高芯微包",
    "hash_name": "Micro Necklace Superior Spirit Core Pack",
    "market_hash_name": "Micro Necklace Superior Spirit Core Pack",
@@ -4620,21 +4635,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Baizhi%20Hua%20Pack"
-  },
-  {
-   "name": "腰带高芯微包",
-   "hash_name": "Micro Belt Superior Spirit Core Pack",
-   "market_hash_name": "Micro Belt Superior Spirit Core Pack",
-   "type": "装备养成资源包",
-   "category": "箱子/道具",
-   "price": 0.27,
-   "price_cents": 27,
-   "price_usd": 0.04,
-   "listings": 24,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Belt%20Superior%20Spirit%20Core%20Pack"
   },
   {
    "name": "斩妖令",
@@ -4875,6 +4875,21 @@
    }
   },
   {
+   "name": "戒指高芯微包",
+   "hash_name": "Micro Ring Superior Spirit Core Pack",
+   "market_hash_name": "Micro Ring Superior Spirit Core Pack",
+   "type": "装备养成资源包",
+   "category": "箱子/道具",
+   "price": 0.27,
+   "price_cents": 27,
+   "price_usd": 0.04,
+   "listings": 19,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Ring%20Superior%20Spirit%20Core%20Pack"
+  },
+  {
    "name": "筑基花初小包",
    "hash_name": "Small Early Foundation Flower Pack",
    "market_hash_name": "Small Early Foundation Flower Pack",
@@ -4903,21 +4918,6 @@
    "unit_num": null,
    "note": "",
    "url": "https://steamcommunity.com/market/listings/3301840/Small%20Cuixin%20Ye%20Pack"
-  },
-  {
-   "name": "戒指高芯微包",
-   "hash_name": "Micro Ring Superior Spirit Core Pack",
-   "market_hash_name": "Micro Ring Superior Spirit Core Pack",
-   "type": "装备养成资源包",
-   "category": "箱子/道具",
-   "price": 0.27,
-   "price_cents": 27,
-   "price_usd": 0.04,
-   "listings": 18,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Micro%20Ring%20Superior%20Spirit%20Core%20Pack"
   },
   {
    "name": "灵珠进芯微包",
@@ -7894,7 +7894,7 @@
    "price": 0.67,
    "price_cents": 67,
    "price_usd": 0.1,
-   "listings": 26,
+   "listings": 27,
    "unit": "—",
    "unit_num": null,
    "note": "洗练一个法宝被动槽",
