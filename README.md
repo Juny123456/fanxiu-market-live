@@ -5,7 +5,7 @@ Steam 社区市场《凡修》（appid `3301840`）全量在售最低挂单抓�
 ## 现在的行为
 
 - 挂单每 30 分钟运行一次（GitHub Actions，`.github/workflows/scan.yml`，cron `7,37 * * * *` UTC）。
-- **看门狗兜底**（`.github/workflows/watchdog.yml` + `watchdog_check.py`）：免费仓库的 schedule cron 本身可能漏排或排队延迟，看门狗不按整点 tick、而按数据新鲜度判断——每 20 分钟自查一次，`data.json` 超过 75 分钟没更新、或历史摘要超过 120 分钟没更新，就用内置 `GITHUB_TOKEN` 调 `workflow_dispatch` 补发触发 `scan.yml` / `history.yml`。补发带冷却（挂单 60 分钟、历史 90 分钟），避免同一旧快照反复堆叠排队；冷却与最近检查时间记在 `watchdog_state.json`。看门狗只在文件被推到 main 后才会被 Actions 调度，也可手动 Run workflow 自测。
+- **看门狗兜底**（`.github/workflows/watchdog.yml` + `watchdog_check.py`）：免费仓库的 schedule cron 本身可能漏排或排队延迟，看门狗不按整点 tick、而按数据新鲜度判断——每 20 分钟自查一次，`data.json` 超过 75 分钟没更新、或历史摘要超过 120 分钟没更新，就**在本工作流内直接执行 `scan.py` / `history.py` 并把结果提交回 main**（不再用 `workflow_dispatch`——GitHub 默认不允许内置 GITHUB_TOKEN 创建新的 workflow run，旧方案在真实仓库里从未触发）。成功后记录冷却时间（挂单 60 分钟、历史 90 分钟）到 `watchdog_state.json`；失败不记冷却，下轮重试。看门狗工作流在 `watchdog_check.py` / `watchdog.yml` 被推送到 main 时也会立即触发一次。
 - 历史成交改为**每小时小批轮换**（`.github/workflows/history.yml`）：
   - 优先批次：北京时间 03:23 / 05:23（UTC 19:23 / 21:23）刷主号在练功法/被动（会心、凝神、长春、寒锋、破妄、焚金、沸海、赤傀、归元、护体），每批 16 项。
   - 轮换批次：每小时第 43 分（UTC）跑一小批 10 项，`--exclude-priority` 跳过优先项、按“最久未刷新优先”轮换其余功法、本命法宝与妖丹；旧的箱子/道具缓存保留。
@@ -44,8 +44,8 @@ Steam 社区市场《凡修》（appid `3301840`）全量在售最低挂单抓�
 | `history_summary.json` | 页面用的 3/7/14/30 日加权中位价、均价、成交量、成交天数与 30 日序列摘要 |
 | `history_status.json` | 最近一次历史刷新状态 |
 | `history_select.json` / `history_passive.json` | 早期样本，仍会被 `history.py` 合并进统一缓存 |
-| `.github/workflows/watchdog.yml` | 新鲜度看门狗：过期补发触发 scan / history 工作流 |
-| `watchdog_check.py` | 看门狗判定逻辑：读快照时间戳、按阈值与冷却决定是否补发，写 `watchdog_state.json` |
+| `.github/workflows/watchdog.yml` | 新鲜度看门狗：过期时在自身工作流内直接执行 scan / history 并提交 |
+| `watchdog_check.py` | 看门狗判定与执行：读快照时间戳、按阈值与冷却直接跑 `scan.py`/`history.py`，写 `watchdog_state.json` |
 | `watchdog_state.json` | 看门狗补发冷却记录（最近补发时间、最近检查时间与距今分钟数） |
 
 ## 本地运行
@@ -76,7 +76,9 @@ python3 history.py --summarize-only
 
 - 稳健价、折价/溢价、转卖净利都以**成交量加权中位价**为基准，避免单笔异常成交放大；加权均价仅作参考展示。
 - 30 日分位、新低、折线都基于**成交日聚合的加权均价**（不是逐笔成交价），小成交日的单价波动会被平滑；样本不足时页面显示“—”，不显示误导标签。
-- 历史窗口以摘要生成时间为终点；`fetched_at` 旧于 24 小时以上的条目，其 30 日信号可能滞后于最新行情，页面 tooltip 会注明成交笔数。
+- 历史窗口以摘要生成时间为终点；`fetched_at` 旧于 24 小时以上的条目，页面会标红色「成交旧」并退出折价/溢价/可靠排序（tooltip 显示刷新时间）。
+- 页面实时刷新只走 jsdelivr 主源（`data.json`）；raw.githubusercontent 备用源已移除（浏览器 Private Network Access 会拦它并刷控制台报错）。
+- 30 日分位 tooltip：pct=0 明确写“高于近30日全部成交日均价（属30日高位）”，pct=100 写“不高于全部成交日均价（比100%成交日便宜）”。
 - 人民币价格按固定汇率 6.71 折算，未登录接口为美元计价，实际结算价可能有几分钱差异。
 - GitHub Actions 的 schedule cron 在免费仓库属于尽力而为，高峰可能漏排或排队延迟数分钟到数十分钟；`watchdog.yml` 是新鲜度兜底，不能保证每一班都准时。快照只在内容有变化时才提交，因此远端 `data.json` 时间戳停留在上一次“有变化的提交”，单凭 raw 文件无法区分“ cron 没跑”和“跑了但行情无变化未提交”。
 - 看门狗补发依赖 Actions 内置 `GITHUB_TOKEN`（`actions: write` 权限）；若仓库关闭了 Actions、内置令牌被降权，或 watchdog 工作流本身漏排，补发同样不会生效。
