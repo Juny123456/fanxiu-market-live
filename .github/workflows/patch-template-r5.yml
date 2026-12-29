@@ -41,12 +41,12 @@ jobs:
           git checkout -B main origin/main
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add template.html index.html data.json
+          git add README.md template.html index.html data.json
           if git diff --cached --quiet; then
             echo "No template changes"
             exit 0
           fi
-          git commit -m "fix(template): pct=0 tooltip wording + drop raw fallback (round5)"
+          git commit -m "docs/readme: r5 watchdog direct-run + tooltip/raw notes"
           pushed=0
           for i in 1 2 3 4 5; do
             git pull --rebase origin main || { git rebase --abort 2>/dev/null || true; sleep 2; continue; }
