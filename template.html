@@ -512,7 +512,9 @@
       // pct 越高 = 比越多成交日便宜 → 低位；pct 越低 = 偏贵 → 高位。
       var cls = p >= 75 ? 'cheap' : (p <= 25 ? 'pricey' : '');
       var label = p >= 75 ? '30日低位' : (p <= 25 ? '30日高位' : '30日中位');
-      var tip = '当前价比近30日 ' + p + '% 的成交日均价还低（比 ' + p + '% 的成交日便宜）；样本：30日成交 ' + (it.hist.v30 || 0) + ' 笔';
+      var tip = p === 0
+        ? '当前价高于近30日全部成交日的日均价（0% 的成交日比当前便宜，属30日高位）；样本：30日成交 ' + (it.hist.v30 || 0) + ' 笔'
+        : '当前价不高于近30日 ' + p + '% 的成交日的日均价（比 ' + p + '% 的成交日便宜）；样本：30日成交 ' + (it.hist.v30 || 0) + ' 笔';
       out.push('<span class="tag ' + cls + '" title="' + esc(tip) + '">' + label + ' ' + p + '%</span>');
     }
     if (newLow30(it)) {
@@ -785,8 +787,7 @@
   function liveUrls() {
     var ts = Date.now();
     return [
-      'https://fastly.jsdelivr.net/gh/Juny123456/fanxiu-market-live@main/data.json?ts=' + ts,
-      'https://raw.githubusercontent.com/Juny123456/fanxiu-market-live/main/data.json?ts=' + ts
+      'https://fastly.jsdelivr.net/gh/Juny123456/fanxiu-market-live@main/data.json?ts=' + ts
     ];
   }
   function refreshLive() {
