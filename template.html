@@ -116,6 +116,7 @@
   .tag.cheap { color: var(--green); border-color: rgba(111,211,155,.4); }
   .tag.pricey { color: var(--red); border-color: rgba(255,138,138,.3); }
   .tag.freshlow { color: var(--gold); border-color: rgba(232,185,106,.55); background: rgba(232,185,106,.1); }
+  .tag.stale { color: var(--red); border-color: rgba(255,138,138,.55); background: rgba(255,138,138,.12); font-weight: 700; }
   .spark { display: block; margin-top: 3px; }
   .liq { display: block; color: var(--muted); font-size: 11px; }
   .liq.live { color: var(--green); }
@@ -310,14 +311,25 @@
   var state = { q: '', cat: '', sort: 'price_asc', max: null, reliable: false, dealOnly: false, onlyWatch: false, fee: storedFee, watch: cleanWatch };
   var $ = function (id) { return document.getElementById(id); };
 
+  // 成交刷新时间距现在的小时数；无时间戳返回 null。
+  function histAgeHours(it) {
+    var fa = it && it.hist && it.hist.fetched_at;
+    if (!fa) return null;
+    var t = Date.parse(fa);
+    return isFinite(t) ? (Date.now() - t) / 3600000 : null;
+  }
+  // 成交快照超过 24h 视为陈旧：不再参与折价/溢价判断，避免把旧价位当最新行情。
+  function isStaleHist(it) { var a = histAgeHours(it); return a != null && a > 24; }
   function histFair(it) {
     var h = it && it.hist;
-    if (!h) return { reliable: false, fair: null, discount: null };
-    var reliable = (h.v14 || 0) >= 5 && (h.s7 || 0) >= 2;
-    if (!reliable) return { reliable: false, fair: null, discount: null };
-    var fair = (h.v7 || 0) >= 2 && h.m7 ? h.m7 : (h.m14 || h.m7 || h.d7);
-    if (!fair || !(fair > 0)) return { reliable: false, fair: null, discount: null };
-    return { reliable: true, fair: fair, discount: (it.price - fair) / fair };
+    if (!h) return { reliable: false, fair: null, discount: null, stale: false };
+    var stale = isStaleHist(it);
+    var reliable = !stale && (h.v14 || 0) >= 5 && (h.s7 || 0) >= 2;
+    if (!reliable) return { reliable: false, fair: null, discount: null, stale: stale };
+    // v7<2 时回退 14 日中位价，再回退 7 日均价；不再用 7 日中位兜底。
+    var fair = (h.v7 || 0) >= 2 && h.m7 ? h.m7 : (h.m14 || h.d7);
+    if (!fair || !(fair > 0)) return { reliable: false, fair: null, discount: null, stale: stale };
+    return { reliable: true, fair: fair, discount: (it.price - fair) / fair, stale: stale };
   }
   function netInfo(it) {
     var a = histFair(it);
@@ -420,7 +432,8 @@
       }
       if (state.onlyWatch && !state.watch[it.name]) return false;
       if (q) {
-        var hay = ((it.name || '') + ' ' + (it.category || '') + ' ' + (it.note || '')).toLowerCase();
+        var hay = ((it.name || '') + ' ' + (it.category || '') + ' ' + (it.note || '') + ' ' +
+                   (it.hash_name || '') + ' ' + (it.market_hash_name || '')).toLowerCase();
         if (hay.indexOf(q) < 0) return false;
       }
       return true;
@@ -469,6 +482,10 @@
   function histBadge(it) {
     var h = it.hist; if (!h || (h.m7 == null && h.d7 == null)) return '';
     var a = histFair(it);
+    if (a.stale) {
+      var fa = h.fetched_at ? h.fetched_at.replace('T', ' ').slice(0, 16) : '未知';
+      return '<span class="tag stale" title="成交快照已超过 24h（刷新于 ' + esc(fa) + '），折价/溢价判断已排除该条">成交旧</span>';
+    }
     if (!a.reliable) {
       if ((h.v14 || 0) < 5 || (h.s7 || 0) < 2) {
         return '<span class="tag warn" title="14日成交 ' + (h.v14 || 0) + ' 笔，7日 ' + (h.s7 || 0) + ' 个成交日；样本不足不标折价">样本少</span>';
@@ -495,7 +512,7 @@
       // pct 越高 = 比越多成交日便宜 → 低位；pct 越低 = 偏贵 → 高位。
       var cls = p >= 75 ? 'cheap' : (p <= 25 ? 'pricey' : '');
       var label = p >= 75 ? '30日低位' : (p <= 25 ? '30日高位' : '30日中位');
-      var tip = '当前价比近30日 ' + p + '% 的成交日均价还低（比 ' + (100 - p) + '% 的成交日便宜）；样本：30日成交 ' + (it.hist.v30 || 0) + ' 笔';
+      var tip = '当前价比近30日 ' + p + '% 的成交日均价还低（比 ' + p + '% 的成交日便宜）；样本：30日成交 ' + (it.hist.v30 || 0) + ' 笔';
       out.push('<span class="tag ' + cls + '" title="' + esc(tip) + '">' + label + ' ' + p + '%</span>');
     }
     if (newLow30(it)) {
@@ -510,9 +527,10 @@
     var main = h.m7 != null ? h.m7 : h.d7;
     var avg = h.d7 != null ? '¥' + Number(h.d7).toFixed(2) : '—';
     var dt = h.lts ? new Date(h.lts * 1000).toLocaleDateString('zh-CN') : '';
+    var faTxt = h.fetched_at ? h.fetched_at.replace('T', ' ').slice(0, 16) : '';
     var tip = '加权中位 ¥' + Number(main).toFixed(2) + '；加权均价 ' + avg +
       '；7日成交 ' + (h.v7 || 0) + ' 笔/' + (h.s7 || 0) + '天；14日成交 ' + (h.v14 || 0) + ' 笔' +
-      (dt ? '；末笔 ' + dt : '');
+      (dt ? '；末笔 ' + dt : '') + (faTxt ? '；成交刷新 ' + faTxt : '');
     return '<td class="hist" title="' + esc(tip) + '"><span class="hv">¥' + Number(main).toFixed(2) + '</span>' +
       '<span class="sub">均' + avg + ' · 7日' + (h.v7 || 0) + '笔 / 14日' + (h.v14 || 0) + '笔</span>' +
       sparklineSVG(series30(it)) + '</td>';
@@ -751,7 +769,7 @@
         state.fee, n ? n.net.toFixed(2) : '', n ? n.profit.toFixed(2) : '', n && n.pct != null ? (n.pct * 100).toFixed(1) + '%' : '',
         h.v7 != null ? h.v7 : '', h.s7 != null ? h.s7 : '',
         h.d14 != null ? Number(h.d14).toFixed(2) : '', h.v14 != null ? h.v14 : '',
-        h.last != null ? Number(h.last).toFixed(2) : '', dt, a.reliable ? '是' : '否',
+        h.last != null ? Number(h.last).toFixed(2) : '', dt, a.stale ? '成交旧(>24h)' : a.reliable ? '是' : '否',
         it.listings, p30 != null ? p30 + '%' : '', newLow30(it) ? '是' : '', lq ? lq.label : '',
         seriesMin(it) != null ? Number(seriesMin(it)).toFixed(2) : '', seriesMax(it) != null ? Number(seriesMax(it)).toFixed(2) : '',
         it.unit, w && w.target != null ? w.target.toFixed(2) : '', wState, it.note, it.url].map(quote).join(','));
