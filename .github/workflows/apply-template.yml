@@ -1,0 +1,41 @@
+name: apply-template-patch
+on:
+  workflow_dispatch:
+  push:
+    paths: ["_patch/**"]
+permissions:
+  contents: write
+concurrency:
+  group: apply-template
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - env:
+          USD_CNY_RATE: "6.71"
+        run: |
+          set -e
+          [ -f _patch/done.txt ] || { echo "waiting: no done.txt"; exit 0; }
+          cat $(ls _patch/tpl_*.b64 | sort) | base64 -d > template.html
+          python3 -c "import hashlib,pathlib; b=pathlib.Path('template.html').read_bytes(); print('template.md5', hashlib.md5(b).hexdigest(), 'bytes', len(b))"
+          python3 scan.py --html-only --out data.json --html index.html --template template.html --history-summary history_summary.json
+          git checkout -B main origin/main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add template.html data.json index.html
+          git rm -r -q _patch
+          git commit -m "chore: apply template.html (stale/V6/fair/hash) + rebuild html" || true
+          pushed=0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || { git rebase --abort 2>/dev/null || true; sleep 2; continue; }
+            if git push; then pushed=1; break; fi
+            sleep 2
+          done
+          [ "$pushed" = "1" ] || { echo "push failed" >&2; exit 1; }
