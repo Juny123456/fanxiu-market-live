@@ -1,79 +1,85 @@
 name: market-data-watchdog
 
-# 兜底看门狗：免费仓库的 schedule cron 本身可能漏排或排队延迟，watchdog 不按“整点 tick”
-# 而是按“数据新鲜度”判断——data.json / 历史摘要超过阈值没更新，就用内置 GITHUB_TOKEN
-# workflow_dispatch 补发触发 scan.yml / history.yml。
+# 兜底看门狗：免费仓库的 schedule cron 会漏班/排队延迟，watchdog 不依赖 dispatch，
+# 而是按“数据新鲜度”判断——data.json / 历史摘要超过阈值没更新，就在本工作流内直接
+# 执行 scan.py / history.py 并把刷新结果提交回 main（只需要 contents: write）。
 #
-# 生效前提：本文件被推送到 main 分支后才会被 Actions 调度；手动 “Run workflow” 也可自测。
+# 旧方案用 GITHUB_TOKEN 调 workflow_dispatch 补发 scan/history；GitHub 默认禁止内置
+# token 创建新 workflow run，真实仓库里一直没触发（watchdog_state.last_dispatch=false）。
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "watchdog_check.py"
+      - ".github/workflows/watchdog.yml"
   schedule:
     # 每 20 分钟自查一次（UTC；Actions cron 不支持时区）。
     - cron: "*/20 * * * *"
 
 permissions:
-  # actions: write：允许内置 GITHUB_TOKEN 调 workflow_dispatch 补发其它工作流；
-  # contents: write：写入 watchdog_state.json（补发冷却记录，避免重复堆叠触发）。
-  actions: write
   contents: write
 
 concurrency:
   group: fanxiu-market-watchdog
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   watchdog:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 45
     steps:
       - name: Checkout main
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Echo run context
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check freshness and refresh stale data directly
+        env:
+          USD_CNY_RATE: "6.71"
+          # 挂单：正常 30 分钟一轮，超过 75 分钟视为过期。
+          SCAN_STALE_MIN: "75"
+          # 历史：正常每小时一批，超过 120 分钟视为过期。
+          HISTORY_STALE_MIN: "120"
+          # 冷却：成功后这段时间内不重复执行，避免 watchdog 每 20 分钟反复刷 Steam。
+          SCAN_COOLDOWN_MIN: "60"
+          HIST_COOLDOWN_MIN: "90"
+          WATCHDOG_HIST_MODE: "auto"
         run: |
           echo "[watchdog] event=${{ github.event_name }} ref=${{ github.ref }} sha=${{ github.sha }}"
           echo "[watchdog] time=$(TZ=Asia/Shanghai date -Iseconds)"
-
-      - name: Check freshness and dispatch stale workflows
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          REPO: ${{ github.repository }}
-          # 挂单：正常 30 分钟一轮，超过 75 分钟（约漏 2 班）视为过期。
-          SCAN_STALE_MIN: "75"
-          # 历史摘要：正常每小时一批，超过 120 分钟（约漏 2 批）视为过期。
-          HISTORY_STALE_MIN: "120"
-          # 冷却：补发后一段时间内不再重复触发，避免同一过期快照在 watchdog 每 20 分钟一轮时反复堆叠排队。
-          SCAN_COOLDOWN_MIN: "60"
-          HIST_COOLDOWN_MIN: "90"
-        run: |
-          echo "[watchdog] repo=${REPO:-<unset>} token=${{ secrets.GITHUB_TOKEN != '' && 'present' || 'missing' }}"
           python3 watchdog_check.py
 
-      - name: Commit watchdog state
+      - name: Commit refreshed data and watchdog state
         if: always()
         run: |
           set -e
-          # 状态文件可能在首次运行前不存在；先确保文件存在，避免 git add 未跟踪文件报错中断。
           touch watchdog_state.json
+          git checkout -B main origin/main
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add watchdog_state.json
+          git add data.json index.html scan_status.json history_data.json history_summary.json history_status.json watchdog_state.json
           if git diff --cached --quiet; then
-            echo "No watchdog state changes"
-          else
-            cat watchdog_state.json
-            git commit -m "watchdog: state $(TZ=Asia/Shanghai date +'%F %H:%M')"
-            pushed=0
-            for i in 1 2 3 4 5; do
-              git pull --rebase origin main || { git rebase --abort 2>/dev/null || true; sleep 2; continue; }
-              if git push; then pushed=1; break; fi
-              sleep 2
-            done
-            if [ "$pushed" != "1" ]; then
-              echo "push failed after retries" >&2
-              exit 1
-            fi
+            echo "No watchdog/data changes"
+            exit 0
+          fi
+          cat watchdog_state.json
+          git commit -m "watchdog: $(TZ=Asia/Shanghai date +'%F %H:%M')"
+          pushed=0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || { git rebase --abort 2>/dev/null || true; sleep 2; continue; }
+            if git push; then pushed=1; break; fi
+            sleep 2
+          done
+          if [ "$pushed" != "1" ]; then
+            echo "push failed after retries" >&2
+            exit 1
           fi
 
       - name: Upload watchdog state backup
