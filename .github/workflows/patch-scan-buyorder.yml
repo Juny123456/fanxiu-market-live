@@ -1,0 +1,33 @@
+name: patch-scan-buyorder
+on:
+  push:
+    paths: ["_patch_scan/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: patch-scan-buyorder
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          set -e
+          python3 _patch_scan/patch.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -r -q _patch_scan
+          git add scan.py
+          git commit -m "chore: scan.py store buy_order_count" || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || { git rebase --abort 2>/dev/null || true; sleep 2; continue; }
+            if git push; then exit 0; fi
+            sleep 2
+          done
+          exit 1
