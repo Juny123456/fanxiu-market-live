@@ -1,4 +1,5 @@
 name: market-data-watchdog
+# refresh-trigger: 2026-12-31 buy-order-count
 
 # 兜底看门狗：免费仓库的 schedule cron 会漏班/排队延迟，watchdog 不依赖 dispatch，
 # 而是按“数据新鲜度”判断——data.json / 历史摘要超过阈值没更新，就在本工作流内直接
