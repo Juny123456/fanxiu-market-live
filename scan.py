@@ -159,6 +159,7 @@ def fetch_all_items(client, max_pages=30, page_size=100):
                     "type": str(desc.get("type") or "").strip(),
                     "price_usd": usd,
                     "listings": int(r.get("cSellOrders") or 0),
+                    "buy_order_count": int(r.get("cBuyOrders") or 0),
                     "e_currency": r.get("eCurrency"),
                 }
         start += len(results)
@@ -238,6 +239,7 @@ def build_rows(raw_items, rate):
             "price_cents": price_cents,
             "price_usd": round(it["price_usd"], 2),
             "listings": it["listings"],
+            "buy_order_count": int(it.get("buy_order_count") or 0),
             "unit": unit,
             "unit_num": unit_num,
             "note": note,
