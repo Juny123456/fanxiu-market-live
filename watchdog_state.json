@@ -1,13 +1,12 @@
 {
- "last_check_at": "2026-12-31T07:31:34+08:00",
- "last_scan_age_min": 227.8,
- "last_history_age_min": 270.5,
+ "last_check_at": "2026-12-31T11:56:03+08:00",
+ "last_scan_age_min": 498.2,
+ "last_history_age_min": 111.6,
  "last_dispatch": false,
  "last_scan_refresh_ts": 1798657852,
- "last_hist_ok": false,
+ "last_hist_ok": null,
  "last_scan_ok": false,
  "last_plan": [
-  "history",
   "scan"
  ],
  "last_history_refresh_ts": 1798652564
