@@ -1,6 +1,6 @@
 {
  "ok": false,
- "checked_at": "2027-01-01T09:08:00+08:00",
+ "checked_at": "2027-01-01T10:53:44+08:00",
  "error": "Steam 返回 HTTP 429",
  "note": "本次未覆盖 data.json / index.html，继续保留上一次成功快照"
 }
