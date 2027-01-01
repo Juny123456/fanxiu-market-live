@@ -1,8 +1,6 @@
 {
- "ok": true,
- "checked_at": "2027-01-02T02:50:33+08:00",
- "generated_at": "2027-01-02T02:50:33+08:00",
- "total": 738,
- "scanned": 738,
- "scan_seconds": 86.7
+ "ok": false,
+ "checked_at": "2027-01-02T06:34:04+08:00",
+ "error": "Steam 返回 HTTP 429",
+ "note": "本次未覆盖 data.json / index.html，继续保留上一次成功快照"
 }
