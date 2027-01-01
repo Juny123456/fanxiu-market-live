@@ -1,13 +1,14 @@
 {
- "last_check_at": "2027-01-01T09:08:00+08:00",
- "last_scan_age_min": 327.3,
- "last_history_age_min": 0.8,
+ "last_check_at": "2027-01-01T15:51:44+08:00",
+ "last_scan_age_min": 742.6,
+ "last_history_age_min": 271.8,
  "last_dispatch": false,
- "last_scan_refresh_ts": 1798745198,
- "last_hist_ok": null,
- "last_scan_ok": false,
+ "last_scan_refresh_ts": 1798789844,
+ "last_hist_ok": true,
+ "last_scan_ok": true,
  "last_plan": [
+  "history",
   "scan"
  ],
- "last_history_refresh_ts": 1798745198
+ "last_history_refresh_ts": 1798789844
 }

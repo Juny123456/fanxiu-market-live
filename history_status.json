@@ -1,62 +1,11 @@
 {
- "ok": false,
- "checked_at": "2027-01-01T11:18:55+08:00",
- "fetched_at": "2027-01-01T11:18:55+08:00",
+ "ok": true,
+ "checked_at": "2027-01-01T15:51:32+08:00",
+ "fetched_at": "2027-01-01T15:51:32+08:00",
  "total": 10,
- "updated": 0,
- "failed": 10,
- "failed_sample": [
-  {
-   "name": "寒瘴诀十",
-   "hash": "Cold Miasma Art Layer 10 Page",
-   "error": "HTTP 429"
-  },
-  {
-   "name": "寒瘴诀十一",
-   "hash": "Cold Miasma Art Layer 11 Page",
-   "error": "HTTP 429"
-  },
-  {
-   "name": "寒瘴诀三",
-   "hash": "Cold Miasma Art Layer 3 Page",
-   "error": "HTTP 429"
-  },
-  {
-   "name": "寒瘴诀四",
-   "hash": "Cold Miasma Art Layer 4 Page",
-   "error": "HTTP 429"
-  },
-  {
-   "name": "寒瘴诀六",
-   "hash": "Cold Miasma Art Layer 6 Page",
-   "error": "HTTP 429"
-  },
-  {
-   "name": "寒瘴诀七",
-   "hash": "Cold Miasma Art Layer 7 Page",
-   "error": "HTTP 429"
-  },
-  {
-   "name": "寒瘴诀八",
-   "hash": "Cold Miasma Art Layer 8 Page",
-   "error": "HTTP 429"
-  },
-  {
-   "name": "寒瘴诀九",
-   "hash": "Cold Miasma Art Layer 9 Page",
-   "error": "HTTP 429"
-  },
-  {
-   "name": "既济功十二",
-   "hash": "Harmonized Elements Art Layer 12 Page",
-   "error": "HTTP 429"
-  },
-  {
-   "name": "既济功二",
-   "hash": "Harmonized Elements Art Layer 2 Page",
-   "error": "HTTP 429"
-  }
- ],
- "elapsed_seconds": 347.4,
+ "updated": 2,
+ "failed": 0,
+ "failed_sample": [],
+ "elapsed_seconds": 48.0,
  "note": "仅刷新目标分类；失败条目保留旧缓存"
 }
