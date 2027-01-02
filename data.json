@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02T20:25:54+08:00",
- "generated_ts": 1798892754,
+ "generated_at": "2027-01-02T20:30:21+08:00",
+ "generated_ts": 1798893021,
  "scan_seconds": 12.3,
  "requests": 8,
  "appid": 3301840,
@@ -12975,97 +12975,6 @@
    }
   },
   {
-   "name": "长春功二",
-   "hash_name": "Evergreen Art Layer 2 Page",
-   "market_hash_name": "Evergreen Art Layer 2 Page",
-   "type": "功法残页",
-   "category": "功法",
-   "price": 0.47,
-   "price_cents": 47,
-   "price_usd": 0.07,
-   "listings": 24,
-   "buy_order_count": 0,
-   "unit": "—",
-   "unit_num": null,
-   "note": "",
-   "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Layer%202%20Page",
-   "hist": {
-    "d14": 0.329,
-    "m14": 0.35,
-    "d30": 0.342,
-    "m30": 0.35,
-    "lo30": 0.297,
-    "hi30": 0.479,
-    "last": 0.351,
-    "v3": 0,
-    "v7": 0,
-    "s7": 0,
-    "v14": 8,
-    "s14": 5,
-    "v30": 25,
-    "s30": 14,
-    "lts": 1798185600,
-    "series30": [
-     [
-      20793,
-      0.35
-     ],
-     [
-      20794,
-      0.34
-     ],
-     [
-      20795,
-      0.31
-     ],
-     [
-      20797,
-      0.35
-     ],
-     [
-      20798,
-      0.479
-     ],
-     [
-      20799,
-      0.35
-     ],
-     [
-      20800,
-      0.35
-     ],
-     [
-      20801,
-      0.335
-     ],
-     [
-      20804,
-      0.297
-     ],
-     [
-      20808,
-      0.35
-     ],
-     [
-      20809,
-      0.306
-     ],
-     [
-      20810,
-      0.35
-     ],
-     [
-      20811,
-      0.31
-     ],
-     [
-      20812,
-      0.351
-     ]
-    ]
-   }
-  },
-  {
    "name": "金线草小包",
    "hash_name": "Small Jinxian Cao Pack",
    "market_hash_name": "Small Jinxian Cao Pack",
@@ -13074,7 +12983,7 @@
    "price": 0.47,
    "price_cents": 47,
    "price_usd": 0.07,
-   "listings": 23,
+   "listings": 25,
    "buy_order_count": 0,
    "unit": "—",
    "unit_num": null,
@@ -13194,6 +13103,97 @@
      [
       20814,
       0.257
+     ]
+    ]
+   }
+  },
+  {
+   "name": "长春功二",
+   "hash_name": "Evergreen Art Layer 2 Page",
+   "market_hash_name": "Evergreen Art Layer 2 Page",
+   "type": "功法残页",
+   "category": "功法",
+   "price": 0.47,
+   "price_cents": 47,
+   "price_usd": 0.07,
+   "listings": 24,
+   "buy_order_count": 0,
+   "unit": "—",
+   "unit_num": null,
+   "note": "",
+   "url": "https://steamcommunity.com/market/listings/3301840/Evergreen%20Art%20Layer%202%20Page",
+   "hist": {
+    "d14": 0.329,
+    "m14": 0.35,
+    "d30": 0.342,
+    "m30": 0.35,
+    "lo30": 0.297,
+    "hi30": 0.479,
+    "last": 0.351,
+    "v3": 0,
+    "v7": 0,
+    "s7": 0,
+    "v14": 8,
+    "s14": 5,
+    "v30": 25,
+    "s30": 14,
+    "lts": 1798185600,
+    "series30": [
+     [
+      20793,
+      0.35
+     ],
+     [
+      20794,
+      0.34
+     ],
+     [
+      20795,
+      0.31
+     ],
+     [
+      20797,
+      0.35
+     ],
+     [
+      20798,
+      0.479
+     ],
+     [
+      20799,
+      0.35
+     ],
+     [
+      20800,
+      0.35
+     ],
+     [
+      20801,
+      0.335
+     ],
+     [
+      20804,
+      0.297
+     ],
+     [
+      20808,
+      0.35
+     ],
+     [
+      20809,
+      0.306
+     ],
+     [
+      20810,
+      0.35
+     ],
+     [
+      20811,
+      0.31
+     ],
+     [
+      20812,
+      0.351
      ]
     ]
    }
@@ -14073,7 +14073,7 @@
    "price": 0.54,
    "price_cents": 54,
    "price_usd": 0.08,
-   "listings": 17,
+   "listings": 19,
    "buy_order_count": 0,
    "unit": "—",
    "unit_num": null,
